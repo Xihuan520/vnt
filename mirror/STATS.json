@@ -13,9 +13,9 @@
   "external_urls": 12560,
   "attachments_downloaded": 1019,
   "attachment_failures": 8,
-  "generated_at": "2027-01-01T15:50:55.175936+00:00",
+  "generated_at": "2027-01-01T15:51:17.360693+00:00",
   "release_tag": "mirror-archive-20270101-233222",
   "release_url": "https://github.com/Xihuan520/vnt/releases/tag/mirror-archive-20270101-233222",
   "failures": 8,
-  "final_target_sha": null
+  "final_target_sha": "6ead1cd1eed4371621141837806a0116d8125bd9"
 }
