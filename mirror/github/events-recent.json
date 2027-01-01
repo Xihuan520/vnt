@@ -1,0 +1,2738 @@
+[
+  {
+    "id": "25494731833",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 2436563,
+      "login": "b-jh",
+      "display_login": "b-jh",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/b-jh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2436563?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-30T20:32:14Z"
+  },
+  {
+    "id": "25453042379",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 3446045,
+      "login": "hyw520110",
+      "display_login": "hyw520110",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/hyw520110",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3446045?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-30T14:06:47Z"
+  },
+  {
+    "id": "25271877963",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 132985785,
+      "login": "syjuuxy",
+      "display_login": "syjuuxy",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/syjuuxy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132985785?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-29T07:17:53Z"
+  },
+  {
+    "id": "25182384887",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 39257849,
+      "login": "shiqishao",
+      "display_login": "shiqishao",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/shiqishao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39257849?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1515308990,
+        "node_id": "R_kgDOWlHHvg",
+        "name": "vnt",
+        "full_name": "shiqishao/vnt",
+        "private": false,
+        "owner": {
+          "login": "shiqishao",
+          "id": 39257849,
+          "node_id": "MDQ6VXNlcjM5MjU3ODQ5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/39257849?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/shiqishao",
+          "html_url": "https://github.com/shiqishao",
+          "followers_url": "https://api.github.com/users/shiqishao/followers",
+          "following_url": "https://api.github.com/users/shiqishao/following{/other_user}",
+          "gists_url": "https://api.github.com/users/shiqishao/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/shiqishao/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/shiqishao/subscriptions",
+          "organizations_url": "https://api.github.com/users/shiqishao/orgs",
+          "repos_url": "https://api.github.com/users/shiqishao/repos",
+          "events_url": "https://api.github.com/users/shiqishao/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/shiqishao/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/shiqishao/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/shiqishao/vnt",
+        "forks_url": "https://api.github.com/repos/shiqishao/vnt/forks",
+        "keys_url": "https://api.github.com/repos/shiqishao/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/shiqishao/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/shiqishao/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/shiqishao/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/shiqishao/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/shiqishao/vnt/events",
+        "assignees_url": "https://api.github.com/repos/shiqishao/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/shiqishao/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/shiqishao/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/shiqishao/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/shiqishao/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/shiqishao/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/shiqishao/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/shiqishao/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/shiqishao/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/shiqishao/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/shiqishao/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/shiqishao/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/shiqishao/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/shiqishao/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/shiqishao/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/shiqishao/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/shiqishao/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/shiqishao/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/shiqishao/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/shiqishao/vnt/merges",
+        "archive_url": "https://api.github.com/repos/shiqishao/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/shiqishao/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/shiqishao/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/shiqishao/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/shiqishao/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/shiqishao/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/shiqishao/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/shiqishao/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/shiqishao/vnt/deployments",
+        "created_at": "2026-12-28T15:18:37Z",
+        "updated_at": "2026-12-28T16:31:08Z",
+        "pushed_at": "2026-12-29T04:22:37Z",
+        "git_url": "git://github.com/shiqishao/vnt.git",
+        "ssh_url": "git@github.com:shiqishao/vnt.git",
+        "clone_url": "https://github.com/shiqishao/vnt.git",
+        "svn_url": "https://github.com/shiqishao/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 8898,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": "Rust",
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-28T15:18:37Z"
+  },
+  {
+    "id": "25060453333",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 56501043,
+      "login": "arieszengsky",
+      "display_login": "arieszengsky",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/arieszengsky",
+      "avatar_url": "https://avatars.githubusercontent.com/u/56501043?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-27T15:04:49Z"
+  },
+  {
+    "id": "25029752597",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 107037872,
+      "login": "nxyshenghuilp",
+      "display_login": "nxyshenghuilp",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nxyshenghuilp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/107037872?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-27T07:34:20Z"
+  },
+  {
+    "id": "24784173722",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 325509524,
+      "login": "kk3kk3kk3",
+      "display_login": "kk3kk3kk3",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kk3kk3kk3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/325509524?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-24T21:19:44Z"
+  },
+  {
+    "id": "24676231002",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 212002203,
+      "login": "ip2a",
+      "display_login": "ip2a",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ip2a",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212002203?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-24T03:12:26Z"
+  },
+  {
+    "id": "24604628801",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 59634396,
+      "login": "Lidong-io",
+      "display_login": "Lidong-io",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Lidong-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59634396?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-23T16:25:23Z"
+  },
+  {
+    "id": "24552185621",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 184469503,
+      "login": "CNGM222",
+      "display_login": "CNGM222",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CNGM222",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184469503?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-23T09:32:00Z"
+  },
+  {
+    "id": "24529608884",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 123131131,
+      "login": "louisgoodabxd",
+      "display_login": "louisgoodabxd",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/louisgoodabxd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123131131?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-23T06:10:00Z"
+  },
+  {
+    "id": "24356571510",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 77096066,
+      "login": "CarrotLouis",
+      "display_login": "CarrotLouis",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/CarrotLouis",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77096066?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-22T05:25:32Z"
+  },
+  {
+    "id": "24220547655",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 38679806,
+      "login": "Liuwenjie0720",
+      "display_login": "Liuwenjie0720",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Liuwenjie0720",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38679806?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-21T07:35:08Z"
+  },
+  {
+    "id": "24130764659",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 35687330,
+      "login": "WJMA-GIT",
+      "display_login": "WJMA-GIT",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WJMA-GIT",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35687330?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-20T06:47:41Z"
+  },
+  {
+    "id": "24122206761",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 5100484,
+      "login": "tournet",
+      "display_login": "tournet",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/tournet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5100484?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/245",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/245/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/245/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/245/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/245",
+        "id": 7131501887,
+        "node_id": "I_kwDOItseUs8AAAABqRIVPw",
+        "number": 245,
+        "title": "在openwrt snapshot环境下“创建 TUN 失败”",
+        "user": {
+          "login": "tournet",
+          "id": 5100484,
+          "node_id": "MDQ6VXNlcjUxMDA0ODQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5100484?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tournet",
+          "html_url": "https://github.com/tournet",
+          "followers_url": "https://api.github.com/users/tournet/followers",
+          "following_url": "https://api.github.com/users/tournet/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tournet/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tournet/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tournet/subscriptions",
+          "organizations_url": "https://api.github.com/users/tournet/orgs",
+          "repos_url": "https://api.github.com/users/tournet/repos",
+          "events_url": "https://api.github.com/users/tournet/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tournet/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-20T03:34:12Z",
+        "updated_at": "2026-12-21T01:47:59Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "\n OpenWrt SNAPSHOT, r39547-03e16606c9\n -----------------------------------------------------\nroot@OpenWrt:~/vnt2# uname -a\nLinux OpenWrt 6.18.68 #0 SMP Sat Dec 19 12:02:52 2026 x86_64 GNU/Linux\n\nroot@OpenWrt:~/vnt2# ./vnt2_cli --conf vnt2.config\n2026-12-20T03:32:27.276621643+00:00 INFO version: \"2.0.13\"\n2026-12-20T03:32:27.276755114+00:00 INFO loaded config from \"vnt2.config\"\n2026-12-20T03:32:27.278874514+00:00 INFO QUIC Cert Fingerprint: d9c54ec7674709c904af571a81bd4a5bf01d1a2a708d20b96c4a12f40643f8d6\n2026-12-20T03:32:27.279661314+00:00 INFO Local fixed network activated: 10.10.0.253/24\n2026-12-20T03:32:27.292810791+00:00 ERROR 创建 TUN 失败\n\nCaused by:\n    No such device (os error 19)\n\n试了vnt也是创建 tun失败，在openwrt 25.12系统下，vnt和vnt2运行都正常。\n\n检查了一下，发现是默认没有kmod-tun，加上kmod-tun重新编译，已解决。",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/245/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/245/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-20T03:34:13Z"
+  },
+  {
+    "id": "23941304782",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 127514244,
+      "login": "qazwsx147852",
+      "display_login": "qazwsx147852",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/qazwsx147852",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127514244?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-18T07:57:24Z"
+  },
+  {
+    "id": "23930541443",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 309000779,
+      "login": "Karbonn28",
+      "display_login": "Karbonn28",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Karbonn28",
+      "avatar_url": "https://avatars.githubusercontent.com/u/309000779?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-18T05:41:22Z"
+  },
+  {
+    "id": "23915141660",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 32355166,
+      "login": "Nicepaul",
+      "display_login": "Nicepaul",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nicepaul",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32355166?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242",
+        "id": 6805544392,
+        "node_id": "I_kwDOItseUs8AAAABlaRdyA",
+        "number": 242,
+        "title": "2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以",
+        "user": {
+          "login": "tournet",
+          "id": 5100484,
+          "node_id": "MDQ6VXNlcjUxMDA0ODQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5100484?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tournet",
+          "html_url": "https://github.com/tournet",
+          "followers_url": "https://api.github.com/users/tournet/followers",
+          "following_url": "https://api.github.com/users/tournet/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tournet/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tournet/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tournet/subscriptions",
+          "organizations_url": "https://api.github.com/users/tournet/orgs",
+          "repos_url": "https://api.github.com/users/tournet/repos",
+          "events_url": "https://api.github.com/users/tournet/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tournet/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 3,
+        "created_at": "2026-12-05T02:33:22Z",
+        "updated_at": "2026-12-18T02:04:18Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "openwrt 为官网snapshop最新源码编译，vnt2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以，下载的都是vnt2-x86_64-unknown-linux-musl-v2.0.XX.zip，出错提示：\n./vnt2_cli --conf vnt2.config\n2026-12-05T02:27:24.741289635+00:00 INFO version: \"2.0.12\"\n2026-12-05T02:27:24.741654827+00:00 INFO loaded config from \"vnt2.config\"\nIllegal instruction\n\n另外，vnts2最的2.0.10版本也是这个情况，降低到2.0.9版本可以运行",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7827663005",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242#issuecomment-7827663005",
+        "issue_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "id": 7827663005,
+        "node_id": "IC_kwDOItseUs8AAAAB0pConQ",
+        "user": {
+          "login": "Nicepaul",
+          "id": 32355166,
+          "node_id": "MDQ6VXNlcjMyMzU1MTY2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32355166?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Nicepaul",
+          "html_url": "https://github.com/Nicepaul",
+          "followers_url": "https://api.github.com/users/Nicepaul/followers",
+          "following_url": "https://api.github.com/users/Nicepaul/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Nicepaul/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Nicepaul/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Nicepaul/subscriptions",
+          "organizations_url": "https://api.github.com/users/Nicepaul/orgs",
+          "repos_url": "https://api.github.com/users/Nicepaul/repos",
+          "events_url": "https://api.github.com/users/Nicepaul/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Nicepaul/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-18T02:04:18Z",
+        "updated_at": "2026-12-18T02:04:18Z",
+        "body": "同样的问题，只能退回到2.0.11才行",
+        "pin": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7827663005/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-18T02:04:18Z"
+  },
+  {
+    "id": "23914353957",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 32355166,
+      "login": "Nicepaul",
+      "display_login": "Nicepaul",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Nicepaul",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32355166?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-18T01:53:41Z"
+  },
+  {
+    "id": "23851448626",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 185314397,
+      "login": "yahah1585",
+      "display_login": "yahah1585",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yahah1585",
+      "avatar_url": "https://avatars.githubusercontent.com/u/185314397?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/244",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/244/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/244/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/244/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/244",
+        "id": 7081597550,
+        "node_id": "I_kwDOItseUs8AAAABphiabg",
+        "number": 244,
+        "title": "订阅配置（vnt2://join/2/...）无法启动：TOML 解析报 missing field `network_code`",
+        "user": {
+          "login": "yahah1585",
+          "id": 185314397,
+          "node_id": "U_kgDOCwusXQ",
+          "avatar_url": "https://avatars.githubusercontent.com/u/185314397?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/yahah1585",
+          "html_url": "https://github.com/yahah1585",
+          "followers_url": "https://api.github.com/users/yahah1585/followers",
+          "following_url": "https://api.github.com/users/yahah1585/following{/other_user}",
+          "gists_url": "https://api.github.com/users/yahah1585/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/yahah1585/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/yahah1585/subscriptions",
+          "organizations_url": "https://api.github.com/users/yahah1585/orgs",
+          "repos_url": "https://api.github.com/users/yahah1585/repos",
+          "events_url": "https://api.github.com/users/yahah1585/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/yahah1585/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-17T15:34:51Z",
+        "updated_at": "2026-12-17T15:34:51Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "### 问题描述\n\n通过 `vnt2://join/2/...` 订阅链接导入的配置，在 Web 端 / 桌面端点击「启动」时必定失败，vnt2-web 日志报错：\n\n```\n启动 VNT 实例 <file>.toml 失败: TOML parse error at line 1, column 1\n  |\n1 | subscription = \"vnt2://join/2/<payload>\"\n  | ^\nmissing field `network_code`\n```\n\n配置文件里只有两行：\n\n```toml\nsubscription = \"vnt2://join/2/<payload>\"\nconfig_name = \"<name>\"\n```\n\n普通（完整 TOML）配置可以正常启动，问题只出现在「订阅型配置」上。\n\n### 环境\n\n- vnt2-web / vnt-desktop：2.0.13（Windows x64）\n- 服务端：支持 v2 订阅协议的服务端（自建或公共节点均可）\n- 链接：`vnt2://join/2/<base64url payload>`（payload 已脱敏，内容为 `{\"v\":2,\"server\":...,\"cert_mode\":\"finger:...\",\"join_id\":...,\"credential_key\":...}`）\n\n### 复现步骤\n\n1. 在「订阅链接」模式粘贴一条 `vnt2://join/2/...` 链接，保存为新配置（不填写「网络编号」）。\n2. 点击该配置的「启动」。\n3. 查看 vnt2-web 日志（`%APPDATA%\\com.vnt.desktop\\logs\\vnt2-web.log`）：\n\n```\n[...][vnt-web\\src\\service_http.rs:1893] ERROR vnt_web::service_http:启动 VNT 实例 <file>.toml 失败: TOML parse error at line 1, column 1\n  |\n1 | subscription = \"vnt2://join/2/<payload>\"\n  | ^\nmissing field `network_code`\n```\n\n### 根因分析\n\n启动入口 `start_vnt_internal_reserved` → `resolve_subscription_config_with_retry`（`vnt-web/src/service_http.rs:659`）中：\n\n```rust\n// service_http.rs:666-680\nlet local: toml::Value = toml::from_str(local_content).context(\"本地配置 TOML 无效\")?;\nlet local_table = local.as_table().context(\"本地配置 TOML 根节点必须是表\")?;\nlet start_config: StartConfig = toml::from_str(local_content)?;   // ← 668 行，在此直接失败\nlet local_core = convert_config(start_config.clone())?;\n\nlet subscription = match local_table.get(\"subscription\") {     // ← 671 行，订阅链接到这里才被解析\n    None => None,\n    Some(link_value) => {\n        let mut link = Subscription::parse(link_value.as_str().context(\"subscription 必须是字符串\")?)?;\n        link.set_instance_id(state.subscription_instance_id(file_name))?;\n        Some(link)\n    }\n};\n```\n\n而 `StartConfig.network_code` 是必填字段，没有 `#[serde(default)]`：\n\n```rust\n// service_http.rs:504-519\npub struct StartConfig {\n    pub config_name: Option<String>,\n    pub subscription: Option<String>,\n    ...\n    pub network_code: String,   // 必填\n    ...\n}\n```\n\n所以流程在第 668 行就抛错，第 671~679 行解析 `subscription` 的代码根本不会执行——**链接从未被读取过**。而订阅模式下的 `network_code`（以及 device_id / ip）本来就应由服务端信封下发，本地不应该强制要求存在。\n\n同一版本里其它几处的行为互相矛盾：\n\n| 位置 | 行为 |\n|---|---|\n| `src/args_config.rs`（CLI 路径，`FileConfig` / `resolve_configuration`） | 订阅模式下 `network_code` 是 `Option`，缺失时按占位符处理，可以正常启动 |\n| `vnt-web/ui/src/views/ConfigEditor.vue:207-208` | 前端校验 `if (!hasSubscription && !formData.value.network_code.trim())`，即「有订阅时不校验网络编号」 |\n| `vnt-web/src/service_http.rs:2306-2308`（清除本地覆盖项） | 只保留 `subscription` / `config_name` / `event_script` 三个键，写出的文件同样没有 `network_code`——该接口自己写出的文件自己也起不来 |\n\n即「写配置」和「启动配置」使用了两套不一致的 schema，属于实现不一致导致的缺陷。\n\n### 链接本身没有问题\n\n用同一条链接请求 `POST /api/subscription/preview`，服务端认证通过并正常下发身份字段：\n\n```json\n{\n  \"code\": 0,\n  \"msg\": \"success\",\n  \"data\": {\n    \"server\": [\"tcp://<server>:<port>\"],\n    \"cert_mode\": \"finger:<sha256>\",\n    \"network_code\": \"<服务端下发的网络编号>\",\n    \"device_id\": \"<服务端签发的设备 ID>\",\n    \"revision\": 1,\n    \"ip\": \"10.26.0.3/24\"\n  }\n}\n```\n\n即 join_id / credential_key 认证成功、证书指纹校验通过。手动在配置中补一行 `network_code` 后，即可正常注册（10.26.0.3/24）、创建 tun 虚拟网卡并与对端完成打洞。\n\n### 期望结果\n\n订阅型配置在本地没有 `network_code` 时也应能正常启动：应先识别 `subscription` 字段，订阅模式下允许本地缺少 `network_code`（最终以服务端信封为准）。\n\n### 建议修复方向\n\n1. 将 `StartConfig.network_code` 改为 `Option<String>` 或加 `#[serde(default)]`，并让订阅模式跳过 `network_code` 的必填校验（`validate_local()` 已经存在，缺的正是在解析阶段就失败）；\n2. 或在 `resolve_subscription_config_with_retry` 中先判断 `local_table.get(\"subscription\")`，订阅模式下用带占位符的 `StartConfig` 继续流程，与 CLI 路径（`src/args_config.rs`）行为对齐。\n\n### 临时绕过\n\n在订阅配置文件中补一行占位符即可（最终仍以服务端信封为准）：\n\n```toml\nsubscription = \"vnt2://join/2/<payload>\"\nconfig_name = \"<name>\"\nnetwork_code = \"<任意占位值>\"\n```\n",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/244/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/244/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-17T15:34:52Z"
+  },
+  {
+    "id": "23799816118",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 111227482,
+      "login": "luo62",
+      "display_login": "luo62",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/luo62",
+      "avatar_url": "https://avatars.githubusercontent.com/u/111227482?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-17T07:49:16Z"
+  },
+  {
+    "id": "23798812546",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 149563770,
+      "login": "fzscorpio",
+      "display_login": "fzscorpio",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/fzscorpio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/149563770?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1500322909,
+        "node_id": "R_kgDOWW0cXQ",
+        "name": "vnt",
+        "full_name": "fzscorpio/vnt",
+        "private": false,
+        "owner": {
+          "login": "fzscorpio",
+          "id": 149563770,
+          "node_id": "U_kgDOCOopeg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/149563770?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/fzscorpio",
+          "html_url": "https://github.com/fzscorpio",
+          "followers_url": "https://api.github.com/users/fzscorpio/followers",
+          "following_url": "https://api.github.com/users/fzscorpio/following{/other_user}",
+          "gists_url": "https://api.github.com/users/fzscorpio/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/fzscorpio/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/fzscorpio/subscriptions",
+          "organizations_url": "https://api.github.com/users/fzscorpio/orgs",
+          "repos_url": "https://api.github.com/users/fzscorpio/repos",
+          "events_url": "https://api.github.com/users/fzscorpio/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/fzscorpio/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/fzscorpio/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/fzscorpio/vnt",
+        "forks_url": "https://api.github.com/repos/fzscorpio/vnt/forks",
+        "keys_url": "https://api.github.com/repos/fzscorpio/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/fzscorpio/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/fzscorpio/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/fzscorpio/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/fzscorpio/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/fzscorpio/vnt/events",
+        "assignees_url": "https://api.github.com/repos/fzscorpio/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/fzscorpio/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/fzscorpio/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/fzscorpio/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/fzscorpio/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/fzscorpio/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/fzscorpio/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/fzscorpio/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/fzscorpio/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/fzscorpio/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/fzscorpio/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/fzscorpio/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/fzscorpio/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/fzscorpio/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/fzscorpio/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/fzscorpio/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/fzscorpio/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/fzscorpio/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/fzscorpio/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/fzscorpio/vnt/merges",
+        "archive_url": "https://api.github.com/repos/fzscorpio/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/fzscorpio/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/fzscorpio/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/fzscorpio/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/fzscorpio/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/fzscorpio/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/fzscorpio/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/fzscorpio/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/fzscorpio/vnt/deployments",
+        "created_at": "2026-12-17T07:38:12Z",
+        "updated_at": "2026-12-17T07:38:13Z",
+        "pushed_at": "2026-12-17T10:33:52Z",
+        "git_url": "git://github.com/fzscorpio/vnt.git",
+        "ssh_url": "git@github.com:fzscorpio/vnt.git",
+        "clone_url": "https://github.com/fzscorpio/vnt.git",
+        "svn_url": "https://github.com/fzscorpio/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 9808,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-17T07:38:12Z"
+  },
+  {
+    "id": "23788732130",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 231144851,
+      "login": "abaaab0",
+      "display_login": "abaaab0",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/abaaab0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/231144851?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-17T05:41:42Z"
+  },
+  {
+    "id": "23690663320",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 29646534,
+      "login": "myiskkz",
+      "display_login": "myiskkz",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/myiskkz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29646534?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-16T13:47:51Z"
+  },
+  {
+    "id": "23632366795",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 235992948,
+      "login": "tyrian9905",
+      "display_login": "tyrian9905",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/tyrian9905",
+      "avatar_url": "https://avatars.githubusercontent.com/u/235992948?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/243",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/243/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/243/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/243/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/243",
+        "id": 7042572815,
+        "node_id": "I_kwDOItseUs8AAAABo8UiDw",
+        "number": 243,
+        "title": "vnt2_web_mini配置文件存放路径会变更",
+        "user": {
+          "login": "tyrian9905",
+          "id": 235992948,
+          "node_id": "U_kgDODhD3dA",
+          "avatar_url": "https://avatars.githubusercontent.com/u/235992948?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tyrian9905",
+          "html_url": "https://github.com/tyrian9905",
+          "followers_url": "https://api.github.com/users/tyrian9905/followers",
+          "following_url": "https://api.github.com/users/tyrian9905/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tyrian9905/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tyrian9905/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tyrian9905/subscriptions",
+          "organizations_url": "https://api.github.com/users/tyrian9905/orgs",
+          "repos_url": "https://api.github.com/users/tyrian9905/repos",
+          "events_url": "https://api.github.com/users/tyrian9905/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tyrian9905/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 0,
+        "created_at": "2026-12-16T03:00:11Z",
+        "updated_at": "2026-12-16T03:42:05Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "vnt2-mipsel-unknown-linux-musl-v2.0.13.zip 使用vnt2_web_mini，有时候配置文件存放在 /overlay/root/ 目录下，有时候存放在 /overlay/ 目录下。",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/243/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/243/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-16T03:00:21Z"
+  },
+  {
+    "id": "23537395950",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 248276533,
+      "login": "codingbiji",
+      "display_login": "codingbiji",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/codingbiji",
+      "avatar_url": "https://avatars.githubusercontent.com/u/248276533?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-15T12:20:06Z"
+  },
+  {
+    "id": "23484083616",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 15809971,
+      "login": "ghuan",
+      "display_login": "ghuan",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ghuan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15809971?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1497183283,
+        "node_id": "R_kgDOWT00Mw",
+        "name": "vnt",
+        "full_name": "ghuan/vnt",
+        "private": false,
+        "owner": {
+          "login": "ghuan",
+          "id": 15809971,
+          "node_id": "MDQ6VXNlcjE1ODA5OTcx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/15809971?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ghuan",
+          "html_url": "https://github.com/ghuan",
+          "followers_url": "https://api.github.com/users/ghuan/followers",
+          "following_url": "https://api.github.com/users/ghuan/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ghuan/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ghuan/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ghuan/subscriptions",
+          "organizations_url": "https://api.github.com/users/ghuan/orgs",
+          "repos_url": "https://api.github.com/users/ghuan/repos",
+          "events_url": "https://api.github.com/users/ghuan/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ghuan/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/ghuan/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/ghuan/vnt",
+        "forks_url": "https://api.github.com/repos/ghuan/vnt/forks",
+        "keys_url": "https://api.github.com/repos/ghuan/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/ghuan/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/ghuan/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/ghuan/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/ghuan/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/ghuan/vnt/events",
+        "assignees_url": "https://api.github.com/repos/ghuan/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/ghuan/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/ghuan/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/ghuan/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/ghuan/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/ghuan/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/ghuan/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/ghuan/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/ghuan/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/ghuan/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/ghuan/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/ghuan/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/ghuan/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/ghuan/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/ghuan/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/ghuan/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/ghuan/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/ghuan/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/ghuan/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/ghuan/vnt/merges",
+        "archive_url": "https://api.github.com/repos/ghuan/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/ghuan/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/ghuan/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/ghuan/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/ghuan/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/ghuan/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/ghuan/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/ghuan/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/ghuan/vnt/deployments",
+        "created_at": "2026-12-15T02:53:34Z",
+        "updated_at": "2026-12-15T02:53:35Z",
+        "pushed_at": "2026-12-15T03:57:55Z",
+        "git_url": "git://github.com/ghuan/vnt.git",
+        "ssh_url": "git@github.com:ghuan/vnt.git",
+        "clone_url": "https://github.com/ghuan/vnt.git",
+        "svn_url": "https://github.com/ghuan/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 9605,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-15T02:53:34Z"
+  },
+  {
+    "id": "23386398214",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 266949830,
+      "login": "lzjmazarine",
+      "display_login": "lzjmazarine",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lzjmazarine",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266949830?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T11:47:43Z"
+  },
+  {
+    "id": "23372075535",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 89824014,
+      "login": "Ns2Kracy",
+      "display_login": "Ns2Kracy",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ns2Kracy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89824014?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-14T09:28:02Z"
+  },
+  {
+    "id": "23234507736",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 46393561,
+      "login": "chengtimmy",
+      "display_login": "chengtimmy",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/chengtimmy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46393561?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-12T19:08:29Z"
+  },
+  {
+    "id": "23220591494",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 169583709,
+      "login": "Free-WanJY",
+      "display_login": "Free-WanJY",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Free-WanJY",
+      "avatar_url": "https://avatars.githubusercontent.com/u/169583709?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-12T15:16:22Z"
+  },
+  {
+    "id": "23207093971",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 1841624,
+      "login": "xiaotu9639",
+      "display_login": "xiaotu9639",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xiaotu9639",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1841624?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-12T11:09:04Z"
+  },
+  {
+    "id": "23201303635",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 53222120,
+      "login": "1036201493",
+      "display_login": "1036201493",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/1036201493",
+      "avatar_url": "https://avatars.githubusercontent.com/u/53222120?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-12T09:13:27Z"
+  },
+  {
+    "id": "23120871358",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 99880684,
+      "login": "sincerely-hello-world",
+      "display_login": "sincerely-hello-world",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/sincerely-hello-world",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99880684?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-11T15:55:04Z"
+  },
+  {
+    "id": "23120620882",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 83062833,
+      "login": "ancly2008",
+      "display_login": "ancly2008",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ancly2008",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83062833?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242",
+        "id": 6805544392,
+        "node_id": "I_kwDOItseUs8AAAABlaRdyA",
+        "number": 242,
+        "title": "2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以",
+        "user": {
+          "login": "tournet",
+          "id": 5100484,
+          "node_id": "MDQ6VXNlcjUxMDA0ODQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5100484?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tournet",
+          "html_url": "https://github.com/tournet",
+          "followers_url": "https://api.github.com/users/tournet/followers",
+          "following_url": "https://api.github.com/users/tournet/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tournet/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tournet/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tournet/subscriptions",
+          "organizations_url": "https://api.github.com/users/tournet/orgs",
+          "repos_url": "https://api.github.com/users/tournet/repos",
+          "events_url": "https://api.github.com/users/tournet/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tournet/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 3,
+        "created_at": "2026-12-05T02:33:22Z",
+        "updated_at": "2026-12-18T02:04:18Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "openwrt 为官网snapshop最新源码编译，vnt2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以，下载的都是vnt2-x86_64-unknown-linux-musl-v2.0.XX.zip，出错提示：\n./vnt2_cli --conf vnt2.config\n2026-12-05T02:27:24.741289635+00:00 INFO version: \"2.0.12\"\n2026-12-05T02:27:24.741654827+00:00 INFO loaded config from \"vnt2.config\"\nIllegal instruction\n\n另外，vnts2最的2.0.10版本也是这个情况，降低到2.0.9版本可以运行",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7626225233",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242#issuecomment-7626225233",
+        "issue_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "id": 7626225233,
+        "node_id": "IC_kwDOItseUs8AAAABxo72UQ",
+        "user": {
+          "login": "ancly2008",
+          "id": 83062833,
+          "node_id": "MDQ6VXNlcjgzMDYyODMz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/83062833?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/ancly2008",
+          "html_url": "https://github.com/ancly2008",
+          "followers_url": "https://api.github.com/users/ancly2008/followers",
+          "following_url": "https://api.github.com/users/ancly2008/following{/other_user}",
+          "gists_url": "https://api.github.com/users/ancly2008/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/ancly2008/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/ancly2008/subscriptions",
+          "organizations_url": "https://api.github.com/users/ancly2008/orgs",
+          "repos_url": "https://api.github.com/users/ancly2008/repos",
+          "events_url": "https://api.github.com/users/ancly2008/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/ancly2008/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-11T15:52:46Z",
+        "updated_at": "2026-12-11T15:52:46Z",
+        "body": "遇到同样的问题，2.0.12 , 2.0.13 在内核5.4 x86上面无法运行，  在内核6.1 x86上面运行正常",
+        "pin": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7626225233/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-11T15:52:46Z"
+  },
+  {
+    "id": "23106122558",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 61483125,
+      "login": "p3ddd",
+      "display_login": "p3ddd",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/p3ddd",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61483125?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-11T13:34:47Z"
+  },
+  {
+    "id": "23049874816",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 57982665,
+      "login": "xajvwei",
+      "display_login": "xajvwei",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xajvwei",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57982665?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "closed",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/211",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/211/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/211/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/211/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/211",
+        "id": 5809986067,
+        "node_id": "I_kwDOItseUs8AAAABWk1aEw",
+        "number": 211,
+        "title": "点到网的互通问题",
+        "user": {
+          "login": "xajvwei",
+          "id": 57982665,
+          "node_id": "MDQ6VXNlcjU3OTgyNjY1",
+          "avatar_url": "https://avatars.githubusercontent.com/u/57982665?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xajvwei",
+          "html_url": "https://github.com/xajvwei",
+          "followers_url": "https://api.github.com/users/xajvwei/followers",
+          "following_url": "https://api.github.com/users/xajvwei/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xajvwei/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xajvwei/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xajvwei/subscriptions",
+          "organizations_url": "https://api.github.com/users/xajvwei/orgs",
+          "repos_url": "https://api.github.com/users/xajvwei/repos",
+          "events_url": "https://api.github.com/users/xajvwei/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xajvwei/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "closed",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-10-12T07:28:15Z",
+        "updated_at": "2026-12-11T03:01:19Z",
+        "closed_at": "2026-12-11T03:01:19Z",
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "部署模式为点到网：点PC，设定的IP是1172.16.0.13，vnt2的地址是10.16.0.13。对端网络为192.168.10.0/24，局域网中有台openwrt的软路由旁挂做转发，内网IP为192.168.10.10/24，VPN2的IP为10.26.0.10，采用自建服务器，使用新版的vtn2，现在从点pc到内网的访问都正常，只是不能通过192.168.10.10访问这个软路由，VNT2的地址也通，采用的软件版本均为目前的最新版。之前使用老版本都可以通，不知道这个问题出在哪里？",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/211/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/211/timeline",
+        "performed_via_github_app": null,
+        "state_reason": "completed",
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-11T03:01:20Z"
+  },
+  {
+    "id": "22905164521",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 367202427,
+      "login": "andy-myhub",
+      "display_login": "andy-myhub",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/andy-myhub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/367202427?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-10T02:00:06Z"
+  },
+  {
+    "id": "22900960713",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 118384041,
+      "login": "weicaixian86",
+      "display_login": "weicaixian86",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/weicaixian86",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118384041?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/223",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/223/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/223/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/223/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/223",
+        "id": 6353237940,
+        "node_id": "I_kwDOItseUs8AAAABeq63tA",
+        "number": 223,
+        "title": "客户端设置0.0.0.0/0,10.26.0.3，使用手机流量时，流量发送到了10.26.0.3，但是DNS查询并没有发送到10.26.0.3，仍然使用的是运营商的DNS，希望能把流量和DNS查询全部发送到10.26.0.3，不知道能否实现功能。",
+        "user": {
+          "login": "weicaixian86",
+          "id": 118384041,
+          "node_id": "U_kgDOBw5lqQ",
+          "avatar_url": "https://avatars.githubusercontent.com/u/118384041?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/weicaixian86",
+          "html_url": "https://github.com/weicaixian86",
+          "followers_url": "https://api.github.com/users/weicaixian86/followers",
+          "following_url": "https://api.github.com/users/weicaixian86/following{/other_user}",
+          "gists_url": "https://api.github.com/users/weicaixian86/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/weicaixian86/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/weicaixian86/subscriptions",
+          "organizations_url": "https://api.github.com/users/weicaixian86/orgs",
+          "repos_url": "https://api.github.com/users/weicaixian86/repos",
+          "events_url": "https://api.github.com/users/weicaixian86/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/weicaixian86/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 1,
+        "created_at": "2026-11-12T15:34:40Z",
+        "updated_at": "2026-12-10T01:10:36Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "客户端设置0.0.0.0/0,10.26.0.3，使用手机流量时，流量发送到了10.26.0.3，但是DNS查询并没有发送到10.26.0.3，仍然使用的是运营商的DNS，希望能把流量和DNS查询全部发送到10.26.0.3，不知道能否实现功能。",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/223/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/223/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7571366576",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/223#issuecomment-7571366576",
+        "issue_url": "https://api.github.com/repos/vnt-dev/vnt/issues/223",
+        "id": 7571366576,
+        "node_id": "IC_kwDOItseUs8AAAABw0nisA",
+        "user": {
+          "login": "weicaixian86",
+          "id": 118384041,
+          "node_id": "U_kgDOBw5lqQ",
+          "avatar_url": "https://avatars.githubusercontent.com/u/118384041?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/weicaixian86",
+          "html_url": "https://github.com/weicaixian86",
+          "followers_url": "https://api.github.com/users/weicaixian86/followers",
+          "following_url": "https://api.github.com/users/weicaixian86/following{/other_user}",
+          "gists_url": "https://api.github.com/users/weicaixian86/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/weicaixian86/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/weicaixian86/subscriptions",
+          "organizations_url": "https://api.github.com/users/weicaixian86/orgs",
+          "repos_url": "https://api.github.com/users/weicaixian86/repos",
+          "events_url": "https://api.github.com/users/weicaixian86/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/weicaixian86/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-10T01:10:36Z",
+        "updated_at": "2026-12-10T01:10:36Z",
+        "body": "完结，增加隧道DNS即可解决。",
+        "pin": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7571366576/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-10T01:10:36Z"
+  },
+  {
+    "id": "22862712735",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 142921043,
+      "login": "fhr555",
+      "display_login": "fhr555",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/fhr555",
+      "avatar_url": "https://avatars.githubusercontent.com/u/142921043?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-09T18:51:16Z"
+  },
+  {
+    "id": "22857805153",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 69852562,
+      "login": "Senkoi",
+      "display_login": "Senkoi",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Senkoi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/69852562?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-09T18:07:35Z"
+  },
+  {
+    "id": "22857793024",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 69852562,
+      "login": "Senkoi",
+      "display_login": "Senkoi",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Senkoi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/69852562?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1490273848,
+        "node_id": "R_kgDOWNPGOA",
+        "name": "vnt",
+        "full_name": "Senkoi/vnt",
+        "private": false,
+        "owner": {
+          "login": "Senkoi",
+          "id": 69852562,
+          "node_id": "MDQ6VXNlcjY5ODUyNTYy",
+          "avatar_url": "https://avatars.githubusercontent.com/u/69852562?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Senkoi",
+          "html_url": "https://github.com/Senkoi",
+          "followers_url": "https://api.github.com/users/Senkoi/followers",
+          "following_url": "https://api.github.com/users/Senkoi/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Senkoi/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Senkoi/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Senkoi/subscriptions",
+          "organizations_url": "https://api.github.com/users/Senkoi/orgs",
+          "repos_url": "https://api.github.com/users/Senkoi/repos",
+          "events_url": "https://api.github.com/users/Senkoi/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Senkoi/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/Senkoi/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/Senkoi/vnt",
+        "forks_url": "https://api.github.com/repos/Senkoi/vnt/forks",
+        "keys_url": "https://api.github.com/repos/Senkoi/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/Senkoi/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/Senkoi/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/Senkoi/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/Senkoi/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/Senkoi/vnt/events",
+        "assignees_url": "https://api.github.com/repos/Senkoi/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/Senkoi/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/Senkoi/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/Senkoi/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/Senkoi/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/Senkoi/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/Senkoi/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/Senkoi/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/Senkoi/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/Senkoi/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/Senkoi/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/Senkoi/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/Senkoi/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/Senkoi/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/Senkoi/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/Senkoi/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/Senkoi/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/Senkoi/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/Senkoi/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/Senkoi/vnt/merges",
+        "archive_url": "https://api.github.com/repos/Senkoi/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/Senkoi/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/Senkoi/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/Senkoi/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/Senkoi/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/Senkoi/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/Senkoi/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/Senkoi/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/Senkoi/vnt/deployments",
+        "created_at": "2026-12-09T18:07:26Z",
+        "updated_at": "2026-12-09T18:07:27Z",
+        "pushed_at": "2026-11-28T12:23:50Z",
+        "git_url": "git://github.com/Senkoi/vnt.git",
+        "ssh_url": "git@github.com:Senkoi/vnt.git",
+        "clone_url": "https://github.com/Senkoi/vnt.git",
+        "svn_url": "https://github.com/Senkoi/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 9561,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-09T18:07:26Z"
+  },
+  {
+    "id": "22818105472",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 9104807,
+      "login": "imaomao",
+      "display_login": "imaomao",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/imaomao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9104807?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-09T12:14:14Z"
+  },
+  {
+    "id": "22756368712",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 81990728,
+      "login": "bwcummings1",
+      "display_login": "bwcummings1",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bwcummings1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/81990728?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-09T00:22:42Z"
+  },
+  {
+    "id": "22668344776",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 100586591,
+      "login": "MrBarryXu",
+      "display_login": "MrBarryXu",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/MrBarryXu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100586591?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-08T10:24:56Z"
+  },
+  {
+    "id": "22550366349",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 40571328,
+      "login": "kuuhaku-00",
+      "display_login": "kuuhaku-00",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kuuhaku-00",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40571328?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-07T14:04:34Z"
+  },
+  {
+    "id": "22474989588",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 39015085,
+      "login": "denastria",
+      "display_login": "denastria",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/denastria",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39015085?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-06T22:03:27Z"
+  },
+  {
+    "id": "22383878894",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 27399420,
+      "login": "LyceumHewun",
+      "display_login": "LyceumHewun",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/LyceumHewun",
+      "avatar_url": "https://avatars.githubusercontent.com/u/27399420?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-05T16:42:46Z"
+  },
+  {
+    "id": "22359901255",
+    "type": "IssueCommentEvent",
+    "actor": {
+      "id": 15092676,
+      "login": "xieqiyou",
+      "display_login": "xieqiyou",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xieqiyou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15092676?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "created",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242",
+        "id": 6805544392,
+        "node_id": "I_kwDOItseUs8AAAABlaRdyA",
+        "number": 242,
+        "title": "2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以",
+        "user": {
+          "login": "tournet",
+          "id": 5100484,
+          "node_id": "MDQ6VXNlcjUxMDA0ODQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5100484?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tournet",
+          "html_url": "https://github.com/tournet",
+          "followers_url": "https://api.github.com/users/tournet/followers",
+          "following_url": "https://api.github.com/users/tournet/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tournet/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tournet/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tournet/subscriptions",
+          "organizations_url": "https://api.github.com/users/tournet/orgs",
+          "repos_url": "https://api.github.com/users/tournet/repos",
+          "events_url": "https://api.github.com/users/tournet/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tournet/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 3,
+        "created_at": "2026-12-05T02:33:22Z",
+        "updated_at": "2026-12-18T02:04:18Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "openwrt 为官网snapshop最新源码编译，vnt2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以，下载的都是vnt2-x86_64-unknown-linux-musl-v2.0.XX.zip，出错提示：\n./vnt2_cli --conf vnt2.config\n2026-12-05T02:27:24.741289635+00:00 INFO version: \"2.0.12\"\n2026-12-05T02:27:24.741654827+00:00 INFO loaded config from \"vnt2.config\"\nIllegal instruction\n\n另外，vnts2最的2.0.10版本也是这个情况，降低到2.0.9版本可以运行",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      },
+      "comment": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7435179318",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242#issuecomment-7435179318",
+        "issue_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "id": 7435179318,
+        "node_id": "IC_kwDOItseUs8AAAABuyvVNg",
+        "user": {
+          "login": "xieqiyou",
+          "id": 15092676,
+          "node_id": "MDQ6VXNlcjE1MDkyNjc2",
+          "avatar_url": "https://avatars.githubusercontent.com/u/15092676?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/xieqiyou",
+          "html_url": "https://github.com/xieqiyou",
+          "followers_url": "https://api.github.com/users/xieqiyou/followers",
+          "following_url": "https://api.github.com/users/xieqiyou/following{/other_user}",
+          "gists_url": "https://api.github.com/users/xieqiyou/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/xieqiyou/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/xieqiyou/subscriptions",
+          "organizations_url": "https://api.github.com/users/xieqiyou/orgs",
+          "repos_url": "https://api.github.com/users/xieqiyou/repos",
+          "events_url": "https://api.github.com/users/xieqiyou/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/xieqiyou/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "created_at": "2026-12-05T08:49:43Z",
+        "updated_at": "2026-12-05T09:15:18Z",
+        "body": "碰到同样问题让AI查的回复。\ncpu太老了不支持AVX\n\n我让AI改了一下acitons编译出来的vnt 2.0.13 https://github.com/xieqiyou/im23/actions/runs/46129424013\nvnts 2.0.10 https://github.com/xieqiyou/im23/actions/runs/47091885695\nVNT崩掉AI分析的原因\n环境：Intel Pentium Gold G6405 （ARK 官方指令集仅 SSE4.1/SSE4.2，无 AVX），ImmortalWrt 25.12 x86_64 裸机，musl 静态包。\n现象：vnt2_web --conf <配置> 启动后 1~2ms SIGILL，日志停在 Starting VNT service；不带 --conf 正常；v2.0.11 带同一份配置完全正常。\n定位：si_code=ILL_ILLOPN，dmesg 每次同一 RVA 0x53b478；gdb 取指为\n0x53b478: vpxor %xmm0,%xmm0,%xmm0 / +0xb: movq $0x1,(%rdi) / +0x10: vmovdqu %ymm0,0x8(%rdi) / ret\n——一个返回 {tag,[u8;32]} 的小函数被按 AVX 编译，且无 is_x86_feature_detected! 门控。\n对比：两版二进制 AVX 指令数一致（vzeroupper 41/41，vp* 2321/2332），Cargo.lock 第三方依赖零变化 → 版本回归，非依赖升级。\n建议：发布包改用 -C target-cpu=x86-64（SSE2 基线），或对该函数加运行时特性检测。\n证书生成路径上出现了一段无 CPUID 门控的 VEX 编码（0x53b478: vpxor/vmovdqu %ymm0，被 7 处直接 call 调用），2.0.11 同位置完全没有这段指令。在无 AVX 的 Pentium Gold G6405 上，--conf 启动 1ms 即 SIGILL，si_addr 每次固定同一 RVA。\n发布包显式固定基线 -C target-cpu=x86-64，或 固定 rustc 版本（不要跟 ubuntu-latest 漂移），并对证书生成那段加 is_x86_feature_detected! 门控\n\nvnts崩掉的AI分析的原因，我是看不懂，\n根因已经确定，而且比“AVX 指令集”这层说法更具体：出问题的是 SQLite 的 C 代码，不是 Rust，也不是 ring 的汇编。​\n证据链\n我把官方 2.0.9 和 2.0.10 都下载下来，并按你给的偏移做了反查，偏移 0x497717：\n1. 位置在 SQLite 段内。​ 该地址前后 1MB 的代码引用的字符串全是 SQLite 的：USE TEMP B-TREE FOR %s、no query solution、SQLITE_TMPDIR、fts5vocab。\n2. 崩溃函数由 GCC 编译的 C 代码构成，不是 Rust：endbr64 + fs:[0x28] 栈保护 + GCC 特有的 va_arg 展开（cmp edx,0x30; cmovae rax,[rsp+8]）+ notrack jmp 跳表 + 直接写 [rip+...] 静态区。它在做的是变参函数按类型把参数拷进全局结构体：拷 64 字节的那一支正是 sqlite3_mem_methods，拷 72 字节（rep movsd）的那一支是 sqlite3_pcache_methods2 —— 也就是 sqlite3_config()。崩溃点就是它用 vmovdqu %ymm0 搬这个 64 字节结构体。\n3. 这段代码在 2.0.9 里根本不存在。​ cmp edx,0x30; cmovae 这个 GCC 变参惯用式：2.0.9 出现 0 次，2.0.10 出现 14 次（两版 SQLite 版本不同）。\n4. AVX 的实际分布（按 64KB 分桶统计，也纠正一下我前面的推断）：2.0.9 的 3873 条 ymm 全在加密汇编簇（0x23/0x2b/0x2f/0x41）；2.0.10 的 6887 条里，大头 3857 条在 0x44/0x45（新版 ryke/ring 的加密汇编，有 CPUID 门控，合法）。​真正致命的是 SQLite 段（0x48–0x50）那 80 条，2.0.9 同段是 0。\n一句话结论：2.0.10 的 sqlite3.c 是用带 AVX 的 C 编译参数编出来的，sqlx 起 sqlite 工作线程时命中第一条 vmovdqu %ymm0 就 SIGILL。这和你 vnt2 2.0.11→2.0.12 是同一类工具链漂移，只不过这次问题出在 C 侧——RUSTFLAGS 完全管不到 C 代码，所以你在 vnt2 上那套办法在这里无效。同样说明：我们 CI 之前编出的包和官方 2.0.10 指纹一模一样（7926584 字节、ymm 6887），因为它也没设 CFLAGS。",
+        "pin": null,
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments/7435179318/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "performed_via_github_app": null,
+        "minimized": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T08:49:43Z"
+  },
+  {
+    "id": "22341757390",
+    "type": "IssuesEvent",
+    "actor": {
+      "id": 5100484,
+      "login": "tournet",
+      "display_login": "tournet",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/tournet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5100484?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "opened",
+      "issue": {
+        "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242",
+        "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/labels{/name}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/comments",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/events",
+        "html_url": "https://github.com/vnt-dev/vnt/issues/242",
+        "id": 6805544392,
+        "node_id": "I_kwDOItseUs8AAAABlaRdyA",
+        "number": 242,
+        "title": "2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以",
+        "user": {
+          "login": "tournet",
+          "id": 5100484,
+          "node_id": "MDQ6VXNlcjUxMDA0ODQ=",
+          "avatar_url": "https://avatars.githubusercontent.com/u/5100484?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/tournet",
+          "html_url": "https://github.com/tournet",
+          "followers_url": "https://api.github.com/users/tournet/followers",
+          "following_url": "https://api.github.com/users/tournet/following{/other_user}",
+          "gists_url": "https://api.github.com/users/tournet/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/tournet/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/tournet/subscriptions",
+          "organizations_url": "https://api.github.com/users/tournet/orgs",
+          "repos_url": "https://api.github.com/users/tournet/repos",
+          "events_url": "https://api.github.com/users/tournet/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/tournet/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "labels": [],
+        "state": "open",
+        "locked": false,
+        "assignees": [],
+        "milestone": null,
+        "comments": 3,
+        "created_at": "2026-12-05T02:33:22Z",
+        "updated_at": "2026-12-18T02:04:18Z",
+        "closed_at": null,
+        "assignee": null,
+        "issue_field_values": [],
+        "type": null,
+        "active_lock_reason": null,
+        "sub_issues_summary": {
+          "total": 0,
+          "completed": 0,
+          "percent_completed": 0
+        },
+        "issue_dependencies_summary": {
+          "blocked_by": 0,
+          "total_blocked_by": 0,
+          "blocking": 0,
+          "total_blocking": 0
+        },
+        "body": "openwrt 为官网snapshop最新源码编译，vnt2.0.12和2.0.13 x86_64版本在openwrt x86_64环境下不能运行，版本降低到2.0.11可以，下载的都是vnt2-x86_64-unknown-linux-musl-v2.0.XX.zip，出错提示：\n./vnt2_cli --conf vnt2.config\n2026-12-05T02:27:24.741289635+00:00 INFO version: \"2.0.12\"\n2026-12-05T02:27:24.741654827+00:00 INFO loaded config from \"vnt2.config\"\nIllegal instruction\n\n另外，vnts2最的2.0.10版本也是这个情况，降低到2.0.9版本可以运行",
+        "reactions": {
+          "url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/reactions",
+          "total_count": 0,
+          "+1": 0,
+          "-1": 0,
+          "laugh": 0,
+          "hooray": 0,
+          "confused": 0,
+          "heart": 0,
+          "rocket": 0,
+          "eyes": 0
+        },
+        "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/242/timeline",
+        "performed_via_github_app": null,
+        "state_reason": null,
+        "pinned_comment": null
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-05T02:33:24Z"
+  },
+  {
+    "id": "22271959294",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 74813341,
+      "login": "bob240",
+      "display_login": "bob240",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bob240",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74813341?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1483557607,
+        "node_id": "R_kgDOWG1K5w",
+        "name": "vnt",
+        "full_name": "bob240/vnt",
+        "private": false,
+        "owner": {
+          "login": "bob240",
+          "id": 74813341,
+          "node_id": "MDQ6VXNlcjc0ODEzMzQx",
+          "avatar_url": "https://avatars.githubusercontent.com/u/74813341?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/bob240",
+          "html_url": "https://github.com/bob240",
+          "followers_url": "https://api.github.com/users/bob240/followers",
+          "following_url": "https://api.github.com/users/bob240/following{/other_user}",
+          "gists_url": "https://api.github.com/users/bob240/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/bob240/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/bob240/subscriptions",
+          "organizations_url": "https://api.github.com/users/bob240/orgs",
+          "repos_url": "https://api.github.com/users/bob240/repos",
+          "events_url": "https://api.github.com/users/bob240/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/bob240/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/bob240/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/bob240/vnt",
+        "forks_url": "https://api.github.com/repos/bob240/vnt/forks",
+        "keys_url": "https://api.github.com/repos/bob240/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/bob240/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/bob240/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/bob240/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/bob240/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/bob240/vnt/events",
+        "assignees_url": "https://api.github.com/repos/bob240/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/bob240/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/bob240/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/bob240/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/bob240/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/bob240/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/bob240/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/bob240/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/bob240/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/bob240/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/bob240/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/bob240/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/bob240/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/bob240/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/bob240/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/bob240/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/bob240/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/bob240/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/bob240/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/bob240/vnt/merges",
+        "archive_url": "https://api.github.com/repos/bob240/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/bob240/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/bob240/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/bob240/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/bob240/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/bob240/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/bob240/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/bob240/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/bob240/vnt/deployments",
+        "created_at": "2026-12-04T13:44:25Z",
+        "updated_at": "2026-12-04T13:44:26Z",
+        "pushed_at": "2026-11-28T12:23:50Z",
+        "git_url": "git://github.com/bob240/vnt.git",
+        "ssh_url": "git@github.com:bob240/vnt.git",
+        "clone_url": "https://github.com/bob240/vnt.git",
+        "svn_url": "https://github.com/bob240/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 9561,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-04T13:44:25Z"
+  },
+  {
+    "id": "22259054789",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 34179829,
+      "login": "Neo-Pluto",
+      "display_login": "Neo-Pluto",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Neo-Pluto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34179829?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T11:23:28Z"
+  },
+  {
+    "id": "22220834603",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 18110319,
+      "login": "zhouzongyan",
+      "display_login": "zhouzongyan",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/zhouzongyan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18110319?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T03:40:51Z"
+  },
+  {
+    "id": "22213294212",
+    "type": "ForkEvent",
+    "actor": {
+      "id": 59443490,
+      "login": "grabletime",
+      "display_login": "grabletime",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/grabletime",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59443490?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "forked",
+      "forkee": {
+        "id": 1482903041,
+        "node_id": "R_kgDOWGNOAQ",
+        "name": "vnt",
+        "full_name": "grabletime/vnt",
+        "private": false,
+        "owner": {
+          "login": "grabletime",
+          "id": 59443490,
+          "node_id": "MDQ6VXNlcjU5NDQzNDkw",
+          "avatar_url": "https://avatars.githubusercontent.com/u/59443490?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/grabletime",
+          "html_url": "https://github.com/grabletime",
+          "followers_url": "https://api.github.com/users/grabletime/followers",
+          "following_url": "https://api.github.com/users/grabletime/following{/other_user}",
+          "gists_url": "https://api.github.com/users/grabletime/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/grabletime/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/grabletime/subscriptions",
+          "organizations_url": "https://api.github.com/users/grabletime/orgs",
+          "repos_url": "https://api.github.com/users/grabletime/repos",
+          "events_url": "https://api.github.com/users/grabletime/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/grabletime/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "html_url": "https://github.com/grabletime/vnt",
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "fork": true,
+        "url": "https://api.github.com/repos/grabletime/vnt",
+        "forks_url": "https://api.github.com/repos/grabletime/vnt/forks",
+        "keys_url": "https://api.github.com/repos/grabletime/vnt/keys{/key_id}",
+        "collaborators_url": "https://api.github.com/repos/grabletime/vnt/collaborators{/collaborator}",
+        "teams_url": "https://api.github.com/repos/grabletime/vnt/teams",
+        "hooks_url": "https://api.github.com/repos/grabletime/vnt/hooks",
+        "issue_events_url": "https://api.github.com/repos/grabletime/vnt/issues/events{/number}",
+        "events_url": "https://api.github.com/repos/grabletime/vnt/events",
+        "assignees_url": "https://api.github.com/repos/grabletime/vnt/assignees{/user}",
+        "branches_url": "https://api.github.com/repos/grabletime/vnt/branches{/branch}",
+        "tags_url": "https://api.github.com/repos/grabletime/vnt/tags",
+        "blobs_url": "https://api.github.com/repos/grabletime/vnt/git/blobs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/grabletime/vnt/git/tags{/sha}",
+        "git_refs_url": "https://api.github.com/repos/grabletime/vnt/git/refs{/sha}",
+        "trees_url": "https://api.github.com/repos/grabletime/vnt/git/trees{/sha}",
+        "statuses_url": "https://api.github.com/repos/grabletime/vnt/statuses/{sha}",
+        "languages_url": "https://api.github.com/repos/grabletime/vnt/languages",
+        "stargazers_url": "https://api.github.com/repos/grabletime/vnt/stargazers",
+        "contributors_url": "https://api.github.com/repos/grabletime/vnt/contributors",
+        "subscribers_url": "https://api.github.com/repos/grabletime/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/grabletime/vnt/subscription",
+        "commits_url": "https://api.github.com/repos/grabletime/vnt/commits{/sha}",
+        "git_commits_url": "https://api.github.com/repos/grabletime/vnt/git/commits{/sha}",
+        "comments_url": "https://api.github.com/repos/grabletime/vnt/comments{/number}",
+        "issue_comment_url": "https://api.github.com/repos/grabletime/vnt/issues/comments{/number}",
+        "contents_url": "https://api.github.com/repos/grabletime/vnt/contents/{+path}",
+        "compare_url": "https://api.github.com/repos/grabletime/vnt/compare/{base}...{head}",
+        "merges_url": "https://api.github.com/repos/grabletime/vnt/merges",
+        "archive_url": "https://api.github.com/repos/grabletime/vnt/{archive_format}{/ref}",
+        "downloads_url": "https://api.github.com/repos/grabletime/vnt/downloads",
+        "issues_url": "https://api.github.com/repos/grabletime/vnt/issues{/number}",
+        "pulls_url": "https://api.github.com/repos/grabletime/vnt/pulls{/number}",
+        "milestones_url": "https://api.github.com/repos/grabletime/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/grabletime/vnt/notifications{?since,all,participating}",
+        "labels_url": "https://api.github.com/repos/grabletime/vnt/labels{/name}",
+        "releases_url": "https://api.github.com/repos/grabletime/vnt/releases{/id}",
+        "deployments_url": "https://api.github.com/repos/grabletime/vnt/deployments",
+        "created_at": "2026-12-04T02:00:32Z",
+        "updated_at": "2026-12-04T02:00:33Z",
+        "pushed_at": "2026-11-28T12:23:50Z",
+        "git_url": "git://github.com/grabletime/vnt.git",
+        "ssh_url": "git@github.com:grabletime/vnt.git",
+        "clone_url": "https://github.com/grabletime/vnt.git",
+        "svn_url": "https://github.com/grabletime/vnt",
+        "homepage": "https://rustvnt.com",
+        "size": 9561,
+        "stargazers_count": 0,
+        "watchers_count": 0,
+        "language": null,
+        "has_issues": false,
+        "has_projects": true,
+        "has_downloads": false,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_discussions": false,
+        "forks_count": 0,
+        "mirror_url": null,
+        "archived": false,
+        "disabled": false,
+        "open_issues_count": 0,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "allow_forking": true,
+        "is_template": false,
+        "web_commit_signoff_required": false,
+        "has_pull_requests": true,
+        "pull_request_creation_policy": "all",
+        "topics": [],
+        "visibility": "public",
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 0,
+        "default_branch": "main"
+      }
+    },
+    "public": true,
+    "created_at": "2026-12-04T02:00:32Z"
+  },
+  {
+    "id": "22213279795",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 59443490,
+      "login": "grabletime",
+      "display_login": "grabletime",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/grabletime",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59443490?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-04T02:00:24Z"
+  },
+  {
+    "id": "21974591360",
+    "type": "WatchEvent",
+    "actor": {
+      "id": 214850486,
+      "login": "77155331",
+      "display_login": "77155331",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/77155331",
+      "avatar_url": "https://avatars.githubusercontent.com/u/214850486?"
+    },
+    "repo": {
+      "id": 584785490,
+      "name": "vnt-dev/vnt",
+      "url": "https://api.github.com/repos/vnt-dev/vnt"
+    },
+    "payload": {
+      "action": "started"
+    },
+    "public": true,
+    "created_at": "2026-12-02T07:57:08Z"
+  }
+]

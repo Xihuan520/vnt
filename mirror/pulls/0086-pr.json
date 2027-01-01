@@ -1,0 +1,2400 @@
+{
+  "number": 86,
+  "is_pr": true,
+  "issue": {
+    "url": "https://api.github.com/repos/vnt-dev/vnt/issues/86",
+    "repository_url": "https://api.github.com/repos/vnt-dev/vnt",
+    "labels_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/labels{/name}",
+    "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/comments",
+    "events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/events",
+    "html_url": "https://github.com/vnt-dev/vnt/pull/86",
+    "id": 2477020992,
+    "node_id": "PR_kwDOItseUs547iZa",
+    "number": 86,
+    "title": "1.2.x",
+    "user": {
+      "login": "vnt-dev",
+      "id": 49143209,
+      "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vnt-dev",
+      "html_url": "https://github.com/vnt-dev",
+      "followers_url": "https://api.github.com/users/vnt-dev/followers",
+      "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+      "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+      "repos_url": "https://api.github.com/users/vnt-dev/repos",
+      "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "labels": [],
+    "state": "closed",
+    "locked": false,
+    "assignees": [],
+    "milestone": null,
+    "comments": 0,
+    "created_at": "2024-08-21T04:24:36Z",
+    "updated_at": "2024-08-21T09:00:35Z",
+    "closed_at": "2024-08-21T09:00:35Z",
+    "assignee": null,
+    "author_association": "OWNER",
+    "issue_field_values": [],
+    "type": null,
+    "active_lock_reason": null,
+    "draft": false,
+    "pull_request": {
+      "url": "https://api.github.com/repos/vnt-dev/vnt/pulls/86",
+      "html_url": "https://github.com/vnt-dev/vnt/pull/86",
+      "diff_url": "https://github.com/vnt-dev/vnt/pull/86.diff",
+      "patch_url": "https://github.com/vnt-dev/vnt/pull/86.patch",
+      "merged_at": "2024-08-21T09:00:35Z"
+    },
+    "body": null,
+    "closed_by": {
+      "login": "vnt-dev",
+      "id": 49143209,
+      "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vnt-dev",
+      "html_url": "https://github.com/vnt-dev",
+      "followers_url": "https://api.github.com/users/vnt-dev/followers",
+      "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+      "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+      "repos_url": "https://api.github.com/users/vnt-dev/repos",
+      "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "timeline_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/timeline",
+    "performed_via_github_app": null,
+    "state_reason": null
+  },
+  "comments": [],
+  "timeline": [
+    {
+      "sha": "0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "node_id": "C_kwDOItseUtoAKDBmOWFjMmFjODc5YmI1YzM2MzU1YzdmZWUyNjZlMDliZTBjM2M5YTQ",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-05T12:44:54Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-05T12:44:54Z"
+      },
+      "tree": {
+        "sha": "28a63e934583df19a782cea5706920c8377fdaae",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/28a63e934583df19a782cea5706920c8377fdaae"
+      },
+      "message": "NAT1下的tcp打洞",
+      "parents": [
+        {
+          "sha": "4347ed68c3ea2a6a59576217aa8c3ae23f13f583",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/4347ed68c3ea2a6a59576217aa8c3ae23f13f583",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/4347ed68c3ea2a6a59576217aa8c3ae23f13f583"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "afff49e61acd0316059606e30256787855eb919f",
+      "node_id": "C_kwDOItseUtoAKGFmZmY0OWU2MWFjZDAzMTYwNTk2MDZlMzAyNTY3ODc4NTVlYjkxOWY",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/afff49e61acd0316059606e30256787855eb919f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/afff49e61acd0316059606e30256787855eb919f",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-06T14:03:18Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-06T14:03:18Z"
+      },
+      "tree": {
+        "sha": "3f9be9db16928bf29678049a168df755fdd9212e",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/3f9be9db16928bf29678049a168df755fdd9212e"
+      },
+      "message": "set_reuse_port",
+      "parents": [
+        {
+          "sha": "0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "node_id": "C_kwDOItseUtoAKGRjNGU0NzJmMjA0MmUzNWFjMGMxMzEwMzQwZmNiNTA2ODNjYmY3M2Y",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:29:55Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:29:55Z"
+      },
+      "tree": {
+        "sha": "daa3b592f56cc874d2433e8deb51ceb60df45f53",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/daa3b592f56cc874d2433e8deb51ceb60df45f53"
+      },
+      "message": "提示虚拟网卡创建失败的信息",
+      "parents": [
+        {
+          "sha": "afff49e61acd0316059606e30256787855eb919f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/afff49e61acd0316059606e30256787855eb919f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/afff49e61acd0316059606e30256787855eb919f"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "node_id": "C_kwDOItseUtoAKGZjNmJmNDA3YzRiZWNjMjFkOGFhZTUyNjA3MDdiOTRhYzhhODkzZTA",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:32:19Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:32:19Z"
+      },
+      "tree": {
+        "sha": "c44ae89b8ff263f2faf0db1f24cc53c059bc041d",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/c44ae89b8ff263f2faf0db1f24cc53c059bc041d"
+      },
+      "message": "wintun.dll校验失败则返回提示",
+      "parents": [
+        {
+          "sha": "dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/dc4e472f2042e35ac0c1310340fcb50683cbf73f"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "node_id": "C_kwDOItseUtoAKDhlMWE4ZmE3ZjBhNWVkYjdiNzg2NjkzMmI5M2Y2OWU3ZTc3OWMzNzE",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:48:58Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T13:48:58Z"
+      },
+      "tree": {
+        "sha": "7cd28f6211fe35859ab9902c0c5aa6e301bfc195",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/7cd28f6211fe35859ab9902c0c5aa6e301bfc195"
+      },
+      "message": "增加feature判断",
+      "parents": [
+        {
+          "sha": "fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/fc6bf407c4becc21d8aae5260707b94ac8a893e0"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "803af552467529f4b5706aba224ff49a3663afa0",
+      "node_id": "C_kwDOItseUtoAKDgwM2FmNTUyNDY3NTI5ZjRiNTcwNmFiYTIyNGZmNDlhMzY2M2FmYTA",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/803af552467529f4b5706aba224ff49a3663afa0",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/803af552467529f4b5706aba224ff49a3663afa0",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T14:34:48Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T14:34:48Z"
+      },
+      "tree": {
+        "sha": "8f0052c973746991fc0602323908df7a72d339a2",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/8f0052c973746991fc0602323908df7a72d339a2"
+      },
+      "message": "增加日志",
+      "parents": [
+        {
+          "sha": "8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "node_id": "C_kwDOItseUtoAKDdlMGRlMmM0ZTYyZTE5OGM0NzYzZTdkYjhiZGM0MGQ5MjA0ODE2MDU",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T15:14:13Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-07T15:14:13Z"
+      },
+      "tree": {
+        "sha": "229c4d6a4e1124d5890a00f33a7105007ae5ebe1",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/229c4d6a4e1124d5890a00f33a7105007ae5ebe1"
+      },
+      "message": "忽略绑定失败的错误",
+      "parents": [
+        {
+          "sha": "803af552467529f4b5706aba224ff49a3663afa0",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/803af552467529f4b5706aba224ff49a3663afa0",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/803af552467529f4b5706aba224ff49a3663afa0"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "node_id": "C_kwDOItseUtoAKGU2Y2ZkZWM5YzY0YTY2M2M0MWVhZjcyOGY0YWVlODRkNGEzNTUyNTY",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T12:38:58Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T12:38:58Z"
+      },
+      "tree": {
+        "sha": "c486bb7b68178d95ebdf12c88a904ae36db95887",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/c486bb7b68178d95ebdf12c88a904ae36db95887"
+      },
+      "message": "调整默认网卡的逻辑",
+      "parents": [
+        {
+          "sha": "7e0de2c4e62e198c4763e7db8bdc40d920481605",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/7e0de2c4e62e198c4763e7db8bdc40d920481605"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "7901407d69b9e7af8342bb5d21694044770a7add",
+      "node_id": "C_kwDOItseUtoAKDc5MDE0MDdkNjliOWU3YWY4MzQyYmI1ZDIxNjk0MDQ0NzcwYTdhZGQ",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7901407d69b9e7af8342bb5d21694044770a7add",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/7901407d69b9e7af8342bb5d21694044770a7add",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T13:30:19Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T13:30:19Z"
+      },
+      "tree": {
+        "sha": "4d1e9f8475872af2096c6305182f2bc8fc0a255c",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/4d1e9f8475872af2096c6305182f2bc8fc0a255c"
+      },
+      "message": "解决已知问题",
+      "parents": [
+        {
+          "sha": "e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/e6cfdec9c64a663c41eaf728f4aee84d4a355256"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "2fbdfe920e39f8de21347c601f61c7801846738f",
+      "node_id": "C_kwDOItseUtoAKDJmYmRmZTkyMGUzOWY4ZGUyMTM0N2M2MDFmNjFjNzgwMTg0NjczOGY",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/2fbdfe920e39f8de21347c601f61c7801846738f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/2fbdfe920e39f8de21347c601f61c7801846738f",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T14:02:46Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-08T14:02:46Z"
+      },
+      "tree": {
+        "sha": "06b9f2d9746074c6fddb0bfdf6f690f0c7670e7d",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/06b9f2d9746074c6fddb0bfdf6f690f0c7670e7d"
+      },
+      "message": "增加绑定网卡",
+      "parents": [
+        {
+          "sha": "7901407d69b9e7af8342bb5d21694044770a7add",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7901407d69b9e7af8342bb5d21694044770a7add",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/7901407d69b9e7af8342bb5d21694044770a7add"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "ce02b30b2be908043bab590fd784145a16b402bb",
+      "node_id": "C_kwDOItseUtoAKGNlMDJiMzBiMmJlOTA4MDQzYmFiNTkwZmQ3ODQxNDVhMTZiNDAyYmI",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/ce02b30b2be908043bab590fd784145a16b402bb",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/ce02b30b2be908043bab590fd784145a16b402bb",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-12T14:04:17Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-12T14:04:17Z"
+      },
+      "tree": {
+        "sha": "e193c850347d45f85c3e8a83d8b308aea6ead1c3",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/e193c850347d45f85c3e8a83d8b308aea6ead1c3"
+      },
+      "message": "去除默认绑定网卡的逻辑",
+      "parents": [
+        {
+          "sha": "2fbdfe920e39f8de21347c601f61c7801846738f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/2fbdfe920e39f8de21347c601f61c7801846738f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/2fbdfe920e39f8de21347c601f61c7801846738f"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "sha": "96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "node_id": "C_kwDOItseUtoAKDk2YjY3YzYxNjIzMzJkMWExY2I5MWNkNmI1Y2JiZDNlMWFjOTZkMzU",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "author": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-12T14:04:31Z"
+      },
+      "committer": {
+        "name": "lbl8603",
+        "email": "49143209+lbl8603@users.noreply.github.com",
+        "date": "2024-08-12T14:04:31Z"
+      },
+      "tree": {
+        "sha": "d5c412cc661d6dd32a9fd449c2b35d6f79690720",
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/d5c412cc661d6dd32a9fd449c2b35d6f79690720"
+      },
+      "message": "更新文档",
+      "parents": [
+        {
+          "sha": "ce02b30b2be908043bab590fd784145a16b402bb",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/ce02b30b2be908043bab590fd784145a16b402bb",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/ce02b30b2be908043bab590fd784145a16b402bb"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "event": "committed"
+    },
+    {
+      "id": 13957032748,
+      "node_id": "ME_lADOItseUs6TpFdAzwAAAAM_52ss",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/issues/events/13957032748",
+      "actor": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "event": "merged",
+      "commit_id": "129ca1ec859bd296b183d83234cf7a7ad147e129",
+      "commit_url": "https://api.github.com/repos/vnt-dev/vnt/commits/129ca1ec859bd296b183d83234cf7a7ad147e129",
+      "created_at": "2024-08-21T09:00:35Z",
+      "performed_via_github_app": null
+    },
+    {
+      "id": 13957032764,
+      "node_id": "CE_lADOItseUs6TpFdAzwAAAAM_52s8",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/issues/events/13957032764",
+      "actor": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "event": "closed",
+      "commit_id": null,
+      "commit_url": null,
+      "created_at": "2024-08-21T09:00:35Z",
+      "state_reason": null,
+      "intent": null,
+      "performed_via_github_app": null
+    }
+  ],
+  "pull": {
+    "url": "https://api.github.com/repos/vnt-dev/vnt/pulls/86",
+    "id": 2028873306,
+    "node_id": "PR_kwDOItseUs547iZa",
+    "html_url": "https://github.com/vnt-dev/vnt/pull/86",
+    "diff_url": "https://github.com/vnt-dev/vnt/pull/86.diff",
+    "patch_url": "https://github.com/vnt-dev/vnt/pull/86.patch",
+    "issue_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86",
+    "commits_url": "https://api.github.com/repos/vnt-dev/vnt/pulls/86/commits",
+    "review_comments_url": "https://api.github.com/repos/vnt-dev/vnt/pulls/86/comments",
+    "review_comment_url": "https://api.github.com/repos/vnt-dev/vnt/pulls/comments{/number}",
+    "comments_url": "https://api.github.com/repos/vnt-dev/vnt/issues/86/comments",
+    "statuses_url": "https://api.github.com/repos/vnt-dev/vnt/statuses/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+    "number": 86,
+    "state": "closed",
+    "locked": false,
+    "title": "1.2.x",
+    "user": {
+      "login": "vnt-dev",
+      "id": 49143209,
+      "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vnt-dev",
+      "html_url": "https://github.com/vnt-dev",
+      "followers_url": "https://api.github.com/users/vnt-dev/followers",
+      "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+      "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+      "repos_url": "https://api.github.com/users/vnt-dev/repos",
+      "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": null,
+    "labels": [],
+    "milestone": null,
+    "active_lock_reason": null,
+    "created_at": "2024-08-21T04:24:36Z",
+    "updated_at": "2024-08-21T09:00:35Z",
+    "closed_at": "2024-08-21T09:00:35Z",
+    "merged_at": "2024-08-21T09:00:35Z",
+    "merge_commit_sha": "129ca1ec859bd296b183d83234cf7a7ad147e129",
+    "assignee": null,
+    "assignees": [],
+    "requested_reviewers": [],
+    "requested_teams": [],
+    "head": {
+      "label": "vnt-dev:1.2.x",
+      "ref": "1.2.x",
+      "repo": {
+        "id": 584785490,
+        "node_id": "R_kgDOItseUg",
+        "name": "vnt",
+        "full_name": "vnt-dev/vnt",
+        "owner": {
+          "login": "vnt-dev",
+          "id": 49143209,
+          "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vnt-dev",
+          "html_url": "https://github.com/vnt-dev",
+          "followers_url": "https://api.github.com/users/vnt-dev/followers",
+          "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+          "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+          "repos_url": "https://api.github.com/users/vnt-dev/repos",
+          "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "homepage": "https://rustvnt.com",
+        "language": "Rust",
+        "visibility": "public",
+        "is_template": false,
+        "topics": [
+          "nat",
+          "p2p",
+          "proxy",
+          "rust",
+          "vpn"
+        ],
+        "forks_count": 371,
+        "forks": 371,
+        "stargazers_count": 3314,
+        "watchers_count": 3314,
+        "watchers": 3314,
+        "open_issues_count": 116,
+        "open_issues": 116,
+        "size": 9561,
+        "default_branch": "main",
+        "has_issues": true,
+        "has_projects": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_downloads": false,
+        "has_discussions": true,
+        "has_pull_requests": true,
+        "pushed_at": "2026-11-28T12:23:50Z",
+        "created_at": "2023-01-03T14:08:46Z",
+        "updated_at": "2026-12-31T13:03:16Z",
+        "allow_forking": true,
+        "web_commit_signoff_required": false,
+        "pull_request_creation_policy": "all",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "spdx_id": "Apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt",
+        "html_url": "https://github.com/vnt-dev/vnt",
+        "archive_url": "https://api.github.com/repos/vnt-dev/vnt/{archive_format}{/ref}",
+        "assignees_url": "https://api.github.com/repos/vnt-dev/vnt/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/vnt-dev/vnt/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/vnt-dev/vnt/branches{/branch}",
+        "collaborators_url": "https://api.github.com/repos/vnt-dev/vnt/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/comments{/number}",
+        "commits_url": "https://api.github.com/repos/vnt-dev/vnt/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/vnt-dev/vnt/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/vnt-dev/vnt/contributors",
+        "deployments_url": "https://api.github.com/repos/vnt-dev/vnt/deployments",
+        "downloads_url": "https://api.github.com/repos/vnt-dev/vnt/downloads",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/events",
+        "forks_url": "https://api.github.com/repos/vnt-dev/vnt/forks",
+        "git_commits_url": "https://api.github.com/repos/vnt-dev/vnt/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/vnt-dev/vnt/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/vnt-dev/vnt/git/tags{/sha}",
+        "git_url": "git://github.com/vnt-dev/vnt.git",
+        "issue_comment_url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/vnt-dev/vnt/issues{/number}",
+        "keys_url": "https://api.github.com/repos/vnt-dev/vnt/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/labels{/name}",
+        "languages_url": "https://api.github.com/repos/vnt-dev/vnt/languages",
+        "merges_url": "https://api.github.com/repos/vnt-dev/vnt/merges",
+        "milestones_url": "https://api.github.com/repos/vnt-dev/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/vnt-dev/vnt/notifications{?since,all,participating}",
+        "pulls_url": "https://api.github.com/repos/vnt-dev/vnt/pulls{/number}",
+        "releases_url": "https://api.github.com/repos/vnt-dev/vnt/releases{/id}",
+        "ssh_url": "git@github.com:vnt-dev/vnt.git",
+        "stargazers_url": "https://api.github.com/repos/vnt-dev/vnt/stargazers",
+        "statuses_url": "https://api.github.com/repos/vnt-dev/vnt/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/vnt-dev/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/vnt-dev/vnt/subscription",
+        "tags_url": "https://api.github.com/repos/vnt-dev/vnt/tags",
+        "teams_url": "https://api.github.com/repos/vnt-dev/vnt/teams",
+        "trees_url": "https://api.github.com/repos/vnt-dev/vnt/git/trees{/sha}",
+        "clone_url": "https://github.com/vnt-dev/vnt.git",
+        "mirror_url": null,
+        "hooks_url": "https://api.github.com/repos/vnt-dev/vnt/hooks",
+        "svn_url": "https://github.com/vnt-dev/vnt"
+      },
+      "sha": "96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "user": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "base": {
+      "label": "vnt-dev:main",
+      "ref": "main",
+      "repo": {
+        "id": 584785490,
+        "node_id": "R_kgDOItseUg",
+        "name": "vnt",
+        "full_name": "vnt-dev/vnt",
+        "owner": {
+          "login": "vnt-dev",
+          "id": 49143209,
+          "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+          "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/vnt-dev",
+          "html_url": "https://github.com/vnt-dev",
+          "followers_url": "https://api.github.com/users/vnt-dev/followers",
+          "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+          "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+          "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+          "repos_url": "https://api.github.com/users/vnt-dev/repos",
+          "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "disabled": false,
+        "description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+        "homepage": "https://rustvnt.com",
+        "language": "Rust",
+        "visibility": "public",
+        "is_template": false,
+        "topics": [
+          "nat",
+          "p2p",
+          "proxy",
+          "rust",
+          "vpn"
+        ],
+        "forks_count": 371,
+        "forks": 371,
+        "stargazers_count": 3314,
+        "watchers_count": 3314,
+        "watchers": 3314,
+        "open_issues_count": 116,
+        "open_issues": 116,
+        "size": 9561,
+        "default_branch": "main",
+        "has_issues": true,
+        "has_projects": true,
+        "has_wiki": true,
+        "has_pages": false,
+        "has_downloads": false,
+        "has_discussions": true,
+        "has_pull_requests": true,
+        "pushed_at": "2026-11-28T12:23:50Z",
+        "created_at": "2023-01-03T14:08:46Z",
+        "updated_at": "2026-12-31T13:03:16Z",
+        "allow_forking": true,
+        "web_commit_signoff_required": false,
+        "pull_request_creation_policy": "all",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "spdx_id": "Apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt",
+        "html_url": "https://github.com/vnt-dev/vnt",
+        "archive_url": "https://api.github.com/repos/vnt-dev/vnt/{archive_format}{/ref}",
+        "assignees_url": "https://api.github.com/repos/vnt-dev/vnt/assignees{/user}",
+        "blobs_url": "https://api.github.com/repos/vnt-dev/vnt/git/blobs{/sha}",
+        "branches_url": "https://api.github.com/repos/vnt-dev/vnt/branches{/branch}",
+        "collaborators_url": "https://api.github.com/repos/vnt-dev/vnt/collaborators{/collaborator}",
+        "comments_url": "https://api.github.com/repos/vnt-dev/vnt/comments{/number}",
+        "commits_url": "https://api.github.com/repos/vnt-dev/vnt/commits{/sha}",
+        "compare_url": "https://api.github.com/repos/vnt-dev/vnt/compare/{base}...{head}",
+        "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/{+path}",
+        "contributors_url": "https://api.github.com/repos/vnt-dev/vnt/contributors",
+        "deployments_url": "https://api.github.com/repos/vnt-dev/vnt/deployments",
+        "downloads_url": "https://api.github.com/repos/vnt-dev/vnt/downloads",
+        "events_url": "https://api.github.com/repos/vnt-dev/vnt/events",
+        "forks_url": "https://api.github.com/repos/vnt-dev/vnt/forks",
+        "git_commits_url": "https://api.github.com/repos/vnt-dev/vnt/git/commits{/sha}",
+        "git_refs_url": "https://api.github.com/repos/vnt-dev/vnt/git/refs{/sha}",
+        "git_tags_url": "https://api.github.com/repos/vnt-dev/vnt/git/tags{/sha}",
+        "git_url": "git://github.com/vnt-dev/vnt.git",
+        "issue_comment_url": "https://api.github.com/repos/vnt-dev/vnt/issues/comments{/number}",
+        "issue_events_url": "https://api.github.com/repos/vnt-dev/vnt/issues/events{/number}",
+        "issues_url": "https://api.github.com/repos/vnt-dev/vnt/issues{/number}",
+        "keys_url": "https://api.github.com/repos/vnt-dev/vnt/keys{/key_id}",
+        "labels_url": "https://api.github.com/repos/vnt-dev/vnt/labels{/name}",
+        "languages_url": "https://api.github.com/repos/vnt-dev/vnt/languages",
+        "merges_url": "https://api.github.com/repos/vnt-dev/vnt/merges",
+        "milestones_url": "https://api.github.com/repos/vnt-dev/vnt/milestones{/number}",
+        "notifications_url": "https://api.github.com/repos/vnt-dev/vnt/notifications{?since,all,participating}",
+        "pulls_url": "https://api.github.com/repos/vnt-dev/vnt/pulls{/number}",
+        "releases_url": "https://api.github.com/repos/vnt-dev/vnt/releases{/id}",
+        "ssh_url": "git@github.com:vnt-dev/vnt.git",
+        "stargazers_url": "https://api.github.com/repos/vnt-dev/vnt/stargazers",
+        "statuses_url": "https://api.github.com/repos/vnt-dev/vnt/statuses/{sha}",
+        "subscribers_url": "https://api.github.com/repos/vnt-dev/vnt/subscribers",
+        "subscription_url": "https://api.github.com/repos/vnt-dev/vnt/subscription",
+        "tags_url": "https://api.github.com/repos/vnt-dev/vnt/tags",
+        "teams_url": "https://api.github.com/repos/vnt-dev/vnt/teams",
+        "trees_url": "https://api.github.com/repos/vnt-dev/vnt/git/trees{/sha}",
+        "clone_url": "https://github.com/vnt-dev/vnt.git",
+        "mirror_url": null,
+        "hooks_url": "https://api.github.com/repos/vnt-dev/vnt/hooks",
+        "svn_url": "https://github.com/vnt-dev/vnt"
+      },
+      "sha": "cce23b966189bfe29a650f3252535fe6763e56e5",
+      "user": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      }
+    },
+    "_links": {
+      "comments": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/issues/86/comments"
+      },
+      "commits": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/pulls/86/commits"
+      },
+      "statuses": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/statuses/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35"
+      },
+      "html": {
+        "href": "https://github.com/vnt-dev/vnt/pull/86"
+      },
+      "issue": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/issues/86"
+      },
+      "review_comments": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/pulls/86/comments"
+      },
+      "review_comment": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/pulls/comments{/number}"
+      },
+      "self": {
+        "href": "https://api.github.com/repos/vnt-dev/vnt/pulls/86"
+      }
+    },
+    "author_association": "OWNER",
+    "auto_merge": null,
+    "draft": false,
+    "merged": true,
+    "mergeable": null,
+    "rebaseable": null,
+    "mergeable_state": "unknown",
+    "merged_by": {
+      "login": "vnt-dev",
+      "id": 49143209,
+      "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/vnt-dev",
+      "html_url": "https://github.com/vnt-dev",
+      "followers_url": "https://api.github.com/users/vnt-dev/followers",
+      "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+      "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+      "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+      "repos_url": "https://api.github.com/users/vnt-dev/repos",
+      "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "comments": 0,
+    "review_comments": 0,
+    "maintainer_can_modify": false,
+    "commits": 12,
+    "additions": 598,
+    "deletions": 211,
+    "changed_files": 35
+  },
+  "reviews": [],
+  "review_comments": [],
+  "files": [
+    {
+      "sha": "cf82e75af2a3f2158ca4e6392eec03a877a74d1b",
+      "filename": "Cargo.lock",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/Cargo.lock",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/Cargo.lock",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/Cargo.lock?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -2195,6 +2195,7 @@ dependencies = [\n  \"anyhow\",\n  \"chrono\",\n  \"common\",\n+ \"console\",\n  \"log\",\n  \"rand\",\n  \"signal-hook\","
+    },
+    {
+      "sha": "dff2f1eb0786a56439f0a7ea3029fb8d4abec45d",
+      "filename": "common/src/callback.rs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "changes": 3,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fcallback.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fcallback.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/common%2Fsrc%2Fcallback.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -37,7 +37,8 @@ impl VntCallback for VntHandler {\n             | ErrorType::AddressExhausted\n             | ErrorType::IpAlreadyExists\n             | ErrorType::InvalidIp\n-            | ErrorType::LocalIpExists => {\n+            | ErrorType::LocalIpExists\n+            | ErrorType::FailedToCrateDevice => {\n                 self.stop();\n             }\n             _ => {}"
+    },
+    {
+      "sha": "ceee8d282b5d3052be1ed14614e4116c0dec15cd",
+      "filename": "common/src/cli.rs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 8,
+      "changes": 10,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fcli.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fcli.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/common%2Fsrc%2Fcli.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -302,7 +302,7 @@ pub fn parse_args_config() -> anyhow::Result<Option<(Config, Vec<String>, bool)>\n         } else {\n             Compressor::None\n         };\n-        let config = match Config::new(\n+        let config = Config::new(\n             #[cfg(feature = \"integrated_tun\")]\n             #[cfg(target_os = \"windows\")]\n             tap,\n@@ -337,13 +337,7 @@ pub fn parse_args_config() -> anyhow::Result<Option<(Config, Vec<String>, bool)>\n             !disable_stats,\n             allow_wire_guard,\n             local_ipv4,\n-        ) {\n-            Ok(config) => config,\n-            Err(e) => {\n-                println!(\"config error: {}\", e);\n-                std::process::exit(1);\n-            }\n-        };\n+        )?;\n         (config, vnt_mapping_list, cmd)\n     };\n     println!(\"version {}\", vnt::VNT_VERSION);"
+    },
+    {
+      "sha": "847dc8c4be35a2916e172ad1c4b0d7c3bcfc772f",
+      "filename": "common/src/config/file_config.rs",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fconfig%2Ffile_config.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/common%2Fsrc%2Fconfig%2Ffile_config.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/common%2Fsrc%2Fconfig%2Ffile_config.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -104,8 +104,8 @@ pub fn read_config(file_path: &str) -> anyhow::Result<(Config, Vec<String>, bool\n     let file_conf = match serde_yaml::from_str::<FileConfig>(&conf) {\n         Ok(val) => val,\n         Err(e) => {\n-            log::error!(\"{:?}\", e);\n-            return Err(anyhow!(\"{}\", e));\n+            log::error!(\"serde_yaml::from_str {:?}\", e);\n+            return Err(anyhow!(\"serde_yaml::from_str {:?}\", e));\n         }\n     };\n     if file_conf.token.is_empty() {"
+    },
+    {
+      "sha": "e374033236fc3b553775aeae65f3b46d9f0e3ac0",
+      "filename": "vn-link-cli/src/main.rs",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vn-link-cli%2Fsrc%2Fmain.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vn-link-cli%2Fsrc%2Fmain.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vn-link-cli%2Fsrc%2Fmain.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -17,7 +17,7 @@ fn main() {\n                 e,\n                 std::env::args().collect::<Vec<String>>()\n             );\n-            println!(\"{}\", e);\n+            println!(\"Error {:?}\", e);\n             return;\n         }\n     };"
+    },
+    {
+      "sha": "e2239afaeddc912a39fa4be541e52e8b6a2b338b",
+      "filename": "vnt-cli/Cargo.toml",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2FCargo.toml",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2FCargo.toml",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt-cli%2FCargo.toml?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -10,7 +10,7 @@ vnt = { path = \"../vnt\", package = \"vnt\", default-features = false, features = [\n common = { path = \"../common\", default-features = false, features = [\"integrated_tun\"] }\n log = \"0.4.17\"\n anyhow = \"1.0.82\"\n-\n+console = \"0.15.2\"\n \n [target.'cfg(any(target_os = \"linux\",target_os = \"macos\"))'.dependencies]\n sudo = \"0.6.0\""
+    },
+    {
+      "sha": "d6b74eeca70f89c0d6c125b70723abf0993c6c6f",
+      "filename": "vnt-cli/README.md",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 2,
+      "changes": 6,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2FREADME.md",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2FREADME.md",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt-cli%2FREADME.md?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -74,9 +74,11 @@\n \n 设置虚拟网卡的mtu值，大多数情况下使用默认值效率会更高，也可根据实际情况微调这个值，不加密默认为1450，加密默认为1410\n \n-### --tcp\n+### ~~--tcp~~\n \n-和服务端使用tcp通信。有些网络提供商对UDP限制比较大，这个时候可以选择使用TCP模式，提高稳定性。一般来说udp延迟和消耗更低\n+~~和服务端使用tcp通信。有些网络提供商对UDP限制比较大，这个时候可以选择使用TCP模式，提高稳定性。一般来说udp延迟和消耗更低~~\n+\n+新版本使用 `-s tcp://`的形式使用tcp\n \n ### --ip `<IP>`\n "
+    },
+    {
+      "sha": "77809b9037da007d68f18f7b3dcd796c6b69a189",
+      "filename": "vnt-cli/src/main.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2Fsrc%2Fmain.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt-cli%2Fsrc%2Fmain.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt-cli%2Fsrc%2Fmain.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -1,4 +1,5 @@\n use common::callback;\n+use console::style;\n use vnt::core::{Config, Vnt};\n mod root_check;\n fn main() {\n@@ -16,7 +17,7 @@ fn main() {\n                 e,\n                 std::env::args().collect::<Vec<String>>()\n             );\n-            println!(\"{}\", e);\n+            println!(\"{}\", style(format!(\"Error {:?}\", e)).red());\n             return;\n         }\n     };\n@@ -40,6 +41,7 @@ fn main0(config: Config, _show_cmd: bool) {\n     let vnt_util = match Vnt::new(config, callback::VntHandler {}) {\n         Ok(vnt) => vnt,\n         Err(e) => {\n+            log::error!(\"vnt create error {:?}\", e);\n             println!(\"error: {:?}\", e);\n             std::process::exit(1);\n         }"
+    },
+    {
+      "sha": "948a1238bd78627f51101b45090a4a045a28bfcd",
+      "filename": "vnt/proto/message.proto",
+      "status": "modified",
+      "additions": 12,
+      "deletions": 0,
+      "changes": 12,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fproto%2Fmessage.proto",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fproto%2Fmessage.proto",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fproto%2Fmessage.proto?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -64,11 +64,23 @@ message PunchInfo {\n     uint32 tcp_port = 11;\n     repeated uint32 udp_ports = 12;\n     repeated uint32 public_ports = 13;\n+    uint32 public_tcp_port = 14;\n+    PunchNatModel punch_model = 15;\n }\n enum PunchNatType {\n     Symmetric = 0;\n     Cone = 1;\n }\n+enum PunchNatModel {\n+    All = 0;\n+    IPv4 = 1;\n+    IPv6 = 2;\n+    IPv4Tcp = 3;\n+    IPv4Udp = 4;\n+    IPv6Tcp = 5;\n+    IPv6Udp = 6;\n+}\n+\n /// 向服务器上报客户端状态信息\n message ClientStatusInfo {\n     fixed32 source = 1;"
+    },
+    {
+      "sha": "889c106c552a911aa606766430dd2b22e4dbe99f",
+      "filename": "vnt/src/channel/context.rs",
+      "status": "modified",
+      "additions": 44,
+      "deletions": 56,
+      "changes": 100,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fcontext.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fcontext.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fcontext.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -60,6 +60,7 @@ impl ChannelContext {\n             up_traffic_meter,\n             down_traffic_meter,\n             default_interface,\n+            default_route_key: AtomicCell::default(),\n         };\n         Self {\n             inner: Arc::new(inner),\n@@ -86,7 +87,7 @@ pub struct ContextInner {\n     // 对称网络增加的udp socket\n     sub_udp_socket: RwLock<Vec<UdpSocket>>,\n     // tcp数据发送器\n-    pub(crate) packet_map: RwLock<FnvHashMap<SocketAddr, PacketSender>>,\n+    pub(crate) packet_map: RwLock<FnvHashMap<RouteKey, PacketSender>>,\n     // 路由信息\n     pub route_table: RouteTable,\n     // 使用什么协议连接服务器\n@@ -98,6 +99,7 @@ pub struct ContextInner {\n     pub(crate) up_traffic_meter: Option<TrafficMeterMultiAddress>,\n     pub(crate) down_traffic_meter: Option<TrafficMeterMultiAddress>,\n     default_interface: LocalInterface,\n+    default_route_key: AtomicCell<Option<RouteKey>>,\n }\n \n impl ContextInner {\n@@ -107,6 +109,9 @@ impl ContextInner {\n     pub fn default_interface(&self) -> &LocalInterface {\n         &self.default_interface\n     }\n+    pub fn set_default_route_key(&self, route_key: RouteKey) {\n+        self.default_route_key.store(Some(route_key));\n+    }\n     /// 通过sub_udp_socket是否为空来判断是否为锥形网络\n     pub fn is_cone(&self) -> bool {\n         self.sub_udp_socket.read().is_empty()\n@@ -175,11 +180,14 @@ impl ContextInner {\n         }\n         Ok(ports)\n     }\n-    pub fn send_tcp(&self, buf: &[u8], addr: SocketAddr) -> io::Result<()> {\n-        if let Some(tcp) = self.packet_map.read().get(&addr) {\n+    pub fn send_tcp(&self, buf: &[u8], route_key: &RouteKey) -> io::Result<()> {\n+        if let Some(tcp) = self.packet_map.read().get(route_key) {\n             tcp.try_send(buf)\n         } else {\n-            Err(io::Error::from(io::ErrorKind::NotFound))\n+            Err(io::Error::new(\n+                io::ErrorKind::NotFound,\n+                format!(\"dest={:?}\", route_key),\n+            ))\n         }\n     }\n     pub fn send_main_udp(&self, index: usize, buf: &[u8], addr: SocketAddr) -> io::Result<()> {\n@@ -203,7 +211,14 @@ impl ContextInner {\n                 self.send_main_udp(self.v4_len, buf.buffer(), addr)?\n             }\n         } else {\n-            self.send_tcp(buf.buffer(), addr)?\n+            if let Some(key) = self.default_route_key.load() {\n+                self.send_tcp(buf.buffer(), &key)?\n+            } else {\n+                return Err(io::Error::new(\n+                    io::ErrorKind::NotFound,\n+                    format!(\"dest={:?}\", addr),\n+                ));\n+            }\n         }\n         if let Some(up_traffic_meter) = &self.up_traffic_meter {\n             up_traffic_meter.add_traffic(buf.destination(), buf.data_len());\n@@ -300,7 +315,7 @@ impl ContextInner {\n                 }\n             }\n             ConnectProtocol::TCP | ConnectProtocol::WS | ConnectProtocol::WSS => {\n-                self.send_tcp(buf.buffer(), route_key.addr)?\n+                self.send_tcp(buf.buffer(), &route_key)?\n             }\n         }\n         if let Some(up_traffic_meter) = &self.up_traffic_meter {\n@@ -376,19 +391,11 @@ impl RouteTable {\n         let key = route.route_key();\n         if only_if_absent {\n             if let Some((_, list)) = self.route_table.read().get(&id) {\n-                let mut p2p_num = 0;\n                 for (x, _) in list {\n-                    if x.is_p2p() {\n-                        p2p_num += 1;\n-                    }\n                     if x.route_key() == key {\n                         return true;\n                     }\n                 }\n-                if !self.first_latency && p2p_num >= self.channel_num {\n-                    // 非优先延迟的情况下，通道满了则不用再添加\n-                    return false;\n-                }\n             }\n         }\n         let mut route_table = self.route_table.write();\n@@ -413,61 +420,42 @@ impl RouteTable {\n             }\n         }\n         if exist {\n-            // 这个排序还有待优化，因为后加入的大概率排最后，被直接淘汰的概率也大，可能导致更好的通道被移除了\n             list.sort_by_key(|(k, _)| k.rt);\n-            //如果延迟都稳定了，则去除多余通道\n-            for (route, _) in list.iter() {\n-                if route.rt == DEFAULT_RT {\n-                    return true;\n-                }\n-            }\n-            //延迟优先模式需要更多的通道探测延迟最低的路线\n-            let limit_len = if self.first_latency {\n-                self.channel_num + 2\n-            } else {\n-                self.channel_num\n-            };\n-            self.truncate_(list, limit_len);\n         } else {\n             if !self.first_latency {\n                 if route.is_p2p() {\n                     //非优先延迟的情况下 添加了直连的则排除非直连的\n                     list.retain(|(k, _)| k.is_p2p());\n                 }\n-                if self.channel_num <= list.len() {\n-                    return false;\n-                }\n             };\n-            //增加路由表容量，避免波动\n-            let limit_len = self.channel_num * 2;\n             list.sort_by_key(|(k, _)| k.rt);\n-            self.truncate_(list, limit_len);\n             list.push((route, AtomicCell::new(Instant::now())));\n         }\n         return true;\n     }\n-    fn truncate_(&self, list: &mut Vec<(Route, AtomicCell<Instant>)>, len: usize) {\n-        if list.len() <= len {\n-            return;\n-        }\n-        if self.first_latency {\n-            //找到第一个p2p通道\n-            if let Some(index) =\n-                list.iter()\n-                    .enumerate()\n-                    .find_map(|(index, (route, _))| if route.is_p2p() { Some(index) } else { None })\n-            {\n-                if index >= len {\n-                    //保留第一个p2p通道\n-                    let route = list.remove(index);\n-                    list.truncate(len - 1);\n-                    list.push(route);\n-                    return;\n-                }\n-            }\n-        }\n-        list.truncate(len);\n-    }\n+    // 直接移除会导致通道不稳定，所以废弃这个方法，后面改用多余通道不发心跳包，从而让通道自动过期\n+    // fn truncate_(&self, list: &mut Vec<(Route, AtomicCell<Instant>)>, len: usize) {\n+    //     if list.len() <= len {\n+    //         return;\n+    //     }\n+    //     if self.first_latency {\n+    //         //找到第一个p2p通道\n+    //         if let Some(index) =\n+    //             list.iter()\n+    //                 .enumerate()\n+    //                 .find_map(|(index, (route, _))| if route.is_p2p() { Some(index) } else { None })\n+    //         {\n+    //             if index >= len {\n+    //                 //保留第一个p2p通道\n+    //                 let route = list.remove(index);\n+    //                 list.truncate(len - 1);\n+    //                 list.push(route);\n+    //                 return;\n+    //             }\n+    //         }\n+    //     }\n+    //     list.truncate(len);\n+    // }\n     pub fn route(&self, id: &Ipv4Addr) -> Option<Vec<Route>> {\n         if let Some((_, v)) = self.route_table.read().get(id) {\n             Some(v.iter().map(|(i, _)| *i).collect())"
+    },
+    {
+      "sha": "3c62424b48476a06559764badc6753c27b0b65b5",
+      "filename": "vnt/src/channel/mod.rs",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "changes": 10,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -179,7 +179,7 @@ pub struct RouteKey {\n }\n \n impl RouteKey {\n-    pub(crate) fn new(protocol: ConnectProtocol, index: usize, addr: SocketAddr) -> Self {\n+    pub(crate) const fn new(protocol: ConnectProtocol, index: usize, addr: SocketAddr) -> Self {\n         Self {\n             protocol,\n             index,\n@@ -262,7 +262,13 @@ pub(crate) fn init_context(\n         let socket = socket2::Socket::new(socket2::Domain::IPV4, socket2::Type::STREAM, None)?;\n         (socket, address)\n     };\n-    let _ = socket.set_reuse_address(true);\n+    socket\n+        .set_reuse_address(true)\n+        .context(\"set_reuse_address\")?;\n+    #[cfg(unix)]\n+    if let Err(e) = socket.set_reuse_port(true) {\n+        log::warn!(\"set_reuse_port {:?}\", e)\n+    }\n     if let Err(e) = socket.bind(&address.into()) {\n         if ports[0] == 0 {\n             //端口可能冲突，则使用任意端口"
+    },
+    {
+      "sha": "3775134a1056d14229aa82821fce5047eee24585",
+      "filename": "vnt/src/channel/punch.rs",
+      "status": "modified",
+      "additions": 79,
+      "deletions": 14,
+      "changes": 93,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fpunch.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fpunch.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fpunch.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -14,16 +14,17 @@ use crate::channel::context::ChannelContext;\n use crate::channel::sender::ConnectUtil;\n use crate::handle::CurrentDeviceInfo;\n use crate::nat::{is_ipv4_global, NatTest};\n+use crate::proto::message::{PunchNatModel, PunchNatType};\n \n #[derive(Copy, Clone, Eq, PartialEq, Debug)]\n pub enum PunchModel {\n+    All,\n     IPv4,\n     IPv6,\n     IPv4Tcp,\n     IPv4Udp,\n     IPv6Tcp,\n     IPv6Udp,\n-    All,\n }\n \n impl PunchModel {\n@@ -72,6 +73,33 @@ impl Default for PunchModel {\n         PunchModel::All\n     }\n }\n+impl From<PunchModel> for PunchNatModel {\n+    fn from(value: PunchModel) -> Self {\n+        match value {\n+            PunchModel::All => PunchNatModel::All,\n+            PunchModel::IPv4 => PunchNatModel::IPv4,\n+            PunchModel::IPv6 => PunchNatModel::IPv6,\n+            PunchModel::IPv4Tcp => PunchNatModel::IPv4Tcp,\n+            PunchModel::IPv4Udp => PunchNatModel::IPv4Udp,\n+            PunchModel::IPv6Tcp => PunchNatModel::IPv6Tcp,\n+            PunchModel::IPv6Udp => PunchNatModel::IPv6Udp,\n+        }\n+    }\n+}\n+\n+impl Into<PunchModel> for PunchNatModel {\n+    fn into(self) -> PunchModel {\n+        match self {\n+            PunchNatModel::All => PunchModel::All,\n+            PunchNatModel::IPv4 => PunchModel::IPv4,\n+            PunchNatModel::IPv6 => PunchModel::IPv6,\n+            PunchNatModel::IPv4Tcp => PunchModel::IPv4Tcp,\n+            PunchNatModel::IPv4Udp => PunchModel::IPv4Udp,\n+            PunchNatModel::IPv6Tcp => PunchModel::IPv6Tcp,\n+            PunchNatModel::IPv6Udp => PunchModel::IPv6Udp,\n+        }\n+    }\n+}\n \n #[derive(Clone, Debug)]\n pub struct NatInfo {\n@@ -83,6 +111,8 @@ pub struct NatInfo {\n     pub(crate) ipv6: Option<Ipv6Addr>,\n     pub udp_ports: Vec<u16>,\n     pub tcp_port: u16,\n+    pub public_tcp_port: u16,\n+    pub punch_model: PunchModel,\n }\n \n #[derive(Clone, Copy, PartialEq, Eq, Debug, Hash)]\n@@ -91,6 +121,29 @@ pub enum NatType {\n     Cone,\n }\n \n+impl NatType {\n+    pub fn is_cone(&self) -> bool {\n+        self == &NatType::Cone\n+    }\n+}\n+impl From<NatType> for PunchNatType {\n+    fn from(value: NatType) -> Self {\n+        match value {\n+            NatType::Symmetric => PunchNatType::Symmetric,\n+            NatType::Cone => PunchNatType::Cone,\n+        }\n+    }\n+}\n+\n+impl Into<NatType> for PunchNatType {\n+    fn into(self) -> NatType {\n+        match self {\n+            PunchNatType::Symmetric => NatType::Symmetric,\n+            PunchNatType::Cone => NatType::Cone,\n+        }\n+    }\n+}\n+\n impl NatInfo {\n     pub fn new(\n         mut public_ips: Vec<Ipv4Addr>,\n@@ -100,7 +153,9 @@ impl NatInfo {\n         mut ipv6: Option<Ipv6Addr>,\n         udp_ports: Vec<u16>,\n         tcp_port: u16,\n+        public_tcp_port: u16,\n         mut nat_type: NatType,\n+        punch_model: PunchModel,\n     ) -> Self {\n         public_ips.retain(|ip| {\n             !ip.is_multicast()\n@@ -130,7 +185,9 @@ impl NatInfo {\n             ipv6,\n             udp_ports,\n             tcp_port,\n+            public_tcp_port,\n             nat_type,\n+            punch_model,\n         }\n     }\n     pub fn update_addr(&mut self, index: usize, ip: Ipv4Addr, port: u16) -> bool {\n@@ -144,7 +201,7 @@ impl NatInfo {\n                 *public_port = port;\n             }\n         }\n-        if crate::nat::is_ipv4_global(&ip) {\n+        if is_ipv4_global(&ip) {\n             if !self.public_ips.contains(&ip) {\n                 self.public_ips.push(ip);\n                 updated = true;\n@@ -153,6 +210,9 @@ impl NatInfo {\n         }\n         updated\n     }\n+    pub fn update_tcp_port(&mut self, port: u16) {\n+        self.public_tcp_port = port;\n+    }\n     pub fn local_ipv4(&self) -> Option<Ipv4Addr> {\n         self.local_ipv4\n     }\n@@ -252,7 +312,10 @@ impl Punch {\n         if self.nat_test.is_local_address(true, addr) {\n             return;\n         }\n-        self.connect_util.try_connect_tcp(buf.to_vec(), addr);\n+        if addr.ip().is_unspecified() || addr.port() == 0 {\n+            return;\n+        }\n+        self.connect_util.try_connect_tcp_punch(buf.to_vec(), addr);\n     }\n     pub fn punch(\n         &mut self,\n@@ -277,44 +340,46 @@ impl Punch {\n         nat_info.local_ipv4 = nat_info\n             .local_ipv4\n             .filter(|ip| device_info.not_in_network(*ip));\n-\n-        if punch_tcp && self.punch_model.use_tcp() && nat_info.tcp_port != 0 {\n+        if punch_tcp && self.punch_model.use_tcp() && nat_info.punch_model.use_tcp() {\n             //向tcp发起连接\n-            if self.punch_model.use_ipv6() {\n+            if self.punch_model.use_ipv6() && nat_info.punch_model.use_ipv6() {\n                 if let Some(ipv6_addr) = nat_info.local_tcp_ipv6addr() {\n                     self.connect_tcp(buf, ipv6_addr)\n                 }\n             }\n-            if self.punch_model.use_ipv4() {\n+            if self.punch_model.use_ipv4() && nat_info.punch_model.use_ipv4() {\n                 if let Some(ipv4_addr) = nat_info.local_tcp_ipv4addr() {\n                     self.connect_tcp(buf, ipv4_addr)\n                 }\n                 for ip in &nat_info.public_ips {\n                     let addr = SocketAddr::V4(SocketAddrV4::new(*ip, nat_info.tcp_port));\n-                    self.connect_tcp(buf, addr)\n+                    self.connect_tcp(buf, addr);\n+                }\n+                if nat_info.nat_type.is_cone() && nat_info.public_tcp_port != 0 {\n+                    for ip in &nat_info.public_ips {\n+                        let addr = SocketAddr::V4(SocketAddrV4::new(*ip, nat_info.public_tcp_port));\n+                        self.connect_tcp(buf, addr);\n+                    }\n                 }\n             }\n         }\n-        if !self.punch_model.use_udp() {\n+        if !self.punch_model.use_udp() || !nat_info.punch_model.use_udp() {\n             return Ok(());\n         }\n         let channel_num = self.context.channel_num();\n         let main_len = self.context.main_len();\n \n-        if self.punch_model.use_ipv6() {\n+        if self.punch_model.use_ipv6() && nat_info.punch_model.use_ipv6() {\n             for index in channel_num..main_len {\n                 if let Some(ipv6_addr) = nat_info.local_udp_ipv6addr(index) {\n                     if !self.nat_test.is_local_address(false, ipv6_addr) {\n                         let rs = self.context.send_main_udp(index, buf, ipv6_addr);\n                         log::info!(\"发送到ipv6地址:{:?},rs={:?} {}\", ipv6_addr, rs, id);\n-                        if rs.is_ok() && self.punch_model == PunchModel::IPv6 {\n-                            return Ok(());\n-                        }\n                     }\n                 }\n             }\n         }\n-        if !self.punch_model.use_ipv4() {\n+        if !self.punch_model.use_ipv4() || !nat_info.punch_model.use_ipv4() {\n             return Ok(());\n         }\n         for index in 0..channel_num {"
+    },
+    {
+      "sha": "00255c80f68c257970629afb1ca732b898ae61d1",
+      "filename": "vnt/src/channel/sender.rs",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 3,
+      "changes": 12,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsender.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsender.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fsender.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -239,13 +239,13 @@ impl PacketSender {\n \n #[derive(Clone)]\n pub struct ConnectUtil {\n-    connect_tcp: Sender<(Vec<u8>, SocketAddr)>,\n+    connect_tcp: Sender<(Vec<u8>, Option<u16>, SocketAddr)>,\n     connect_ws: Sender<(Vec<u8>, String)>,\n }\n \n impl ConnectUtil {\n     pub fn new(\n-        connect_tcp: Sender<(Vec<u8>, SocketAddr)>,\n+        connect_tcp: Sender<(Vec<u8>, Option<u16>, SocketAddr)>,\n         connect_ws: Sender<(Vec<u8>, String)>,\n     ) -> Self {\n         Self {\n@@ -254,7 +254,13 @@ impl ConnectUtil {\n         }\n     }\n     pub fn try_connect_tcp(&self, buf: Vec<u8>, addr: SocketAddr) {\n-        if self.connect_tcp.try_send((buf, addr)).is_err() {\n+        if self.connect_tcp.try_send((buf, None, addr)).is_err() {\n+            log::warn!(\"try_connect_tcp failed {}\", addr);\n+        }\n+    }\n+    pub fn try_connect_tcp_punch(&self, buf: Vec<u8>, addr: SocketAddr) {\n+        // 打洞的连接可以绑定随机端口\n+        if self.connect_tcp.try_send((buf, Some(0), addr)).is_err() {\n             log::warn!(\"try_connect_tcp failed {}\", addr);\n         }\n     }"
+    },
+    {
+      "sha": "55e495f8f0eb8324c15c242741fd2c566764b261",
+      "filename": "vnt/src/channel/socket/mod.rs",
+      "status": "modified",
+      "additions": 32,
+      "deletions": 4,
+      "changes": 36,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsocket%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsocket%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fsocket%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -27,15 +27,22 @@ pub struct LocalInterface {\n \n pub async fn connect_tcp(\n     addr: SocketAddr,\n+    bind_port: u16,\n     default_interface: &LocalInterface,\n ) -> anyhow::Result<tokio::net::TcpStream> {\n-    let socket = create_tcp(addr.is_ipv4(), default_interface)?;\n+    let socket = create_tcp0(addr.is_ipv4(), bind_port, default_interface)?;\n     Ok(socket.connect(addr).await?)\n }\n-\n pub fn create_tcp(\n     v4: bool,\n     default_interface: &LocalInterface,\n+) -> anyhow::Result<tokio::net::TcpSocket> {\n+    create_tcp0(v4, 0, default_interface)\n+}\n+pub fn create_tcp0(\n+    v4: bool,\n+    bind_port: u16,\n+    default_interface: &LocalInterface,\n ) -> anyhow::Result<tokio::net::TcpSocket> {\n     let socket = if v4 {\n         socket2::Socket::new(\n@@ -51,7 +58,26 @@ pub fn create_tcp(\n         )?\n     };\n     if v4 {\n-        socket.set_ip_unicast_if(default_interface)?;\n+        if let Err(e) = socket.set_ip_unicast_if(default_interface) {\n+            log::warn!(\"set_ip_unicast_if {:?}\", e)\n+        }\n+    }\n+    if bind_port != 0 {\n+        socket\n+            .set_reuse_address(true)\n+            .context(\"set_reuse_address\")?;\n+        #[cfg(unix)]\n+        if let Err(e) = socket.set_reuse_port(true) {\n+            log::warn!(\"set_reuse_port {:?}\", e)\n+        }\n+        if v4 {\n+            let addr: SocketAddr = format!(\"0.0.0.0:{}\", bind_port).parse().unwrap();\n+            socket.bind(&addr.into())?;\n+        } else {\n+            socket.set_only_v6(true)?;\n+            let addr: SocketAddr = format!(\"[::]:{}\", bind_port).parse().unwrap();\n+            socket.bind(&addr.into())?;\n+        }\n     }\n     socket.set_nonblocking(true)?;\n     socket.set_nodelay(true)?;\n@@ -68,7 +94,9 @@ pub fn bind_udp_ops(\n             socket2::Type::DGRAM,\n             Some(Protocol::UDP),\n         )?;\n-        socket.set_ip_unicast_if(default_interface)?;\n+        if let Err(e) = socket.set_ip_unicast_if(default_interface) {\n+            log::warn!(\"set_ip_unicast_if {:?}\", e)\n+        }\n         socket\n     } else {\n         let socket = socket2::Socket::new("
+    },
+    {
+      "sha": "4a7b50a94d34ba5bf531b47f397684da5e2bfbf1",
+      "filename": "vnt/src/channel/socket/unix.rs",
+      "status": "modified",
+      "additions": 16,
+      "deletions": 2,
+      "changes": 18,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsocket%2Funix.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fsocket%2Funix.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fsocket%2Funix.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -1,8 +1,11 @@\n-use crate::channel::socket::{get_interface, LocalInterface, VntSocketTrait};\n+#[cfg(any(target_os = \"linux\", target_os = \"macos\"))]\n+use crate::channel::socket::get_interface;\n+use crate::channel::socket::{LocalInterface, VntSocketTrait};\n+#[cfg(any(target_os = \"linux\", target_os = \"macos\"))]\n use anyhow::Context;\n use std::net::Ipv4Addr;\n \n-#[cfg(any(target_os = \"linux\", target_os = \"android\"))]\n+#[cfg(target_os = \"linux\")]\n impl VntSocketTrait for socket2::Socket {\n     fn set_ip_unicast_if(&self, interface: &LocalInterface) -> anyhow::Result<()> {\n         if let Some(name) = &interface.name {\n@@ -22,7 +25,14 @@ impl VntSocketTrait for socket2::Socket {\n         Ok(())\n     }\n }\n+#[cfg(target_os = \"android\")]\n+impl VntSocketTrait for socket2::Socket {\n+    fn set_ip_unicast_if(&self, _interface: &LocalInterface) -> anyhow::Result<()> {\n+        Ok(())\n+    }\n+}\n \n+#[cfg(any(target_os = \"linux\", target_os = \"macos\"))]\n pub fn get_best_interface(dest_ip: Ipv4Addr) -> anyhow::Result<LocalInterface> {\n     match get_interface(dest_ip) {\n         Ok(iface) => return Ok(iface),\n@@ -33,3 +43,7 @@ pub fn get_best_interface(dest_ip: Ipv4Addr) -> anyhow::Result<LocalInterface> {\n     // 应该再查路由表找到默认路由的\n     Ok(LocalInterface::default())\n }\n+#[cfg(target_os = \"android\")]\n+pub fn get_best_interface(_dest_ip: Ipv4Addr) -> anyhow::Result<LocalInterface> {\n+    Ok(LocalInterface::default())\n+}"
+    },
+    {
+      "sha": "4f6eb5297f403b40f42b4c5c4dda1e42f4e7d175",
+      "filename": "vnt/src/channel/tcp_channel.rs",
+      "status": "modified",
+      "additions": 46,
+      "deletions": 23,
+      "changes": 69,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Ftcp_channel.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Ftcp_channel.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Ftcp_channel.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -1,5 +1,9 @@\n use anyhow::{anyhow, Context};\n use std::net::SocketAddr;\n+#[cfg(unix)]\n+use std::os::unix::io::AsRawFd;\n+#[cfg(windows)]\n+use std::os::windows::io::AsRawSocket;\n use std::thread;\n use std::time::Duration;\n use tokio::io::{AsyncReadExt, AsyncWrite, AsyncWriteExt};\n@@ -10,13 +14,14 @@ use tokio::sync::mpsc::{channel, Receiver};\n use crate::channel::context::ChannelContext;\n use crate::channel::handler::RecvChannelHandler;\n use crate::channel::sender::PacketSender;\n+use crate::channel::socket::create_tcp0;\n use crate::channel::{ConnectProtocol, RouteKey, BUFFER_SIZE, TCP_MAX_PACKET_SIZE};\n use crate::util::StopManager;\n \n /// 监听tcp端口，等待客户端连接\n pub fn tcp_listen<H>(\n     tcp_server: std::net::TcpListener,\n-    receiver: Receiver<(Vec<u8>, SocketAddr)>,\n+    receiver: Receiver<(Vec<u8>, Option<u16>, SocketAddr)>,\n     recv_handler: H,\n     context: ChannelContext,\n     stop_manager: StopManager,\n@@ -28,6 +33,7 @@ where\n     let worker = stop_manager.add_listener(\"tcpChannel\".into(), move || {\n         let _ = stop_sender.send(());\n     })?;\n+    let bind_port = tcp_server.local_addr()?.port();\n     let runtime = tokio::runtime::Builder::new_multi_thread()\n         .worker_threads(2)\n         .enable_all()\n@@ -46,9 +52,9 @@ where\n                         }\n                     });\n                 }\n-                tokio::spawn(\n-                    async move { connect_tcp_handle(receiver, recv_handler, context).await },\n-                );\n+                tokio::spawn(async move {\n+                    connect_tcp_handle(receiver, recv_handler, context, bind_port).await\n+                });\n             });\n             runtime.block_on(async {\n                 let _ = stop_receiver.await;\n@@ -61,18 +67,24 @@ where\n }\n \n async fn connect_tcp_handle<H>(\n-    mut receiver: Receiver<(Vec<u8>, SocketAddr)>,\n+    mut receiver: Receiver<(Vec<u8>, Option<u16>, SocketAddr)>,\n     recv_handler: H,\n     context: ChannelContext,\n+    listener_bind_port: u16,\n ) where\n     H: RecvChannelHandler,\n {\n-    while let Some((data, addr)) = receiver.recv().await {\n+    while let Some((data, bind_port, addr)) = receiver.recv().await {\n         let recv_handler = recv_handler.clone();\n         let context = context.clone();\n+        let bind_port = if let Some(bind_port) = bind_port {\n+            bind_port\n+        } else {\n+            listener_bind_port\n+        };\n         tokio::spawn(async move {\n-            if let Err(e) = connect_tcp0(data, addr, recv_handler, context).await {\n-                log::warn!(\"发送失败,链接终止:{:?},{:?}\", addr, e);\n+            if let Err(e) = connect_tcp0(data, addr, recv_handler, context, bind_port).await {\n+                log::warn!(\"连接失败,链接终止:{:?},{:?}\", addr, e);\n             }\n         });\n     }\n@@ -83,15 +95,23 @@ async fn connect_tcp0<H>(\n     addr: SocketAddr,\n     recv_handler: H,\n     context: ChannelContext,\n+    bind_port: u16,\n ) -> anyhow::Result<()>\n where\n     H: RecvChannelHandler,\n {\n-    let mut stream = tokio::time::timeout(\n-        Duration::from_secs(3),\n-        crate::channel::socket::connect_tcp(addr, context.default_interface()),\n-    )\n-    .await??;\n+    let socket = if bind_port != 0 {\n+        match create_tcp0(addr.is_ipv4(), bind_port, context.default_interface()) {\n+            Ok(socket) => socket,\n+            Err(e) => {\n+                log::warn!(\"{:?}\", e);\n+                create_tcp0(addr.is_ipv4(), 0, context.default_interface())?\n+            }\n+        }\n+    } else {\n+        create_tcp0(addr.is_ipv4(), 0, context.default_interface())?\n+    };\n+    let mut stream = tokio::time::timeout(Duration::from_secs(3), socket.connect(addr)).await??;\n     tcp_write(&mut stream, &data).await?;\n \n     tcp_stream_handle(stream, addr, recv_handler, context).await;\n@@ -110,6 +130,7 @@ where\n \n     loop {\n         let (stream, addr) = tcp_server.accept().await?;\n+\n         tcp_stream_handle(stream, addr, recv_handler.clone(), context.clone()).await;\n     }\n }\n@@ -123,12 +144,18 @@ pub async fn tcp_stream_handle<H>(\n     H: RecvChannelHandler,\n {\n     let _ = stream.set_nodelay(true);\n+    let local = stream.local_addr();\n+    #[cfg(windows)]\n+    let index = stream.as_raw_socket() as usize;\n+    #[cfg(unix)]\n+    let index = stream.as_raw_fd() as usize;\n+    let route_key = RouteKey::new(ConnectProtocol::TCP, index, addr);\n     let (r, mut w) = stream.into_split();\n     let (sender, mut receiver) = channel::<Vec<u8>>(100);\n     context\n         .packet_map\n         .write()\n-        .insert(addr, PacketSender::new(sender));\n+        .insert(route_key, PacketSender::new(sender));\n     tokio::spawn(async move {\n         while let Some(data) = receiver.recv().await {\n             if let Err(e) = tcp_write(&mut w, &data).await {\n@@ -139,10 +166,10 @@ pub async fn tcp_stream_handle<H>(\n         let _ = w.shutdown().await;\n     });\n     tokio::spawn(async move {\n-        if let Err(e) = tcp_read(r, addr, &context, recv_handler).await {\n-            log::warn!(\"tcp_read {:?}\", e)\n+        if let Err(e) = tcp_read(r, addr, &context, recv_handler, route_key).await {\n+            log::warn!(\"tcp_read {:?} {local:?}-{addr}\", e)\n         }\n-        context.packet_map.write().remove(&addr);\n+        context.packet_map.write().remove(&route_key);\n     });\n }\n \n@@ -162,6 +189,7 @@ async fn tcp_read<H>(\n     addr: SocketAddr,\n     context: &ChannelContext,\n     recv_handler: H,\n+    route_key: RouteKey,\n ) -> anyhow::Result<()>\n where\n     H: RecvChannelHandler,\n@@ -179,11 +207,6 @@ where\n             return Err(anyhow!(\"tcp数据长度无效 {}\", addr));\n         }\n         read.read_exact(&mut buf[..len]).await?;\n-        recv_handler.handle(\n-            &mut buf[..len],\n-            &mut extend,\n-            RouteKey::new(ConnectProtocol::TCP, 0, addr),\n-            context,\n-        );\n+        recv_handler.handle(&mut buf[..len], &mut extend, route_key, context);\n     }\n }"
+    },
+    {
+      "sha": "bb7409aaf614de5c7f61aed237fd4657015dfc92",
+      "filename": "vnt/src/channel/ws_channel.rs",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 5,
+      "changes": 15,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fws_channel.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fchannel%2Fws_channel.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fchannel%2Fws_channel.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -58,14 +58,16 @@ async fn connect_ws_handle<H>(\n ) where\n     H: RecvChannelHandler,\n {\n+    let mut index = 0;\n     while let Some((data, url)) = receiver.recv().await {\n         let recv_handler = recv_handler.clone();\n         let context = context.clone();\n         tokio::spawn(async move {\n-            if let Err(e) = connect_ws(data, url, recv_handler, context).await {\n+            if let Err(e) = connect_ws(data, url, recv_handler, context, index).await {\n                 log::warn!(\"发送失败,ws链接终止:{:?}\", e);\n             }\n         });\n+        index += 1;\n     }\n }\n const WS_ADDR: SocketAddr = SocketAddr::V4(SocketAddrV4::new(Ipv4Addr::UNSPECIFIED, 0));\n@@ -75,6 +77,7 @@ async fn connect_ws<H>(\n     mut url: String,\n     recv_handler: H,\n     context: ChannelContext,\n+    index: usize,\n ) -> anyhow::Result<()>\n where\n     H: RecvChannelHandler,\n@@ -114,10 +117,12 @@ where\n     ws.send(Message::Binary(data)).await?;\n     let (mut ws_write, ws_read) = ws.split();\n     let (sender, mut receiver) = channel::<Vec<u8>>(100);\n+    let route_key = RouteKey::new(ConnectProtocol::WS, index, WS_ADDR);\n+\n     context\n         .packet_map\n         .write()\n-        .insert(WS_ADDR, PacketSender::new(sender));\n+        .insert(route_key, PacketSender::new(sender));\n     tokio::spawn(async move {\n         while let Some(data) = receiver.recv().await {\n             if let Err(e) = ws_write.send(Message::Binary(data)).await {\n@@ -127,22 +132,22 @@ where\n         }\n         let _ = ws_write.close().await;\n     });\n-    if let Err(e) = ws_read_handle(ws_read, recv_handler, &context).await {\n+    if let Err(e) = ws_read_handle(ws_read, recv_handler, &context, route_key).await {\n         log::warn!(\"{:?}\", e);\n     }\n-    context.packet_map.write().remove(&WS_ADDR);\n+    context.packet_map.write().remove(&route_key);\n     Ok(())\n }\n async fn ws_read_handle<H>(\n     mut ws_read: SplitStream<WebSocketStream<MaybeTlsStream<TcpStream>>>,\n     recv_handler: H,\n     context: &ChannelContext,\n+    route_key: RouteKey,\n ) -> anyhow::Result<()>\n where\n     H: RecvChannelHandler,\n {\n     let mut extend = [0; BUFFER_SIZE];\n-    let route_key = RouteKey::new(ConnectProtocol::WS, 0, WS_ADDR);\n     while let Some(msg) = ws_read.next().await {\n         let msg = msg.context(\"Error during WebSocket \")?;\n         match msg {"
+    },
+    {
+      "sha": "dfad263d432ea6a391c87a5e8af67f79d5f8cca3",
+      "filename": "vnt/src/core/conn.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 13,
+      "changes": 16,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fcore%2Fconn.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fcore%2Fconn.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fcore%2Fconn.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -12,7 +12,6 @@ use crate::channel::context::ChannelContext;\n use crate::channel::idle::Idle;\n use crate::channel::punch::{NatInfo, Punch};\n use crate::channel::sender::IpPacketSender;\n-use crate::channel::socket::LocalInterface;\n use crate::channel::{init_channel, init_context, Route, RouteKey};\n use crate::cipher::Cipher;\n #[cfg(feature = \"server_encrypt\")]\n@@ -30,7 +29,7 @@ use crate::tun_tap_device::tun_create_helper::{DeviceAdapter, TunDeviceHelper};\n use crate::tun_tap_device::vnt_device::DeviceWrite;\n use crate::util::limit::TrafficMeterMultiAddress;\n use crate::util::{Scheduler, StopManager};\n-use crate::{channel, nat, VntCallback};\n+use crate::{nat, VntCallback};\n \n #[derive(Clone)]\n pub struct Vnt {\n@@ -138,17 +137,7 @@ impl VntInner {\n         } else {\n             nat::local_ipv4()\n         };\n-\n-        let default_interface = if config.in_ips.is_empty() {\n-            //没有改变路由，不需要绑定网卡\n-            LocalInterface::default()\n-        } else {\n-            //vnt的流量都走这个接口\n-            let default_interface =\n-                channel::socket::get_best_interface(local_ipv4.unwrap_or(Ipv4Addr::UNSPECIFIED))?;\n-            log::info!(\"default_interface = {:?}\", default_interface);\n-            default_interface\n-        };\n+        let default_interface = config.local_interface.clone();\n \n         //基础信息\n         let config_info = BaseConfigInfo::new(\n@@ -215,6 +204,7 @@ impl VntInner {\n             udp_ports,\n             tcp_port,\n             config.local_ipv4.is_none(),\n+            config.punch_model,\n         );\n         // 定时器\n         let scheduler = Scheduler::new(stop_manager.clone())?;"
+    },
+    {
+      "sha": "ab8b8b7ca4c0c926d156fa1e6e2fbf6b4ece7f02",
+      "filename": "vnt/src/core/mod.rs",
+      "status": "modified",
+      "additions": 24,
+      "deletions": 5,
+      "changes": 29,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fcore%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fcore%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fcore%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -5,6 +5,7 @@ use std::str::FromStr;\n pub use conn::Vnt;\n \n use crate::channel::punch::PunchModel;\n+use crate::channel::socket::LocalInterface;\n use crate::channel::{ConnectProtocol, UseChannelType};\n use crate::cipher::CipherModel;\n use crate::compression::Compressor;\n@@ -53,6 +54,7 @@ pub struct Config {\n     pub enable_traffic: bool,\n     pub allow_wire_guard: bool,\n     pub local_ipv4: Option<Ipv4Addr>,\n+    pub local_interface: LocalInterface,\n }\n \n impl Config {\n@@ -94,6 +96,15 @@ impl Config {\n         allow_wire_guard: bool,\n         local_ipv4: Option<Ipv4Addr>,\n     ) -> anyhow::Result<Self> {\n+        #[cfg(windows)]\n+        #[cfg(feature = \"integrated_tun\")]\n+        if !tap {\n+            if let Err(e) = tun::Device::check_tun_dll() {\n+                log::warn!(\"校验平台dll {:?}\", e);\n+                Err(e)?;\n+            }\n+        }\n+\n         for x in stun_server.iter_mut() {\n             if !x.contains(\":\") {\n                 x.push_str(\":3478\");\n@@ -139,8 +150,11 @@ impl Config {\n                 server_address_str = s.to_string();\n                 protocol = ConnectProtocol::TCP;\n             }\n-            server_address =\n-                address_choose(dns_query_all(&server_address_str, name_servers.clone())?)?;\n+            server_address = address_choose(dns_query_all(\n+                &server_address_str,\n+                name_servers.clone(),\n+                &LocalInterface::default(),\n+            )?)?;\n         }\n         #[cfg(feature = \"port_mapping\")]\n         let port_mapping_list = crate::port_mapping::convert(port_mapping_list)?;\n@@ -149,9 +163,13 @@ impl Config {\n             *dest = *mask & *dest;\n         }\n         in_ips.sort_by(|(dest1, _, _), (dest2, _, _)| dest2.cmp(dest1));\n-        if let Some(local_ip) = local_ipv4 {\n-            let _ = crate::channel::socket::get_interface(local_ip)?;\n-        }\n+        let local_interface = if let Some(local_ip) = local_ipv4 {\n+            let default_interface = crate::channel::socket::get_interface(local_ip)?;\n+            log::info!(\"default_interface = {:?}\", default_interface);\n+            default_interface\n+        } else {\n+            LocalInterface::default()\n+        };\n         Ok(Self {\n             #[cfg(feature = \"integrated_tun\")]\n             #[cfg(target_os = \"windows\")]\n@@ -190,6 +208,7 @@ impl Config {\n             enable_traffic,\n             allow_wire_guard,\n             local_ipv4,\n+            local_interface,\n         })\n     }\n }"
+    },
+    {
+      "sha": "7f32eb4759d861bfab25ce660ce4535da4cc0657",
+      "filename": "vnt/src/handle/callback.rs",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fcallback.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fcallback.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Fcallback.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -172,6 +172,8 @@ pub enum ErrorType {\n     IpAlreadyExists,\n     InvalidIp,\n     LocalIpExists,\n+    FailedToCrateDevice,\n+    Warn,\n     Unknown,\n }\n \n@@ -184,6 +186,8 @@ impl Into<u8> for ErrorType {\n             ErrorType::IpAlreadyExists => 4,\n             ErrorType::InvalidIp => 5,\n             ErrorType::LocalIpExists => 6,\n+            ErrorType::FailedToCrateDevice => 101,\n+            ErrorType::Warn => 102,\n             ErrorType::Unknown => 255,\n         }\n     }"
+    },
+    {
+      "sha": "5327a1183d84693f972ed2632d3011b11d4f7a62",
+      "filename": "vnt/src/handle/maintain/heartbeat.rs",
+      "status": "modified",
+      "additions": 11,
+      "deletions": 1,
+      "changes": 12,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fheartbeat.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fheartbeat.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fheartbeat.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -56,6 +56,7 @@ fn heartbeat0(\n ) {\n     let gateway_ip = current_device.virtual_gateway;\n     let src_ip = current_device.virtual_ip;\n+    let channel_num = context.channel_num();\n     // 可能服务器ip发生变化，导致发送失败\n     let mut is_send_gateway = false;\n     match heartbeat_packet_server(device_map, server_cipher, src_ip, gateway_ip) {\n@@ -87,7 +88,16 @@ fn heartbeat0(\n                 continue;\n             }\n         };\n-        for route in routes {\n+        for (index, route) in routes.iter().enumerate() {\n+            let limit = if context.first_latency() {\n+                channel_num + 1\n+            } else {\n+                channel_num\n+            };\n+            if index >= limit {\n+                // 多余的通道不再发送心跳包,让它自动过期\n+                break;\n+            }\n             if let Err(e) = context.send_by_key(&net_packet, route.route_key()) {\n                 log::warn!(\"heartbeat err={:?}\", e)\n             }"
+    },
+    {
+      "sha": "f36a26aa421390657485400a08c37a8c8e124d0b",
+      "filename": "vnt/src/handle/maintain/idle.rs",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 2,
+      "changes": 11,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fidle.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fidle.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fidle.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -7,6 +7,7 @@ use crossbeam_utils::atomic::AtomicCell;\n use crate::channel::context::ChannelContext;\n use crate::channel::idle::{Idle, IdleType};\n use crate::channel::sender::ConnectUtil;\n+use crate::channel::socket::LocalInterface;\n use crate::channel::ConnectProtocol;\n use crate::handle::callback::{ConnectInfo, ErrorType};\n use crate::handle::handshaker::Handshake;\n@@ -130,7 +131,8 @@ fn check_gateway_channel<Call: VntCallback>(\n         let connect_protocol = context.main_protocol();\n         if connect_protocol.is_transport() {\n             // 传输层的协议需要探测服务器地址\n-            current_device = domain_request0(current_device_info, config);\n+            current_device =\n+                domain_request0(current_device_info, config, context.default_interface());\n         }\n         //需要重连\n         call.connect(ConnectInfo::new(*count, current_device.connect_server));\n@@ -160,11 +162,16 @@ fn check_gateway_channel<Call: VntCallback>(\n pub fn domain_request0(\n     current_device: &AtomicCell<CurrentDeviceInfo>,\n     config: &BaseConfigInfo,\n+    default_interface: &LocalInterface,\n ) -> CurrentDeviceInfo {\n     let mut current_dev = current_device.load();\n \n     // 探测服务端地址变化\n-    match dns_query_all(&config.server_addr, config.name_servers.clone()) {\n+    match dns_query_all(\n+        &config.server_addr,\n+        config.name_servers.clone(),\n+        default_interface,\n+    ) {\n         Ok(addrs) => {\n             log::info!(\n                 \"domain {} dns {:?} addr {:?}\","
+    },
+    {
+      "sha": "cef4039f2ecd33bcf69c82d860dd50ef8bbcc067",
+      "filename": "vnt/src/handle/maintain/punch.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fpunch.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fpunch.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Fmaintain%2Fpunch.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -149,7 +149,7 @@ fn punch_start(\n                 *v += 1;\n                 *v\n             } else {\n-                guard.insert(peer_ip, 1);\n+                guard.insert(peer_ip, 0);\n                 0\n             }\n         };\n@@ -326,6 +326,7 @@ fn punch_packet(\n     punch_reply.public_port = nat_info.public_ports.get(0).map_or(0, |v| *v as u32);\n     punch_reply.public_ports = nat_info.public_ports.iter().map(|e| *e as u32).collect();\n     punch_reply.public_port_range = nat_info.public_port_range as u32;\n+    punch_reply.public_tcp_port = nat_info.public_tcp_port as u32;\n     punch_reply.local_ip = u32::from(nat_info.local_ipv4().unwrap_or(Ipv4Addr::UNSPECIFIED));\n     punch_reply.local_port = nat_info.udp_ports[0] as u32;\n     punch_reply.tcp_port = nat_info.tcp_port as u32;\n@@ -335,6 +336,7 @@ fn punch_packet(\n         punch_reply.ipv6 = ipv6.octets().to_vec();\n     }\n     punch_reply.nat_type = protobuf::EnumOrUnknown::new(PunchNatType::from(nat_info.nat_type));\n+    punch_reply.punch_model = protobuf::EnumOrUnknown::new(nat_info.punch_model.into());\n     log::info!(\"请求打洞={:?}\", punch_reply);\n     let bytes = punch_reply\n         .write_to_bytes()"
+    },
+    {
+      "sha": "2fec003fc28fb3cffbe6e0457bd66e76bc024c8b",
+      "filename": "vnt/src/handle/mod.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -223,10 +223,10 @@ impl CurrentDeviceInfo {\n         virtual_gateway: Ipv4Addr,\n     ) {\n         let broadcast_ip = (!u32::from_be_bytes(virtual_netmask.octets()))\n-            | u32::from_be_bytes(virtual_gateway.octets());\n+            | u32::from_be_bytes(virtual_ip.octets());\n         let broadcast_ip = Ipv4Addr::from(broadcast_ip);\n-        let virtual_network = u32::from_be_bytes(virtual_netmask.octets())\n-            & u32::from_be_bytes(virtual_gateway.octets());\n+        let virtual_network =\n+            u32::from_be_bytes(virtual_netmask.octets()) & u32::from_be_bytes(virtual_ip.octets());\n         let virtual_network = Ipv4Addr::from(virtual_network);\n         self.virtual_ip = virtual_ip;\n         self.virtual_netmask = virtual_netmask;"
+    },
+    {
+      "sha": "e658ad7fd1d084b61f195c54cdd2d65deafa1882",
+      "filename": "vnt/src/handle/recv_data/client.rs",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 12,
+      "changes": 26,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fclient.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fclient.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fclient.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -216,17 +216,13 @@ impl<Device: DeviceWrite> ClientPacketHandler<Device> {\n         match ControlPacket::new(net_packet.transport_protocol(), net_packet.payload())? {\n             ControlPacket::PingPacket(_) => {\n                 let route = Route::from_default_rt(route_key, metric);\n-                if context.route_table.add_route_if_absent(source, route)\n-                    || net_packet.source() < current_device.virtual_ip\n-                {\n-                    //在路由表中，或者来源比自己小，就需要回复，注意不能调换顺序\n-                    net_packet.set_transport_protocol(control_packet::Protocol::Pong.into());\n-                    net_packet.set_source(current_device.virtual_ip);\n-                    net_packet.set_destination(source);\n-                    net_packet.first_set_ttl(MAX_TTL);\n-                    self.client_cipher.encrypt_ipv4(&mut net_packet)?;\n-                    context.send_by_key(&net_packet, route_key)?;\n-                }\n+                context.route_table.add_route_if_absent(source, route);\n+                net_packet.set_transport_protocol(control_packet::Protocol::Pong.into());\n+                net_packet.set_source(current_device.virtual_ip);\n+                net_packet.set_destination(source);\n+                net_packet.first_set_ttl(MAX_TTL);\n+                self.client_cipher.encrypt_ipv4(&mut net_packet)?;\n+                context.send_by_key(&net_packet, route_key)?;\n             }\n             ControlPacket::PongPacket(pong_packet) => {\n                 let current_time = crate::handle::now_time() as u16;\n@@ -272,7 +268,7 @@ impl<Device: DeviceWrite> ClientPacketHandler<Device> {\n                 {\n                     return Ok(());\n                 }\n-                let route = Route::from_default_rt(route_key, 1);\n+                let route = Route::from_default_rt(route_key, metric);\n                 context.route_table.add_route_if_absent(source, route);\n             }\n             ControlPacket::AddrRequest => match route_key.addr.ip() {\n@@ -318,6 +314,7 @@ impl<Device: DeviceWrite> ClientPacketHandler<Device> {\n                     .collect();\n                 let local_ipv4 = Some(Ipv4Addr::from(punch_info.local_ip.to_be_bytes()));\n                 let tcp_port = punch_info.tcp_port as u16;\n+                let public_tcp_port = punch_info.public_tcp_port as u16;\n                 let ipv6 = if punch_info.ipv6.len() == 16 {\n                     let ipv6: [u8; 16] = punch_info.ipv6.try_into().unwrap();\n                     Some(Ipv6Addr::from(ipv6))\n@@ -340,7 +337,9 @@ impl<Device: DeviceWrite> ClientPacketHandler<Device> {\n                     ipv6,\n                     punch_info.udp_ports.iter().map(|e| *e as u16).collect(),\n                     tcp_port,\n+                    public_tcp_port,\n                     punch_info.nat_type.enum_value_or_default().into(),\n+                    punch_info.punch_model.enum_value_or_default().into(),\n                 );\n                 {\n                     let peer_nat_info = peer_nat_info.clone();\n@@ -360,8 +359,11 @@ impl<Device: DeviceWrite> ClientPacketHandler<Device> {\n                         nat_info.public_ports.iter().map(|e| *e as u32).collect();\n                     punch_reply.public_port_range = nat_info.public_port_range as u32;\n                     punch_reply.tcp_port = nat_info.tcp_port as u32;\n+                    punch_reply.public_tcp_port = nat_info.public_tcp_port as u32;\n                     punch_reply.nat_type =\n                         protobuf::EnumOrUnknown::new(PunchNatType::from(nat_info.nat_type));\n+                    punch_reply.punch_model =\n+                        protobuf::EnumOrUnknown::new(nat_info.punch_model.into());\n                     punch_reply.local_ip =\n                         u32::from(nat_info.local_ipv4().unwrap_or(Ipv4Addr::UNSPECIFIED));\n                     punch_reply.local_port = nat_info.udp_ports[0] as u32;"
+    },
+    {
+      "sha": "c3adf7b7671633190d3d1ee419b5e22692619844",
+      "filename": "vnt/src/handle/recv_data/server.rs",
+      "status": "modified",
+      "additions": 18,
+      "deletions": 6,
+      "changes": 24,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fserver.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fserver.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fhandle%2Frecv_data%2Fserver.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -151,6 +151,8 @@ impl<Call: VntCallback, Device: DeviceWrite> PacketHandler for ServerPacketHandl\n             let response = HandshakeResponse::parse_from_bytes(net_packet.payload())\n                 .map_err(|e| anyhow!(\"HandshakeResponse {:?}\", e))?;\n             log::info!(\"握手响应:{:?},{}\", route_key, response);\n+            //设置为默认通道\n+            context.set_default_route_key(route_key);\n             //如果开启了加密，则发送加密握手请求\n             #[cfg(feature = \"server_encrypt\")]\n             if let Some(key) = self.server_cipher.key() {\n@@ -211,7 +213,7 @@ impl<Call: VntCallback, Device: DeviceWrite> PacketHandler for ServerPacketHandl\n             let handshake_info = HandshakeInfo::new_no_secret(response.version);\n             if self.callback.handshake(handshake_info) {\n                 //没有加密，则发送注册请求\n-                self.register(current_device, context)?;\n+                self.register(current_device, context, route_key)?;\n             }\n \n             return Ok(());\n@@ -295,6 +297,10 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n                     let public_port = response.public_port as u16;\n                     self.nat_test\n                         .update_addr(route_key.index(), public_ip, public_port);\n+                    if route_key.protocol().is_tcp() {\n+                        log::info!(\"更新公网tcp端口 {public_port}\");\n+                        self.nat_test.update_tcp_port(public_port);\n+                    }\n                     let old = current_device;\n                     let mut cur = *current_device;\n                     loop {\n@@ -349,7 +355,10 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n                                 target_os = \"linux\",\n                                 target_os = \"macos\"\n                             ))]\n-                            match crate::tun_tap_device::create_device(device_config) {\n+                            match crate::tun_tap_device::create_device(\n+                                device_config,\n+                                &self.callback,\n+                            ) {\n                                 Ok(device) => {\n                                     use tun::device::IFace;\n                                     let tun_info = crate::handle::callback::DeviceInfo::new(\n@@ -379,7 +388,7 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n                                 let device_fd = self.callback.generate_tun(device_config);\n                                 if device_fd == 0 {\n                                     self.callback.error(ErrorInfo::new_msg(\n-                                        ErrorType::Unknown,\n+                                        ErrorType::FailedToCrateDevice,\n                                         \"device_fd == 0\".into(),\n                                     ));\n                                 } else {\n@@ -390,14 +399,14 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n                                                 self.config_info.allow_wire_guard,\n                                             ) {\n                                                 self.callback.error(ErrorInfo::new_msg(\n-                                                    ErrorType::Unknown,\n+                                                    ErrorType::FailedToCrateDevice,\n                                                     format!(\"{:?}\", e),\n                                                 ));\n                                             }\n                                         }\n                                         Err(e) => {\n                                             self.callback.error(ErrorInfo::new_msg(\n-                                                ErrorType::Unknown,\n+                                                ErrorType::FailedToCrateDevice,\n                                                 format!(\"{:?}\", e),\n                                             ));\n                                         }\n@@ -421,7 +430,7 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n             service_packet::Protocol::SecretHandshakeResponse => {\n                 log::info!(\"SecretHandshakeResponse\");\n                 //加密握手结束，发送注册数据\n-                self.register(current_device, context)?;\n+                self.register(current_device, context, route_key)?;\n             }\n             _ => {\n                 log::warn!(\n@@ -466,11 +475,14 @@ impl<Call: VntCallback, Device: DeviceWrite> ServerPacketHandler<Call, Device> {\n         &self,\n         current_device: &CurrentDeviceInfo,\n         context: &ChannelContext,\n+        route_key: RouteKey,\n     ) -> anyhow::Result<()> {\n         if current_device.status.online() {\n             log::info!(\"已连接的不需要注册，{:?}\", self.config_info);\n             return Ok(());\n         }\n+        //设置为默认通道\n+        context.set_default_route_key(route_key);\n         let token = self.config_info.token.clone();\n         let device_id = self.config_info.device_id.clone();\n         let name = self.config_info.name.clone();"
+    },
+    {
+      "sha": "9afca4b94d174feefb9e45210f92a67750853b4e",
+      "filename": "vnt/src/ip_proxy/icmp_proxy.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 1,
+      "changes": 4,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fip_proxy%2Ficmp_proxy.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fip_proxy%2Ficmp_proxy.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fip_proxy%2Ficmp_proxy.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -52,7 +52,9 @@ impl IcmpProxy {\n             .bind(&socket2::SockAddr::from(addr))\n             .context(\"bind Socket ICMPV4 failed\")?;\n         icmp_socket.set_nonblocking(true)?;\n-        icmp_socket.set_ip_unicast_if(default_interface)?;\n+        if let Err(e) = icmp_socket.set_ip_unicast_if(default_interface) {\n+            log::warn!(\"set_ip_unicast_if {:?}\", e)\n+        }\n         let std_socket: std::net::UdpSocket = icmp_socket.into();\n \n         let tokio_icmp_socket = UdpSocket::from_std(std_socket.try_clone()?)?;"
+    },
+    {
+      "sha": "628eddfb0d262c7543934062d6556fbbbb464d93",
+      "filename": "vnt/src/nat/mod.rs",
+      "status": "modified",
+      "additions": 8,
+      "deletions": 20,
+      "changes": 28,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fnat%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Fnat%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Fnat%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -10,9 +10,8 @@ use parking_lot::Mutex;\n use rand::prelude::SliceRandom;\n use rand::Rng;\n \n-use crate::channel::punch::{NatInfo, NatType};\n+use crate::channel::punch::{NatInfo, NatType, PunchModel};\n use crate::channel::socket::LocalInterface;\n-use crate::proto::message::PunchNatType;\n #[cfg(feature = \"upnp\")]\n use crate::util::UPnP;\n \n@@ -120,24 +119,6 @@ pub struct NatTest {\n     pub(crate) update_local_ipv4: bool,\n }\n \n-impl From<NatType> for PunchNatType {\n-    fn from(value: NatType) -> Self {\n-        match value {\n-            NatType::Symmetric => PunchNatType::Symmetric,\n-            NatType::Cone => PunchNatType::Cone,\n-        }\n-    }\n-}\n-\n-impl Into<NatType> for PunchNatType {\n-    fn into(self) -> NatType {\n-        match self {\n-            PunchNatType::Symmetric => NatType::Symmetric,\n-            PunchNatType::Cone => NatType::Cone,\n-        }\n-    }\n-}\n-\n impl NatTest {\n     pub fn new(\n         _channel_num: usize,\n@@ -147,6 +128,7 @@ impl NatTest {\n         udp_ports: Vec<u16>,\n         tcp_port: u16,\n         update_local_ipv4: bool,\n+        punch_model: PunchModel,\n     ) -> NatTest {\n         let ports = vec![0; udp_ports.len()];\n         let nat_info = NatInfo::new(\n@@ -157,7 +139,9 @@ impl NatTest {\n             ipv6,\n             udp_ports.clone(),\n             tcp_port,\n+            0,\n             NatType::Cone,\n+            punch_model,\n         );\n         let info = Arc::new(Mutex::new(nat_info));\n         #[cfg(feature = \"upnp\")]\n@@ -257,6 +241,10 @@ impl NatTest {\n         let mut guard = self.info.lock();\n         guard.update_addr(index, ip, port)\n     }\n+    pub fn update_tcp_port(&self, port: u16) {\n+        let mut guard = self.info.lock();\n+        guard.update_tcp_port(port)\n+    }\n     pub fn re_test(\n         &self,\n         local_ipv4: Option<Ipv4Addr>,"
+    },
+    {
+      "sha": "2514c47bd4410e9324c6d7e78f6e566d945c8a9f",
+      "filename": "vnt/src/tun_tap_device/create_device.rs",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 4,
+      "changes": 18,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Ftun_tap_device%2Fcreate_device.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Ftun_tap_device%2Fcreate_device.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Ftun_tap_device%2Fcreate_device.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -1,4 +1,4 @@\n-use crate::{DeviceConfig, ErrorInfo, ErrorType};\n+use crate::{DeviceConfig, ErrorInfo, ErrorType, VntCallback};\n use std::io;\n use std::net::Ipv4Addr;\n use std::sync::Arc;\n@@ -10,12 +10,15 @@ const DEFAULT_TUN_NAME: &str = \"vnt-tun\";\n #[cfg(target_os = \"windows\")]\n const DEFAULT_TAP_NAME: &str = \"vnt-tap\";\n \n-pub fn create_device(config: DeviceConfig) -> Result<Arc<Device>, ErrorInfo> {\n+pub fn create_device<Call: VntCallback>(\n+    config: DeviceConfig,\n+    call: &Call,\n+) -> Result<Arc<Device>, ErrorInfo> {\n     let device = match create_device0(&config) {\n         Ok(device) => device,\n         Err(e) => {\n             return Err(ErrorInfo::new_msg(\n-                ErrorType::Unknown,\n+                ErrorType::FailedToCrateDevice,\n                 format!(\"create device {:?}\", e),\n             ));\n         }\n@@ -44,7 +47,14 @@ pub fn create_device(config: DeviceConfig) -> Result<Arc<Device>, ErrorInfo> {\n \n     for (dest, mask) in config.external_route {\n         if let Err(e) = device.add_route(dest, mask, 1) {\n-            log::warn!(\"添加路由失败 ={:?}\", e);\n+            log::warn!(\"添加路由失败,请检查-i参数是否和现有路由冲突 ={:?}\", e);\n+            call.error(ErrorInfo::new_msg(\n+                ErrorType::Warn,\n+                format!(\n+                    \"警告！ 添加路由失败,请检查-i参数是否和现有路由冲突 ={:?}\",\n+                    e\n+                ),\n+            ))\n         }\n     }\n     Ok(device)"
+    },
+    {
+      "sha": "04314f373955d21adce59bad540224c7687eb957",
+      "filename": "vnt/src/util/dns_query.rs",
+      "status": "modified",
+      "additions": 36,
+      "deletions": 15,
+      "changes": 51,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Futil%2Fdns_query.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Fsrc%2Futil%2Fdns_query.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Fsrc%2Futil%2Fdns_query.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -5,6 +5,7 @@ use std::str::FromStr;\n use std::time::Duration;\n use std::{io, thread};\n \n+use crate::channel::socket::LocalInterface;\n use anyhow::Context;\n use dns_parser::{Builder, Packet, QueryClass, QueryType, RData, ResponseCode};\n \n@@ -79,6 +80,7 @@ fn address_choose0(addrs: Vec<SocketAddr>) -> anyhow::Result<SocketAddr> {\n pub fn dns_query_all(\n     domain: &str,\n     mut name_servers: Vec<String>,\n+    default_interface: &LocalInterface,\n ) -> anyhow::Result<Vec<SocketAddr>> {\n     match SocketAddr::from_str(domain) {\n         Ok(addr) => Ok(vec![addr]),\n@@ -102,7 +104,7 @@ pub fn dns_query_all(\n             let mut err: Option<anyhow::Error> = None;\n             for name_server in name_servers {\n                 if let Some(domain) = txt_domain.as_ref() {\n-                    match txt_dns(domain, name_server) {\n+                    match txt_dns(domain, name_server, default_interface) {\n                         Ok(addr) => {\n                             if !addr.is_empty() {\n                                 return Ok(addr);\n@@ -127,12 +129,14 @@ pub fn dns_query_all(\n                 let th1 = {\n                     let host = host.to_string();\n                     let name_server = name_server.clone();\n-                    thread::spawn(move || a_dns(host, name_server))\n+                    let default_interface = default_interface.clone();\n+                    thread::spawn(move || a_dns(host, name_server, &default_interface))\n                 };\n                 let th2 = {\n                     let host = host.to_string();\n                     let name_server = name_server.clone();\n-                    thread::spawn(move || aaaa_dns(host, name_server))\n+                    let default_interface = default_interface.clone();\n+                    thread::spawn(move || aaaa_dns(host, name_server, &default_interface))\n                 };\n                 let mut addr = Vec::new();\n                 match th1.join().unwrap() {\n@@ -230,9 +234,13 @@ fn query<'a>(\n     Ok(pkt)\n }\n \n-pub fn txt_dns(domain: &str, name_server: String) -> anyhow::Result<Vec<SocketAddr>> {\n+pub fn txt_dns(\n+    domain: &str,\n+    name_server: String,\n+    default_interface: &LocalInterface,\n+) -> anyhow::Result<Vec<SocketAddr>> {\n     let name_server: SocketAddr = name_server.parse()?;\n-    let udp = bind_udp(name_server)?;\n+    let udp = bind_udp(name_server, default_interface)?;\n     let mut buf = [0; 65536];\n     let message = query(&udp, domain, name_server, QueryType::TXT, &mut buf)?;\n     let mut rs = Vec::new();\n@@ -249,19 +257,28 @@ pub fn txt_dns(domain: &str, name_server: String) -> anyhow::Result<Vec<SocketAd\n     Ok(rs)\n }\n \n-fn bind_udp(name_server: SocketAddr) -> anyhow::Result<UdpSocket> {\n-    let udp = if name_server.is_ipv4() {\n-        UdpSocket::bind(\"0.0.0.0:0\")?\n+fn bind_udp(\n+    name_server: SocketAddr,\n+    default_interface: &LocalInterface,\n+) -> anyhow::Result<UdpSocket> {\n+    let addr: SocketAddr = if name_server.is_ipv4() {\n+        \"0.0.0.0:0\".parse().unwrap()\n     } else {\n-        UdpSocket::bind(\"[::]:0\")?\n+        \"[::]:0\".parse().unwrap()\n     };\n-    udp.set_read_timeout(Some(Duration::from_millis(800)))?;\n-    Ok(udp)\n+    let socket = crate::channel::socket::bind_udp(addr, default_interface)?;\n+    socket.set_nonblocking(false)?;\n+    socket.set_read_timeout(Some(Duration::from_millis(800)))?;\n+    Ok(socket.into())\n }\n \n-pub fn a_dns(domain: String, name_server: String) -> anyhow::Result<Vec<Ipv4Addr>> {\n+pub fn a_dns(\n+    domain: String,\n+    name_server: String,\n+    default_interface: &LocalInterface,\n+) -> anyhow::Result<Vec<Ipv4Addr>> {\n     let name_server: SocketAddr = name_server.parse()?;\n-    let udp = bind_udp(name_server)?;\n+    let udp = bind_udp(name_server, default_interface)?;\n     let mut buf = [0; 65536];\n     let message = query(&udp, &domain, name_server, QueryType::A, &mut buf)?;\n     let mut rs = Vec::new();\n@@ -273,9 +290,13 @@ pub fn a_dns(domain: String, name_server: String) -> anyhow::Result<Vec<Ipv4Addr\n     Ok(rs)\n }\n \n-pub fn aaaa_dns(domain: String, name_server: String) -> anyhow::Result<Vec<Ipv6Addr>> {\n+pub fn aaaa_dns(\n+    domain: String,\n+    name_server: String,\n+    default_interface: &LocalInterface,\n+) -> anyhow::Result<Vec<Ipv6Addr>> {\n     let name_server: SocketAddr = name_server.parse()?;\n-    let udp = bind_udp(name_server)?;\n+    let udp = bind_udp(name_server, default_interface)?;\n     let mut buf = [0; 65536];\n     let message = query(&udp, &domain, name_server, QueryType::AAAA, &mut buf)?;\n     let mut rs = Vec::new();"
+    },
+    {
+      "sha": "0e56282fc3b20abfc5f93468c38b6d40109f34fe",
+      "filename": "vnt/tun/Cargo.toml",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 3,
+      "changes": 7,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2FCargo.toml",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2FCargo.toml",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Ftun%2FCargo.toml?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -19,15 +19,16 @@ ioctl = { version = \"0.8\", package = \"ioctl-sys\" }\n [target.'cfg(target_os = \"windows\")'.dependencies]\n libloading = \"0.8.0\"\n widestring = \"1.0.2\"\n-winapi = {version = \"0.3\",features = [\n+winapi = { version = \"0.3\", features = [\n     \"errhandlingapi\",\n+    \"libloaderapi\",\n     \"combaseapi\",\n     \"ioapiset\",\n     \"winioctl\",\n     \"setupapi\",\n     \"synchapi\",\n     \"netioapi\",\n-    \"fileapi\",\"handleapi\",\"winerror\",\"minwindef\",\"ifdef\",\"basetsd\",\"winnt\",\"winreg\",\"winbase\",\"minwinbase\",\n+    \"fileapi\", \"handleapi\", \"winerror\", \"minwindef\", \"ifdef\", \"basetsd\", \"winnt\", \"winreg\", \"winbase\", \"minwinbase\",\n     \"impl-default\"\n-]}\n+] }\n "
+    },
+    {
+      "sha": "2e34779ee6c26ce945985803aabe425c8f562d70",
+      "filename": "vnt/tun/src/windows/check.rs",
+      "status": "added",
+      "additions": 167,
+      "deletions": 0,
+      "changes": 167,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fcheck.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fcheck.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Ftun%2Fsrc%2Fwindows%2Fcheck.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -0,0 +1,167 @@\n+use libloading::Library;\n+use std::ffi::{c_char, CStr, CString};\n+use std::fs::File;\n+use std::io::{self, Read, Seek};\n+use std::path::PathBuf;\n+use winapi::shared::minwindef::HINSTANCE;\n+use winapi::um::libloaderapi::{GetModuleFileNameA, GetModuleHandleA};\n+\n+#[repr(C)]\n+#[derive(Debug)]\n+struct DosHeader {\n+    e_magic: u16,\n+    e_cblp: u16,\n+    e_cp: u16,\n+    e_crlc: u16,\n+    e_cparhdr: u16,\n+    e_minalloc: u16,\n+    e_maxalloc: u16,\n+    e_ss: u16,\n+    e_sp: u16,\n+    e_csum: u16,\n+    e_ip: u16,\n+    e_cs: u16,\n+    e_lfarlc: u16,\n+    e_ovno: u16,\n+    e_res: [u16; 4],\n+    e_oemid: u16,\n+    e_oeminfo: u16,\n+    e_res2: [u16; 10],\n+    e_lfanew: i32,\n+}\n+\n+#[repr(C)]\n+#[derive(Debug)]\n+struct FileHeader {\n+    machine: u16,\n+    number_of_sections: u16,\n+    time_date_stamp: u32,\n+    pointer_to_symbol_table: u32,\n+    number_of_symbols: u32,\n+    size_of_optional_header: u16,\n+    characteristics: u16,\n+}\n+\n+const IMAGE_FILE_MACHINE_I386: u16 = 0x014C;\n+const IMAGE_FILE_MACHINE_AMD64: u16 = 0x8664;\n+const IMAGE_FILE_MACHINE_ARM: u16 = 0x01C4;\n+const IMAGE_FILE_MACHINE_ARM64: u16 = 0xAA64;\n+\n+fn get_dll_path(dll_name: &str) -> Result<PathBuf, String> {\n+    unsafe {\n+        // 使用libloading加载DLL\n+\n+        // 转换DLL名称为C字符串\n+        let dll_name_c =\n+            CString::new(dll_name).map_err(|e| format!(\"Failed to convert to CString: {}\", e))?;\n+\n+        // 获取DLL的模块句柄\n+        let h_instance: HINSTANCE = GetModuleHandleA(dll_name_c.as_ptr() as *const c_char);\n+\n+        if h_instance.is_null() {\n+            return Err(\"Failed to get module handle\".to_string());\n+        }\n+\n+        // 获取DLL文件路径\n+        let mut buffer: [c_char; 260] = [0; 260];\n+        let length = GetModuleFileNameA(h_instance, buffer.as_mut_ptr(), buffer.len() as u32);\n+\n+        if length == 0 {\n+            return Err(\"Failed to get module file name\".to_string());\n+        }\n+\n+        let path = CStr::from_ptr(buffer.as_ptr());\n+        let path_str = path\n+            .to_str()\n+            .map_err(|e| format!(\"Failed to convert to &str: {}\", e))?;\n+        Ok(PathBuf::from(path_str))\n+    }\n+}\n+\n+pub fn check_win_tun_dll() -> io::Result<()> {\n+    let _lib = unsafe {\n+        Library::new(\"wintun.dll\").map_err(|_| {\n+            io::Error::new(\n+                io::ErrorKind::NotFound,\n+                \"wintun.dll not found,Please download https://www.wintun.net\",\n+            )\n+        })\n+    };\n+    match get_dll_path(\"wintun.dll\") {\n+        Ok(path) => match_platform(path),\n+        Err(e) => {\n+            // 能加载说明存在wintun，这里获取不到路径是代码的问题\n+            log::info!(\"{:?}\", e);\n+            Ok(())\n+        }\n+    }\n+}\n+\n+fn match_platform(path: PathBuf) -> io::Result<()> {\n+    let current_arch = if cfg!(target_arch = \"x86\") {\n+        \"x86\"\n+    } else if cfg!(target_arch = \"x86_64\") {\n+        \"AMD64\"\n+    } else if cfg!(target_arch = \"arm\") {\n+        \"ARM\"\n+    } else if cfg!(target_arch = \"aarch64\") {\n+        \"ARM64\"\n+    } else {\n+        return Ok(());\n+    };\n+\n+    let mut file = File::open(&path)?;\n+\n+    // 读取 DOS 头部\n+    let mut dos_header = [0u8; std::mem::size_of::<DosHeader>()];\n+    file.read_exact(&mut dos_header)?;\n+    let dos_header: DosHeader = unsafe { std::ptr::read(dos_header.as_ptr() as *const _) };\n+\n+    if dos_header.e_magic != 0x5A4D {\n+        return Err(io::Error::new(\n+            io::ErrorKind::Other,\n+            format!(\"Not a valid PE file {:?}\", path),\n+        ));\n+    }\n+\n+    // 跳转到 PE 头部\n+    file.seek(io::SeekFrom::Start(dos_header.e_lfanew as u64))?;\n+\n+    // 读取 PE 头部\n+    let mut pe_signature = [0u8; 4];\n+    file.read_exact(&mut pe_signature)?;\n+    if &pe_signature != b\"PE\\0\\0\" {\n+        return Err(io::Error::new(\n+            io::ErrorKind::Other,\n+            format!(\"Not a valid PE file {:?}\", path),\n+        ));\n+    }\n+\n+    // 读取文件头部\n+    let mut file_header = [0u8; std::mem::size_of::<FileHeader>()];\n+    file.read_exact(&mut file_header)?;\n+    let file_header: FileHeader = unsafe { std::ptr::read(file_header.as_ptr() as *const _) };\n+    let dll_arch = match file_header.machine {\n+        IMAGE_FILE_MACHINE_I386 => \"x86\",\n+        IMAGE_FILE_MACHINE_AMD64 => \"AMD64\",\n+        IMAGE_FILE_MACHINE_ARM => \"ARM\",\n+        IMAGE_FILE_MACHINE_ARM64 => \"ARM64\",\n+        _ => {\n+            return Err(io::Error::new(\n+                io::ErrorKind::Other,\n+                format!(\"Unknown machine type: {}\", file_header.machine),\n+            ))\n+        }\n+    };\n+\n+    if dll_arch != current_arch {\n+        return Err(io::Error::new(\n+            io::ErrorKind::Other,\n+            format!(\n+                \"wintun.dll architecture ({}) does not match the current platform architecture ({}).\",\n+                dll_arch, current_arch\n+            ),\n+        ));\n+    }\n+    Ok(())\n+}"
+    },
+    {
+      "sha": "d0f81e826dc07c9c8df7309dc66cfc9588f38d9c",
+      "filename": "vnt/tun/src/windows/device.rs",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fdevice.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fdevice.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Ftun%2Fsrc%2Fwindows%2Fdevice.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -16,6 +16,9 @@ impl Device {\n             Ok(Device::Tun(tun::Device::new(name)?))\n         }\n     }\n+    pub fn check_tun_dll() -> io::Result<()> {\n+        crate::windows::check::check_win_tun_dll()\n+    }\n }\n \n impl IFace for Device {"
+    },
+    {
+      "sha": "cc3a17a83e858fb6e771dbda9ed4d5aa8b092c77",
+      "filename": "vnt/tun/src/windows/mod.rs",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Ftun%2Fsrc%2Fwindows%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -3,6 +3,7 @@ use std::os::windows::process::CommandExt;\n use winapi::shared::minwindef::DWORD;\n use winapi::um::winbase::CREATE_NO_WINDOW;\n \n+mod check;\n mod device;\n mod ffi;\n mod netsh;"
+    },
+    {
+      "sha": "27438bde5fe4dedfaef0bf81e31a150389bff13d",
+      "filename": "vnt/tun/src/windows/tun/mod.rs",
+      "status": "modified",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "blob_url": "https://github.com/vnt-dev/vnt/blob/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Ftun%2Fmod.rs",
+      "raw_url": "https://github.com/vnt-dev/vnt/raw/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/vnt%2Ftun%2Fsrc%2Fwindows%2Ftun%2Fmod.rs",
+      "contents_url": "https://api.github.com/repos/vnt-dev/vnt/contents/vnt%2Ftun%2Fsrc%2Fwindows%2Ftun%2Fmod.rs?ref=96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "patch": "@@ -154,6 +154,7 @@ impl Device {\n }\n fn hash_guid(input: &str) -> [u8; 16] {\n     let mut hasher = sha2::Sha256::new();\n+    hasher.update(input.as_bytes());\n     hasher.update(b\"VNT\");\n     hasher.update(input.as_bytes());\n     hasher.update(b\"2024\");"
+    }
+  ],
+  "commits": [
+    {
+      "sha": "0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "node_id": "C_kwDOItseUtoAKDBmOWFjMmFjODc5YmI1YzM2MzU1YzdmZWUyNjZlMDliZTBjM2M5YTQ",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-05T12:44:54Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-05T12:44:54Z"
+        },
+        "message": "NAT1下的tcp打洞",
+        "tree": {
+          "sha": "28a63e934583df19a782cea5706920c8377fdaae",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/28a63e934583df19a782cea5706920c8377fdaae"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "4347ed68c3ea2a6a59576217aa8c3ae23f13f583",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/4347ed68c3ea2a6a59576217aa8c3ae23f13f583",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/4347ed68c3ea2a6a59576217aa8c3ae23f13f583"
+        }
+      ]
+    },
+    {
+      "sha": "afff49e61acd0316059606e30256787855eb919f",
+      "node_id": "C_kwDOItseUtoAKGFmZmY0OWU2MWFjZDAzMTYwNTk2MDZlMzAyNTY3ODc4NTVlYjkxOWY",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-06T14:03:18Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-06T14:03:18Z"
+        },
+        "message": "set_reuse_port",
+        "tree": {
+          "sha": "3f9be9db16928bf29678049a168df755fdd9212e",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/3f9be9db16928bf29678049a168df755fdd9212e"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/afff49e61acd0316059606e30256787855eb919f",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/afff49e61acd0316059606e30256787855eb919f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/afff49e61acd0316059606e30256787855eb919f",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/afff49e61acd0316059606e30256787855eb919f/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/0f9ac2ac879bb5c36355c7fee266e09be0c3c9a4"
+        }
+      ]
+    },
+    {
+      "sha": "dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "node_id": "C_kwDOItseUtoAKGRjNGU0NzJmMjA0MmUzNWFjMGMxMzEwMzQwZmNiNTA2ODNjYmY3M2Y",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:29:55Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:29:55Z"
+        },
+        "message": "提示虚拟网卡创建失败的信息",
+        "tree": {
+          "sha": "daa3b592f56cc874d2433e8deb51ceb60df45f53",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/daa3b592f56cc874d2433e8deb51ceb60df45f53"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "afff49e61acd0316059606e30256787855eb919f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/afff49e61acd0316059606e30256787855eb919f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/afff49e61acd0316059606e30256787855eb919f"
+        }
+      ]
+    },
+    {
+      "sha": "fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "node_id": "C_kwDOItseUtoAKGZjNmJmNDA3YzRiZWNjMjFkOGFhZTUyNjA3MDdiOTRhYzhhODkzZTA",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:32:19Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:32:19Z"
+        },
+        "message": "wintun.dll校验失败则返回提示",
+        "tree": {
+          "sha": "c44ae89b8ff263f2faf0db1f24cc53c059bc041d",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/c44ae89b8ff263f2faf0db1f24cc53c059bc041d"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/dc4e472f2042e35ac0c1310340fcb50683cbf73f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/dc4e472f2042e35ac0c1310340fcb50683cbf73f"
+        }
+      ]
+    },
+    {
+      "sha": "8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "node_id": "C_kwDOItseUtoAKDhlMWE4ZmE3ZjBhNWVkYjdiNzg2NjkzMmI5M2Y2OWU3ZTc3OWMzNzE",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:48:58Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T13:48:58Z"
+        },
+        "message": "增加feature判断",
+        "tree": {
+          "sha": "7cd28f6211fe35859ab9902c0c5aa6e301bfc195",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/7cd28f6211fe35859ab9902c0c5aa6e301bfc195"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/fc6bf407c4becc21d8aae5260707b94ac8a893e0",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/fc6bf407c4becc21d8aae5260707b94ac8a893e0"
+        }
+      ]
+    },
+    {
+      "sha": "803af552467529f4b5706aba224ff49a3663afa0",
+      "node_id": "C_kwDOItseUtoAKDgwM2FmNTUyNDY3NTI5ZjRiNTcwNmFiYTIyNGZmNDlhMzY2M2FmYTA",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T14:34:48Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T14:34:48Z"
+        },
+        "message": "增加日志",
+        "tree": {
+          "sha": "8f0052c973746991fc0602323908df7a72d339a2",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/8f0052c973746991fc0602323908df7a72d339a2"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/803af552467529f4b5706aba224ff49a3663afa0",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/803af552467529f4b5706aba224ff49a3663afa0",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/803af552467529f4b5706aba224ff49a3663afa0",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/803af552467529f4b5706aba224ff49a3663afa0/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/8e1a8fa7f0a5edb7b7866932b93f69e7e779c371"
+        }
+      ]
+    },
+    {
+      "sha": "7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "node_id": "C_kwDOItseUtoAKDdlMGRlMmM0ZTYyZTE5OGM0NzYzZTdkYjhiZGM0MGQ5MjA0ODE2MDU",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T15:14:13Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-07T15:14:13Z"
+        },
+        "message": "忽略绑定失败的错误",
+        "tree": {
+          "sha": "229c4d6a4e1124d5890a00f33a7105007ae5ebe1",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/229c4d6a4e1124d5890a00f33a7105007ae5ebe1"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "803af552467529f4b5706aba224ff49a3663afa0",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/803af552467529f4b5706aba224ff49a3663afa0",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/803af552467529f4b5706aba224ff49a3663afa0"
+        }
+      ]
+    },
+    {
+      "sha": "e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "node_id": "C_kwDOItseUtoAKGU2Y2ZkZWM5YzY0YTY2M2M0MWVhZjcyOGY0YWVlODRkNGEzNTUyNTY",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T12:38:58Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T12:38:58Z"
+        },
+        "message": "调整默认网卡的逻辑",
+        "tree": {
+          "sha": "c486bb7b68178d95ebdf12c88a904ae36db95887",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/c486bb7b68178d95ebdf12c88a904ae36db95887"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7e0de2c4e62e198c4763e7db8bdc40d920481605",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/7e0de2c4e62e198c4763e7db8bdc40d920481605",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/7e0de2c4e62e198c4763e7db8bdc40d920481605"
+        }
+      ]
+    },
+    {
+      "sha": "7901407d69b9e7af8342bb5d21694044770a7add",
+      "node_id": "C_kwDOItseUtoAKDc5MDE0MDdkNjliOWU3YWY4MzQyYmI1ZDIxNjk0MDQ0NzcwYTdhZGQ",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T13:30:19Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T13:30:19Z"
+        },
+        "message": "解决已知问题",
+        "tree": {
+          "sha": "4d1e9f8475872af2096c6305182f2bc8fc0a255c",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/4d1e9f8475872af2096c6305182f2bc8fc0a255c"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/7901407d69b9e7af8342bb5d21694044770a7add",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/7901407d69b9e7af8342bb5d21694044770a7add",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/7901407d69b9e7af8342bb5d21694044770a7add",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/7901407d69b9e7af8342bb5d21694044770a7add/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/e6cfdec9c64a663c41eaf728f4aee84d4a355256",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/e6cfdec9c64a663c41eaf728f4aee84d4a355256"
+        }
+      ]
+    },
+    {
+      "sha": "2fbdfe920e39f8de21347c601f61c7801846738f",
+      "node_id": "C_kwDOItseUtoAKDJmYmRmZTkyMGUzOWY4ZGUyMTM0N2M2MDFmNjFjNzgwMTg0NjczOGY",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T14:02:46Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-08T14:02:46Z"
+        },
+        "message": "增加绑定网卡",
+        "tree": {
+          "sha": "06b9f2d9746074c6fddb0bfdf6f690f0c7670e7d",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/06b9f2d9746074c6fddb0bfdf6f690f0c7670e7d"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/2fbdfe920e39f8de21347c601f61c7801846738f",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/2fbdfe920e39f8de21347c601f61c7801846738f",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/2fbdfe920e39f8de21347c601f61c7801846738f",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/2fbdfe920e39f8de21347c601f61c7801846738f/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "7901407d69b9e7af8342bb5d21694044770a7add",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/7901407d69b9e7af8342bb5d21694044770a7add",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/7901407d69b9e7af8342bb5d21694044770a7add"
+        }
+      ]
+    },
+    {
+      "sha": "ce02b30b2be908043bab590fd784145a16b402bb",
+      "node_id": "C_kwDOItseUtoAKGNlMDJiMzBiMmJlOTA4MDQzYmFiNTkwZmQ3ODQxNDVhMTZiNDAyYmI",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-12T14:04:17Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-12T14:04:17Z"
+        },
+        "message": "去除默认绑定网卡的逻辑",
+        "tree": {
+          "sha": "e193c850347d45f85c3e8a83d8b308aea6ead1c3",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/e193c850347d45f85c3e8a83d8b308aea6ead1c3"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/ce02b30b2be908043bab590fd784145a16b402bb",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/ce02b30b2be908043bab590fd784145a16b402bb",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/ce02b30b2be908043bab590fd784145a16b402bb",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/ce02b30b2be908043bab590fd784145a16b402bb/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "2fbdfe920e39f8de21347c601f61c7801846738f",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/2fbdfe920e39f8de21347c601f61c7801846738f",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/2fbdfe920e39f8de21347c601f61c7801846738f"
+        }
+      ]
+    },
+    {
+      "sha": "96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "node_id": "C_kwDOItseUtoAKDk2YjY3YzYxNjIzMzJkMWExY2I5MWNkNmI1Y2JiZDNlMWFjOTZkMzU",
+      "commit": {
+        "author": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-12T14:04:31Z"
+        },
+        "committer": {
+          "name": "lbl8603",
+          "email": "49143209+lbl8603@users.noreply.github.com",
+          "date": "2024-08-12T14:04:31Z"
+        },
+        "message": "更新文档",
+        "tree": {
+          "sha": "d5c412cc661d6dd32a9fd449c2b35d6f79690720",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/git/trees/d5c412cc661d6dd32a9fd449c2b35d6f79690720"
+        },
+        "url": "https://api.github.com/repos/vnt-dev/vnt/git/commits/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+        "comment_count": 0,
+        "verification": {
+          "verified": false,
+          "reason": "unsigned",
+          "signature": null,
+          "payload": null,
+          "verified_at": null
+        }
+      },
+      "url": "https://api.github.com/repos/vnt-dev/vnt/commits/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "html_url": "https://github.com/vnt-dev/vnt/commit/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35",
+      "comments_url": "https://api.github.com/repos/vnt-dev/vnt/commits/96b67c6162332d1a1cb91cd6b5cbbd3e1ac96d35/comments",
+      "author": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "committer": {
+        "login": "vnt-dev",
+        "id": 49143209,
+        "node_id": "MDQ6VXNlcjQ5MTQzMjA5",
+        "avatar_url": "https://avatars.githubusercontent.com/u/49143209?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/vnt-dev",
+        "html_url": "https://github.com/vnt-dev",
+        "followers_url": "https://api.github.com/users/vnt-dev/followers",
+        "following_url": "https://api.github.com/users/vnt-dev/following{/other_user}",
+        "gists_url": "https://api.github.com/users/vnt-dev/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/vnt-dev/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/vnt-dev/subscriptions",
+        "organizations_url": "https://api.github.com/users/vnt-dev/orgs",
+        "repos_url": "https://api.github.com/users/vnt-dev/repos",
+        "events_url": "https://api.github.com/users/vnt-dev/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/vnt-dev/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "parents": [
+        {
+          "sha": "ce02b30b2be908043bab590fd784145a16b402bb",
+          "url": "https://api.github.com/repos/vnt-dev/vnt/commits/ce02b30b2be908043bab590fd784145a16b402bb",
+          "html_url": "https://github.com/vnt-dev/vnt/commit/ce02b30b2be908043bab590fd784145a16b402bb"
+        }
+      ]
+    }
+  ]
+}

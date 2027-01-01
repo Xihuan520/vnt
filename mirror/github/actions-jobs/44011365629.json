@@ -1,0 +1,429 @@
+{
+  "total_count": 4,
+  "jobs": [
+    {
+      "id": 133860092531,
+      "run_id": 44011365629,
+      "workflow_name": "PR Checks",
+      "head_branch": "tunnel-dns",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/44011365629",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOItseUs8AAAAfKq7qcw",
+      "head_sha": "0381c44c43a68c3157b235e3294fa0458563e213",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/133860092531",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/44011365629/job/133860092531",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-17T06:18:22Z",
+      "started_at": "2026-11-17T06:18:25Z",
+      "completed_at": "2026-11-17T06:24:48Z",
+      "name": "macOS Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-17T06:18:26Z",
+          "completed_at": "2026-11-17T06:18:28Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-17T06:18:28Z",
+          "completed_at": "2026-11-17T06:18:30Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 3,
+          "started_at": "2026-11-17T06:18:30Z",
+          "completed_at": "2026-11-17T06:18:30Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-17T06:18:30Z",
+          "completed_at": "2026-11-17T06:18:40Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-17T06:18:40Z",
+          "completed_at": "2026-11-17T06:20:57Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-17T06:20:57Z",
+          "completed_at": "2026-11-17T06:21:09Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-17T06:21:09Z",
+          "completed_at": "2026-11-17T06:24:42Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-17T06:24:42Z",
+          "completed_at": "2026-11-17T06:24:43Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-17T06:24:43Z",
+          "completed_at": "2026-11-17T06:24:46Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/133860092531",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000001086,
+      "runner_name": "GitHub Actions 1000001086",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 133860092813,
+      "run_id": 44011365629,
+      "workflow_name": "PR Checks",
+      "head_branch": "tunnel-dns",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/44011365629",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOItseUs8AAAAfKq7rjQ",
+      "head_sha": "0381c44c43a68c3157b235e3294fa0458563e213",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/133860092813",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/44011365629/job/133860092813",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-17T06:18:22Z",
+      "started_at": "2026-11-17T06:18:24Z",
+      "completed_at": "2026-11-17T06:26:52Z",
+      "name": "Windows Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-17T06:18:25Z",
+          "completed_at": "2026-11-17T06:18:26Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-17T06:18:26Z",
+          "completed_at": "2026-11-17T06:18:34Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 3,
+          "started_at": "2026-11-17T06:18:34Z",
+          "completed_at": "2026-11-17T06:18:34Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-17T06:18:34Z",
+          "completed_at": "2026-11-17T06:18:55Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-17T06:18:55Z",
+          "completed_at": "2026-11-17T06:22:08Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-17T06:22:08Z",
+          "completed_at": "2026-11-17T06:22:20Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-17T06:22:20Z",
+          "completed_at": "2026-11-17T06:26:47Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-17T06:26:47Z",
+          "completed_at": "2026-11-17T06:26:49Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-17T06:26:49Z",
+          "completed_at": "2026-11-17T06:26:50Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/133860092813",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000001087,
+      "runner_name": "GitHub Actions 1000001087",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 133860092835,
+      "run_id": 44011365629,
+      "workflow_name": "PR Checks",
+      "head_branch": "tunnel-dns",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/44011365629",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOItseUs8AAAAfKq7row",
+      "head_sha": "0381c44c43a68c3157b235e3294fa0458563e213",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/133860092835",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/44011365629/job/133860092835",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-17T06:18:22Z",
+      "started_at": "2026-11-17T06:18:24Z",
+      "completed_at": "2026-11-17T06:24:42Z",
+      "name": "Linux Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-17T06:18:25Z",
+          "completed_at": "2026-11-17T06:18:26Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-17T06:18:26Z",
+          "completed_at": "2026-11-17T06:18:27Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-17T06:18:27Z",
+          "completed_at": "2026-11-17T06:19:15Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-17T06:19:15Z",
+          "completed_at": "2026-11-17T06:19:25Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-17T06:19:25Z",
+          "completed_at": "2026-11-17T06:21:22Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-17T06:21:22Z",
+          "completed_at": "2026-11-17T06:21:29Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-17T06:21:29Z",
+          "completed_at": "2026-11-17T06:24:40Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-17T06:24:40Z",
+          "completed_at": "2026-11-17T06:24:40Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-17T06:24:40Z",
+          "completed_at": "2026-11-17T06:24:40Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/133860092835",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000001089,
+      "runner_name": "GitHub Actions 1000001089",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 133860092885,
+      "run_id": 44011365629,
+      "workflow_name": "PR Checks",
+      "head_branch": "tunnel-dns",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/44011365629",
+      "run_attempt": 2,
+      "node_id": "CR_kwDOItseUs8AAAAfKq7r1Q",
+      "head_sha": "0381c44c43a68c3157b235e3294fa0458563e213",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/133860092885",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/44011365629/job/133860092885",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-17T06:18:22Z",
+      "started_at": "2026-11-17T06:18:24Z",
+      "completed_at": "2026-11-17T06:18:44Z",
+      "name": "Frontend checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-17T06:18:25Z",
+          "completed_at": "2026-11-17T06:18:26Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-17T06:18:26Z",
+          "completed_at": "2026-11-17T06:18:27Z"
+        },
+        {
+          "name": "Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-17T06:18:27Z",
+          "completed_at": "2026-11-17T06:18:31Z"
+        },
+        {
+          "name": "Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-17T06:18:31Z",
+          "completed_at": "2026-11-17T06:18:34Z"
+        },
+        {
+          "name": "Install frontend dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-17T06:18:34Z",
+          "completed_at": "2026-11-17T06:18:35Z"
+        },
+        {
+          "name": "Build shared Web frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-17T06:18:35Z",
+          "completed_at": "2026-11-17T06:18:38Z"
+        },
+        {
+          "name": "Build Tauri frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-17T06:18:38Z",
+          "completed_at": "2026-11-17T06:18:40Z"
+        },
+        {
+          "name": "Test release metadata scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-17T06:18:40Z",
+          "completed_at": "2026-11-17T06:18:41Z"
+        },
+        {
+          "name": "Post Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-17T06:18:41Z",
+          "completed_at": "2026-11-17T06:18:41Z"
+        },
+        {
+          "name": "Post Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-17T06:18:41Z",
+          "completed_at": "2026-11-17T06:18:41Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-11-17T06:18:41Z",
+          "completed_at": "2026-11-17T06:18:41Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-11-17T06:18:41Z",
+          "completed_at": "2026-11-17T06:18:41Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/133860092885",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000001088,
+      "runner_name": "GitHub Actions 1000001088",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

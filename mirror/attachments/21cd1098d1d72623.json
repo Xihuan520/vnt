@@ -1,0 +1,23 @@
+{
+  "name": "vnt-web-ui",
+  "private": true,
+  "license": "Apache-2.0",
+  "version": "2.0.7",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "pinia": "catalog:",
+    "qrcode": "1.5.4",
+    "vue": "catalog:",
+    "vue-router": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:",
+    "@vitejs/plugin-vue": "catalog:",
+    "tailwindcss": "catalog:",
+    "vite": "catalog:"
+  }
+}

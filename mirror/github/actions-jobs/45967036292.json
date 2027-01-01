@@ -1,0 +1,529 @@
+{
+  "total_count": 5,
+  "jobs": [
+    {
+      "id": 140398073926,
+      "run_id": 45967036292,
+      "workflow_name": "PR Checks",
+      "head_branch": "fix/jni-tun-fd-subscription-recovery",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/45967036292",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAgsGCYRg",
+      "head_sha": "10bb7b0336fe3fe5533226777d496c8d07742c70",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/140398073926",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/45967036292/job/140398073926",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T08:36:56Z",
+      "started_at": "2026-11-27T08:36:58Z",
+      "completed_at": "2026-11-27T08:44:29Z",
+      "name": "Windows Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-27T08:36:59Z",
+          "completed_at": "2026-11-27T08:36:59Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-27T08:36:59Z",
+          "completed_at": "2026-11-27T08:37:04Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 3,
+          "started_at": "2026-11-27T08:37:04Z",
+          "completed_at": "2026-11-27T08:37:04Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-27T08:37:04Z",
+          "completed_at": "2026-11-27T08:37:10Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-27T08:37:10Z",
+          "completed_at": "2026-11-27T08:40:06Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-27T08:40:06Z",
+          "completed_at": "2026-11-27T08:40:30Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-27T08:40:30Z",
+          "completed_at": "2026-11-27T08:44:26Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-27T08:44:26Z",
+          "completed_at": "2026-11-27T08:44:28Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-27T08:44:28Z",
+          "completed_at": "2026-11-27T08:44:28Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/140398073926",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000001147,
+      "runner_name": "GitHub Actions 1000001147",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 140398074121,
+      "run_id": 45967036292,
+      "workflow_name": "PR Checks",
+      "head_branch": "fix/jni-tun-fd-subscription-recovery",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/45967036292",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAgsGCZCQ",
+      "head_sha": "10bb7b0336fe3fe5533226777d496c8d07742c70",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/140398074121",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/45967036292/job/140398074121",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T08:36:56Z",
+      "started_at": "2026-11-27T08:36:58Z",
+      "completed_at": "2026-11-27T08:42:48Z",
+      "name": "Linux Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-27T08:36:59Z",
+          "completed_at": "2026-11-27T08:37:00Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-27T08:37:00Z",
+          "completed_at": "2026-11-27T08:37:02Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-27T08:37:02Z",
+          "completed_at": "2026-11-27T08:37:26Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-27T08:37:26Z",
+          "completed_at": "2026-11-27T08:37:27Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-27T08:37:27Z",
+          "completed_at": "2026-11-27T08:39:26Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-27T08:39:26Z",
+          "completed_at": "2026-11-27T08:39:33Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-27T08:39:33Z",
+          "completed_at": "2026-11-27T08:42:46Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-27T08:42:46Z",
+          "completed_at": "2026-11-27T08:42:46Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-27T08:42:46Z",
+          "completed_at": "2026-11-27T08:42:46Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/140398074121",
+      "labels": [
+        "ubuntu-22.04"
+      ],
+      "runner_id": 1000001148,
+      "runner_name": "GitHub Actions 1000001148",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 140398074531,
+      "run_id": 45967036292,
+      "workflow_name": "PR Checks",
+      "head_branch": "fix/jni-tun-fd-subscription-recovery",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/45967036292",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAgsGCaow",
+      "head_sha": "10bb7b0336fe3fe5533226777d496c8d07742c70",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/140398074531",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/45967036292/job/140398074531",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T08:36:56Z",
+      "started_at": "2026-11-27T08:36:58Z",
+      "completed_at": "2026-11-27T08:39:41Z",
+      "name": "macOS Rust checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-27T08:36:59Z",
+          "completed_at": "2026-11-27T08:37:00Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-27T08:37:00Z",
+          "completed_at": "2026-11-27T08:37:02Z"
+        },
+        {
+          "name": "Install Linux dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 3,
+          "started_at": "2026-11-27T08:37:02Z",
+          "completed_at": "2026-11-27T08:37:02Z"
+        },
+        {
+          "name": "Install Rust",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-27T08:37:02Z",
+          "completed_at": "2026-11-27T08:37:03Z"
+        },
+        {
+          "name": "Check workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-27T08:37:03Z",
+          "completed_at": "2026-11-27T08:37:55Z"
+        },
+        {
+          "name": "Run Clippy",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-27T08:37:55Z",
+          "completed_at": "2026-11-27T08:37:59Z"
+        },
+        {
+          "name": "Run tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-27T08:37:59Z",
+          "completed_at": "2026-11-27T08:39:38Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-11-27T08:39:38Z",
+          "completed_at": "2026-11-27T08:39:38Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-11-27T08:39:38Z",
+          "completed_at": "2026-11-27T08:39:39Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/140398074531",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000001149,
+      "runner_name": "GitHub Actions 1000001149",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 140398079397,
+      "run_id": 45967036292,
+      "workflow_name": "PR Checks",
+      "head_branch": "fix/jni-tun-fd-subscription-recovery",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/45967036292",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAgsGCtpQ",
+      "head_sha": "10bb7b0336fe3fe5533226777d496c8d07742c70",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/140398079397",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/45967036292/job/140398079397",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T08:36:57Z",
+      "started_at": "2026-11-27T08:36:59Z",
+      "completed_at": "2026-11-27T08:37:23Z",
+      "name": "Frontend checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-27T08:37:00Z",
+          "completed_at": "2026-11-27T08:37:01Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-27T08:37:01Z",
+          "completed_at": "2026-11-27T08:37:03Z"
+        },
+        {
+          "name": "Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-27T08:37:03Z",
+          "completed_at": "2026-11-27T08:37:08Z"
+        },
+        {
+          "name": "Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-27T08:37:08Z",
+          "completed_at": "2026-11-27T08:37:10Z"
+        },
+        {
+          "name": "Install frontend dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-27T08:37:10Z",
+          "completed_at": "2026-11-27T08:37:11Z"
+        },
+        {
+          "name": "Build shared Web frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-11-27T08:37:11Z",
+          "completed_at": "2026-11-27T08:37:14Z"
+        },
+        {
+          "name": "Upload Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-11-27T08:37:14Z",
+          "completed_at": "2026-11-27T08:37:15Z"
+        },
+        {
+          "name": "Build Tauri frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-11-27T08:37:15Z",
+          "completed_at": "2026-11-27T08:37:18Z"
+        },
+        {
+          "name": "Test shared Web frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-11-27T08:37:18Z",
+          "completed_at": "2026-11-27T08:37:19Z"
+        },
+        {
+          "name": "Test release metadata scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-27T08:37:19Z",
+          "completed_at": "2026-11-27T08:37:19Z"
+        },
+        {
+          "name": "Post Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-11-27T08:37:19Z",
+          "completed_at": "2026-11-27T08:37:21Z"
+        },
+        {
+          "name": "Post Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-11-27T08:37:21Z",
+          "completed_at": "2026-11-27T08:37:21Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-11-27T08:37:21Z",
+          "completed_at": "2026-11-27T08:37:21Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-11-27T08:37:21Z",
+          "completed_at": "2026-11-27T08:37:21Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/140398079397",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000001150,
+      "runner_name": "GitHub Actions 1000001150",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 140398267080,
+      "run_id": 45967036292,
+      "workflow_name": "PR Checks",
+      "head_branch": "fix/jni-tun-fd-subscription-recovery",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/45967036292",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAgsGOKyA",
+      "head_sha": "10bb7b0336fe3fe5533226777d496c8d07742c70",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/140398267080",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/45967036292/job/140398267080",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T08:37:23Z",
+      "started_at": "2026-11-27T08:37:25Z",
+      "completed_at": "2026-11-27T08:41:41Z",
+      "name": "Windows 7 x64 build and PE checks",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-11-27T08:37:26Z",
+          "completed_at": "2026-11-27T08:37:27Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-11-27T08:37:27Z",
+          "completed_at": "2026-11-27T08:37:32Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-11-27T08:37:32Z",
+          "completed_at": "2026-11-27T08:37:33Z"
+        },
+        {
+          "name": "Build and inspect Windows 7 binaries",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-11-27T08:37:33Z",
+          "completed_at": "2026-11-27T08:41:36Z"
+        },
+        {
+          "name": "Upload Windows 7 binaries for runtime testing",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-11-27T08:41:36Z",
+          "completed_at": "2026-11-27T08:41:38Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-11-27T08:41:38Z",
+          "completed_at": "2026-11-27T08:41:40Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-11-27T08:41:40Z",
+          "completed_at": "2026-11-27T08:41:40Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/140398267080",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000001151,
+      "runner_name": "GitHub Actions 1000001151",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": "2.0.13",
+  "notes": "",
+  "pub_date": "2026-11-28T12:43:32.835Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEQvdFNkenNVcC9PK2pTNGFGT1MvMXZqZm43MlB1a3FIQURGS1FpcFVoQS9GT2Z0c2dkOS9NOEZWeGNLRmx1YlBYOVNOVnVUdDI5ZVl1cXZYSW9TSFZNckgxYVd4WGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5ODA4CWZpbGU6Vk5UIERlc2t0b3BfMi4wLjEzX3g2NF96aC1DTi5tc2kJdmVyc2lvbjoyLjAuMTMKL21aVTc0VldRNWFhWStQN2o2VjlSK2EyQ1UwU3JZU3ZlYWdnUC9tKzlsK2NlNHdOSEZCZHVuMEZJOTBOaWlGYzlVNFY0d3pNWTZVSmhhUkQvVHFORFE9PQo=",
+      "url": "https://github.com/vnt-dev/vnt/releases/download/v2.0.13/VNT.Desktop_2.0.13_windows_x64.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEQvdFNkenNVcC9PK2pTNGFGT1MvMXZqZm43MlB1a3FIQURGS1FpcFVoQS9GT2Z0c2dkOS9NOEZWeGNLRmx1YlBYOVNOVnVUdDI5ZVl1cXZYSW9TSFZNckgxYVd4WGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5ODA4CWZpbGU6Vk5UIERlc2t0b3BfMi4wLjEzX3g2NF96aC1DTi5tc2kJdmVyc2lvbjoyLjAuMTMKL21aVTc0VldRNWFhWStQN2o2VjlSK2EyQ1UwU3JZU3ZlYWdnUC9tKzlsK2NlNHdOSEZCZHVuMEZJOTBOaWlGYzlVNFY0d3pNWTZVSmhhUkQvVHFORFE9PQo=",
+      "url": "https://github.com/vnt-dev/vnt/releases/download/v2.0.13/VNT.Desktop_2.0.13_windows_x64.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaEQvdFNkenNVcDNFYjhVczZqOXVuQnQyWmlOYWRUQklLeUJlMXJnaXJWMkpmZUwySEVIa2NSdnhQbi9VZnMweEdXWW56QVllcGVyTUV0Wi9rY0xPelBMcGFoZTFBekFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5ODA4CWZpbGU6Vk5UIERlc2t0b3BfMi4wLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMTMKZWpLSUsva3JtbTBWQnhjbUV0TDRiZjlrUVg0QXBNZ2Mrb3pManZUUCs1dkJmUVhOQkVJRkpiVzBXZHdFVnloK3MyYitVWldiNUxGVE9PeHQ0UE1NQVE9PQo=",
+      "url": "https://github.com/vnt-dev/vnt/releases/download/v2.0.13/VNT.Desktop_2.0.13_windows_x64-setup.exe"
+    }
+  }
+}

@@ -1,0 +1,3326 @@
+{
+  "total_count": 21,
+  "jobs": [
+    {
+      "id": 117339689793,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf2TQQ",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339689793",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339689793",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:19Z",
+      "started_at": "2026-10-17T07:18:21Z",
+      "completed_at": "2026-10-17T07:19:23Z",
+      "name": "Build Android JNI (arm64-v8a)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:21Z",
+          "completed_at": "2026-10-17T07:18:22Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:22Z",
+          "completed_at": "2026-10-17T07:18:23Z"
+        },
+        {
+          "name": "Install Rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:23Z",
+          "completed_at": "2026-10-17T07:18:33Z"
+        },
+        {
+          "name": "Set up Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:33Z",
+          "completed_at": "2026-10-17T07:18:38Z"
+        },
+        {
+          "name": "Install Android NDK r27d",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:38Z",
+          "completed_at": "2026-10-17T07:18:40Z"
+        },
+        {
+          "name": "Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:40Z",
+          "completed_at": "2026-10-17T07:18:40Z"
+        },
+        {
+          "name": "Build vnt-jni",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:40Z",
+          "completed_at": "2026-10-17T07:19:21Z"
+        },
+        {
+          "name": "Verify and package native library",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:21Z",
+          "completed_at": "2026-10-17T07:19:21Z"
+        },
+        {
+          "name": "Upload Android JNI artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:21Z",
+          "completed_at": "2026-10-17T07:19:21Z"
+        },
+        {
+          "name": "Post Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:19:21Z",
+          "completed_at": "2026-10-17T07:19:21Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-10-17T07:19:21Z",
+          "completed_at": "2026-10-17T07:19:21Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-10-17T07:19:21Z",
+          "completed_at": "2026-10-17T07:19:22Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339689793",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000867,
+      "runner_name": "GitHub Actions 1000000867",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339689827,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf2TYw",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339689827",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339689827",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:19Z",
+      "started_at": "2026-10-17T07:18:21Z",
+      "completed_at": "2026-10-17T07:19:43Z",
+      "name": "Build Android JNI (armeabi-v7a)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:21Z",
+          "completed_at": "2026-10-17T07:18:22Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:22Z",
+          "completed_at": "2026-10-17T07:18:23Z"
+        },
+        {
+          "name": "Install Rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:23Z",
+          "completed_at": "2026-10-17T07:18:35Z"
+        },
+        {
+          "name": "Set up Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:35Z",
+          "completed_at": "2026-10-17T07:18:41Z"
+        },
+        {
+          "name": "Install Android NDK r27d",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:41Z",
+          "completed_at": "2026-10-17T07:18:43Z"
+        },
+        {
+          "name": "Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:43Z",
+          "completed_at": "2026-10-17T07:18:44Z"
+        },
+        {
+          "name": "Build vnt-jni",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:44Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Verify and package native library",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Upload Android JNI artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Post Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339689827",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000868,
+      "runner_name": "GitHub Actions 1000000868",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339689884,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf2TnA",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339689884",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339689884",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-10-17T07:18:19Z",
+      "started_at": "2026-10-17T07:18:21Z",
+      "completed_at": "2026-10-17T07:18:47Z",
+      "name": "Build Web frontend",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:21Z",
+          "completed_at": "2026-10-17T07:18:22Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:22Z",
+          "completed_at": "2026-10-17T07:18:24Z"
+        },
+        {
+          "name": "Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:24Z",
+          "completed_at": "2026-10-17T07:18:33Z"
+        },
+        {
+          "name": "Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:33Z",
+          "completed_at": "2026-10-17T07:18:39Z"
+        },
+        {
+          "name": "Install frontend dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:39Z",
+          "completed_at": "2026-10-17T07:18:41Z"
+        },
+        {
+          "name": "Build shared Web frontend",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:41Z",
+          "completed_at": "2026-10-17T07:18:44Z"
+        },
+        {
+          "name": "Upload Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:44Z",
+          "completed_at": "2026-10-17T07:18:44Z"
+        },
+        {
+          "name": "Post Install Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:44Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        },
+        {
+          "name": "Post Install pnpm",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:18:46Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-10-17T07:18:46Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-10-17T07:18:46Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339689884",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000869,
+      "runner_name": "GitHub Actions 1000000869",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339689931,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf2Tyw",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339689931",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339689931",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:19Z",
+      "started_at": "2026-10-17T07:18:21Z",
+      "completed_at": "2026-10-17T07:19:39Z",
+      "name": "Build Android JNI (x86_64)",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:22Z",
+          "completed_at": "2026-10-17T07:18:23Z"
+        },
+        {
+          "name": "Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:23Z",
+          "completed_at": "2026-10-17T07:18:25Z"
+        },
+        {
+          "name": "Install Rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:25Z",
+          "completed_at": "2026-10-17T07:18:36Z"
+        },
+        {
+          "name": "Set up Android SDK",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:36Z",
+          "completed_at": "2026-10-17T07:18:44Z"
+        },
+        {
+          "name": "Install Android NDK r27d",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:44Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        },
+        {
+          "name": "Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:46Z",
+          "completed_at": "2026-10-17T07:18:46Z"
+        },
+        {
+          "name": "Build vnt-jni",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:46Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        },
+        {
+          "name": "Verify and package native library",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:37Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        },
+        {
+          "name": "Upload Android JNI artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:37Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        },
+        {
+          "name": "Post Cache Cargo dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:19:37Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        },
+        {
+          "name": "Post Check out repository",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-10-17T07:19:37Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-10-17T07:19:37Z",
+          "completed_at": "2026-10-17T07:19:37Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339689931",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000870,
+      "runner_name": "GitHub Actions 1000000870",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773093,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7YpQ",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773093",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773093",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:11Z",
+      "name": "Build arm-unknown-linux-musleabi",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:19:51Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:51Z",
+          "completed_at": "2026-10-17T07:19:55Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:55Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:10Z",
+          "completed_at": "2026-10-17T07:21:10Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773093",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000873,
+      "runner_name": "GitHub Actions 1000000873",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773094,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Ypg",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773094",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773094",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:48Z",
+      "name": "Build i686-pc-windows-msvc",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:02Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:19:02Z",
+          "completed_at": "2026-10-17T07:19:03Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:19:03Z",
+          "completed_at": "2026-10-17T07:19:03Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:03Z",
+          "completed_at": "2026-10-17T07:19:22Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:22Z",
+          "completed_at": "2026-10-17T07:19:22Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:19:22Z",
+          "completed_at": "2026-10-17T07:19:22Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:19:22Z",
+          "completed_at": "2026-10-17T07:19:22Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:19:22Z",
+          "completed_at": "2026-10-17T07:19:28Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:28Z",
+          "completed_at": "2026-10-17T07:19:29Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:29Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:44Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:44Z",
+          "completed_at": "2026-10-17T07:21:46Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:46Z",
+          "completed_at": "2026-10-17T07:21:46Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773094",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000000872,
+      "runner_name": "GitHub Actions 1000000872",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773107,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Ysw",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773107",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773107",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:55Z",
+      "completed_at": "2026-10-17T07:20:09Z",
+      "name": "Build aarch64-apple-darwin",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:57Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:57Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:19:07Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:07Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:06Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:20:06Z",
+          "completed_at": "2026-10-17T07:20:07Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:20:07Z",
+          "completed_at": "2026-10-17T07:20:07Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773107",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000000871,
+      "runner_name": "GitHub Actions 1000000871",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773119,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Yvw",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773119",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773119",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:18Z",
+      "name": "Build x86_64-unknown-linux-musl",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:57Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:57Z",
+          "completed_at": "2026-10-17T07:18:57Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:57Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:19:50Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:50Z",
+          "completed_at": "2026-10-17T07:19:54Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:54Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:16Z",
+          "completed_at": "2026-10-17T07:21:16Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773119",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000878,
+      "runner_name": "GitHub Actions 1000000878",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773126,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Yxg",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773126",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773126",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:20:35Z",
+      "name": "Build armv7-unknown-linux-musleabihf",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:19:40Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:40Z",
+          "completed_at": "2026-10-17T07:19:42Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:42Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:32Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:20:32Z",
+          "completed_at": "2026-10-17T07:20:33Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:20:33Z",
+          "completed_at": "2026-10-17T07:20:33Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773126",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000874,
+      "runner_name": "GitHub Actions 1000000874",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773132,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7YzA",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773132",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773132",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:57Z",
+      "name": "Build aarch64-pc-windows-msvc",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:23Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:23Z",
+          "completed_at": "2026-10-17T07:19:23Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:19:23Z",
+          "completed_at": "2026-10-17T07:19:23Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:19:23Z",
+          "completed_at": "2026-10-17T07:19:23Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:19:23Z",
+          "completed_at": "2026-10-17T07:19:27Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:27Z",
+          "completed_at": "2026-10-17T07:19:31Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:31Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:53Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:53Z",
+          "completed_at": "2026-10-17T07:21:55Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:55Z",
+          "completed_at": "2026-10-17T07:21:55Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773132",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000000882,
+      "runner_name": "GitHub Actions 1000000882",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773136,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y0A",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773136",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773136",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:13Z",
+      "name": "Build mipsel-unknown-linux-musl",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:19:46Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:46Z",
+          "completed_at": "2026-10-17T07:19:46Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:46Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:11Z",
+          "completed_at": "2026-10-17T07:21:11Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773136",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000876,
+      "runner_name": "GitHub Actions 1000000876",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773150,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y3g",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773150",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773150",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:54Z",
+      "name": "Build x86_64-pc-windows-msvc",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:58Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:58Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:13Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:13Z",
+          "completed_at": "2026-10-17T07:19:13Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:19:13Z",
+          "completed_at": "2026-10-17T07:19:14Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:19:14Z",
+          "completed_at": "2026-10-17T07:19:14Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:19:14Z",
+          "completed_at": "2026-10-17T07:19:17Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:17Z",
+          "completed_at": "2026-10-17T07:19:18Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:18Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:50Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:50Z",
+          "completed_at": "2026-10-17T07:21:52Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:52Z",
+          "completed_at": "2026-10-17T07:21:52Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773150",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": 1000000884,
+      "runner_name": "GitHub Actions 1000000884",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773152,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y4A",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773152",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773152",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:03Z",
+      "name": "Build armv7-unknown-linux-musleabi",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:52Z",
+          "completed_at": "2026-10-17T07:18:52Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:19:44Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:44Z",
+          "completed_at": "2026-10-17T07:19:49Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:49Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:02Z",
+          "completed_at": "2026-10-17T07:21:02Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773152",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000875,
+      "runner_name": "GitHub Actions 1000000875",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773154,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y4g",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773154",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773154",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:00Z",
+      "name": "Build arm-unknown-linux-musleabihf",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:19:43Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:43Z",
+          "completed_at": "2026-10-17T07:19:46Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:46Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:20:58Z",
+          "completed_at": "2026-10-17T07:20:58Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773154",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000877,
+      "runner_name": "GitHub Actions 1000000877",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773159,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y5w",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773159",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773159",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:22:00Z",
+      "name": "Build x86_64-unknown-freebsd",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Post Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:57Z",
+          "completed_at": "2026-10-17T07:21:57Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773159",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000879,
+      "runner_name": "GitHub Actions 1000000879",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773167,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7Y7w",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773167",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773167",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:55Z",
+      "completed_at": "2026-10-17T07:20:54Z",
+      "name": "Build x86_64-apple-darwin",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:57Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:57Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:18:59Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:59Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:00Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:19:00Z",
+          "completed_at": "2026-10-17T07:19:01Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-10-17T07:19:01Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:09Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:09Z",
+          "completed_at": "2026-10-17T07:19:12Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:12Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:49Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:20:49Z",
+          "completed_at": "2026-10-17T07:20:50Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:20:50Z",
+          "completed_at": "2026-10-17T07:20:51Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773167",
+      "labels": [
+        "macos-latest"
+      ],
+      "runner_id": 1000000883,
+      "runner_name": "GitHub Actions 1000000883",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773209,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7ZGQ",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773209",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773209",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:21:18Z",
+      "name": "Build aarch64-unknown-linux-musl",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:51Z",
+          "completed_at": "2026-10-17T07:18:53Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:53Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:18:56Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:56Z",
+          "completed_at": "2026-10-17T07:20:02Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-10-17T07:20:02Z",
+          "completed_at": "2026-10-17T07:20:05Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:20:05Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:21:15Z",
+          "completed_at": "2026-10-17T07:21:15Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773209",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000880,
+      "runner_name": "GitHub Actions 1000000880",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117339773217,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUf7ZIQ",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117339773217",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117339773217",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-10-17T07:18:48Z",
+      "started_at": "2026-10-17T07:18:50Z",
+      "completed_at": "2026-10-17T07:20:50Z",
+      "name": "Build mips-unknown-linux-musl",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-10-17T07:18:50Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:54Z"
+        },
+        {
+          "name": "Replace Web static files with current frontend build",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-10-17T07:18:54Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Download Web static files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Init submodules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Cargo cache",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Install Protobuf (MacOS)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Install Protobuf (Windows)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Use strawberry perl",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "List",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Build Vnt X86_64-FreeBSD",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:18:55Z"
+        },
+        {
+          "name": "Install and configure dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-10-17T07:18:55Z",
+          "completed_at": "2026-10-17T07:19:52Z"
+        },
+        {
+          "name": "Install rust target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-10-17T07:19:52Z",
+          "completed_at": "2026-10-17T07:19:52Z"
+        },
+        {
+          "name": "Run build Vnt",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 14,
+          "started_at": "2026-10-17T07:19:52Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "List target",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "Package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "List target Vnt",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "Archive artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "Post Cargo cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 35,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-10-17T07:20:48Z",
+          "completed_at": "2026-10-17T07:20:48Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117339773217",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000000881,
+      "runner_name": "GitHub Actions 1000000881",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 117340345657,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUgeVOQ",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117340345657",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117340345657",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-10-17T07:22:00Z",
+      "started_at": "2026-10-17T07:22:00Z",
+      "completed_at": "2026-10-17T07:22:00Z",
+      "name": "deploy",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117340345657",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 117340346019,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUgeWow",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117340346019",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117340346019",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-10-17T07:22:00Z",
+      "started_at": "2026-10-17T07:22:00Z",
+      "completed_at": "2026-10-17T07:22:00Z",
+      "name": "Build and publish VNT Desktop for Windows",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117340346019",
+      "labels": [
+        "windows-latest"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 117340346331,
+      "run_id": 39013132435,
+      "workflow_name": "Release",
+      "head_branch": "v2.0.11",
+      "run_url": "https://api.github.com/repos/vnt-dev/vnt/actions/runs/39013132435",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOItseUs8AAAAbUgeX2w",
+      "head_sha": "dc9bf5e1c43a363fe1ce36b3fe37c0a35e915a73",
+      "url": "https://api.github.com/repos/vnt-dev/vnt/actions/jobs/117340346331",
+      "html_url": "https://github.com/vnt-dev/vnt/actions/runs/39013132435/job/117340346331",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-10-17T07:22:01Z",
+      "started_at": "2026-10-17T07:22:01Z",
+      "completed_at": "2026-10-17T07:22:00Z",
+      "name": "Add download links to release notes",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/vnt-dev/vnt/check-runs/117340346331",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    }
+  ]
+}

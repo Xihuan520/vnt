@@ -1,0 +1,21 @@
+{
+  "upstream_default_branch": "main",
+  "upstream_description": "An efficient VPN. 简便高效的异地组网、内网穿透工具",
+  "upstream_license": "Apache-2.0",
+  "threads": 239,
+  "issues": 181,
+  "pull_requests": 58,
+  "upstream_commit": "eacf686f9be25d839242f03ac97238d83c48b638",
+  "commits": 959,
+  "branches": 7,
+  "tags": 59,
+  "pr_git_refs": 61,
+  "external_urls": 12560,
+  "attachments_downloaded": 1019,
+  "attachment_failures": 8,
+  "generated_at": "2027-01-01T15:50:55.175936+00:00",
+  "release_tag": "mirror-archive-20270101-233222",
+  "release_url": "https://github.com/Xihuan520/vnt/releases/tag/mirror-archive-20270101-233222",
+  "failures": 8,
+  "final_target_sha": null
+}
